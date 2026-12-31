@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="vi">
 <head>
@@ -9,7 +8,7 @@
 
 <style>
 /* =====================================
-   1. THIẾT LẬP CHUNG
+1. THIẾT LẬP CHUNG
 ===================================== */
 
 :root {
@@ -51,7 +50,7 @@ button {
 }
 
 /* =====================================
-   2. HEADER
+2. HEADER
 ===================================== */
 
 .header {
@@ -94,7 +93,7 @@ button {
 }
 
 /* =====================================
-   3. KHUNG NỘI DUNG
+3. KHUNG NỘI DUNG
 ===================================== */
 
 .container {
@@ -104,7 +103,7 @@ button {
 }
 
 /* =====================================
-   4. TRANG CHỦ
+4. TRANG CHỦ
 ===================================== */
 
 .hero {
@@ -210,7 +209,7 @@ button {
 }
 
 /* =====================================
-   5. BUTTON
+5. BUTTON
 ===================================== */
 
 .btn {
@@ -252,7 +251,7 @@ button {
 }
 
 /* =====================================
-   6. KHU VỰC LÀM BÀI
+6. KHU VỰC LÀM BÀI
 ===================================== */
 
 .quiz-header {
@@ -303,7 +302,7 @@ button {
 }
 
 /* =====================================
-   7. THẺ CÂU HỎI
+7. THẺ CÂU HỎI
 ===================================== */
 
 .question-card {
@@ -351,7 +350,7 @@ button {
 }
 
 /* =====================================
-   8. CÁC PHƯƠNG ÁN TRẢ LỜI
+8. CÁC PHƯƠNG ÁN TRẢ LỜI
 ===================================== */
 
 .answer-list {
@@ -399,7 +398,7 @@ button {
 }
 
 /* =====================================
-   9. ĐÚNG SAI NHIỀU NHẬN ĐỊNH
+9. ĐÚNG SAI NHIỀU NHẬN ĐỊNH
 ===================================== */
 
 .statement-list {
@@ -431,7 +430,7 @@ button {
 }
 
 /* =====================================
-   10. GHÉP NỐI
+10. GHÉP NỐI
 ===================================== */
 
 .match-list {
@@ -466,7 +465,7 @@ button {
 }
 
 /* =====================================
-   11. ĐIỀN VÀO CHỖ TRỐNG
+11. ĐIỀN VÀO CHỖ TRỐNG
 ===================================== */
 
 .fill-input {
@@ -483,7 +482,7 @@ button {
 }
 
 /* =====================================
-   12. KẾT QUẢ KIỂM TRA
+12. KẾT QUẢ KIỂM TRA
 ===================================== */
 
 .feedback {
@@ -510,7 +509,7 @@ button {
 }
 
 /* =====================================
-   13. NÚT ĐIỀU HƯỚNG
+13. NÚT ĐIỀU HƯỚNG
 ===================================== */
 
 .question-actions {
@@ -531,7 +530,7 @@ button {
 }
 
 /* =====================================
-   14. DANH SÁCH CÂU HỎI
+14. DANH SÁCH CÂU HỎI
 ===================================== */
 
 .question-sidebar {
@@ -619,7 +618,7 @@ button {
 }
 
 /* =====================================
-   15. TRANG KẾT QUẢ
+15. TRANG KẾT QUẢ
 ===================================== */
 
 .result-card {
@@ -673,7 +672,7 @@ button {
 }
 
 /* =====================================
-   16. FOOTER
+16. FOOTER
 ===================================== */
 
 .footer {
@@ -684,7 +683,7 @@ button {
 }
 
 /* =====================================
-   17. RESPONSIVE - TABLET
+17. RESPONSIVE - TABLET
 ===================================== */
 
 @media (max-width: 900px) {
@@ -707,7 +706,7 @@ button {
 }
 
 /* =====================================
-   18. RESPONSIVE - MOBILE
+18. RESPONSIVE - MOBILE
 ===================================== */
 
 @media (max-width: 600px) {
@@ -797,353 +796,138 @@ button {
 
 <body>
 
-<!-- =====================================
-     HEADER WEBSITE
-===================================== -->
-
+<!-- HEADER WEBSITE -->
 <header class="header">
     <div class="header-inner">
-
         <div>
-            <div class="logo">
-                ÔN TẬP TRẮC NGHIỆM
-            </div>
-            <div class="logo-subtitle">
-                QUẢN TRỊ TÁC NGHIỆP THƯƠNG MẠI ĐIỆN TỬ
-            </div>
+            <div class="logo">ÔN TẬP TRẮC NGHIỆM</div>
+            <div class="logo-subtitle">QUẢN TRỊ TÁC NGHIỆP THƯƠNG MẠI ĐIỆN TỬ</div>
         </div>
-
-        <button
-            class="home-button"
-            id="homeButton"
-            onclick="goHome()">
-            ← Trang chủ
-        </button>
-
+        <button class="home-button" id="homeButton" onclick="goHome()">← Trang chủ</button>
     </div>
 </header>
 
-
 <main class="container">
 
-<!-- =====================================
-     TRANG CHỦ
-===================================== -->
-
+<!-- TRANG CHỦ -->
 <section id="homeScreen">
-
     <div class="hero">
-
         <h1>Chào mừng bạn đến với hệ thống ôn tập!</h1>
-
-        <p>
-            Hệ thống ôn tập môn Quản trị tác nghiệp thương mại điện tử.
-            Lựa chọn bài học để bắt đầu kiểm tra kiến thức.
-        </p>
-
+        <p>Hệ thống ôn tập môn Quản trị tác nghiệp thương mại điện tử. Lựa chọn bài học để bắt đầu kiểm tra kiến thức.</p>
     </div>
 
     <div class="overview">
-
         <div class="overview-card">
-            <div class="number" id="totalLessons">8</div>
+            <div class="number" id="totalLessons">0</div>
             <div class="label">Bài học</div>
         </div>
-
         <div class="overview-card">
-            <div class="number" id="totalQuestions">229</div>
+            <div class="number" id="totalQuestions">0</div>
             <div class="label">Câu hỏi ôn tập</div>
         </div>
-
         <div class="overview-card">
             <div class="number">5</div>
             <div class="label">Dạng câu hỏi</div>
         </div>
-
     </div>
 
     <h2 class="section-title">Danh sách bài học</h2>
-
-    <div class="lesson-grid" id="lessonList">
-
-        <!-- JavaScript sẽ tự động tạo danh sách bài học -->
-
-    </div>
+    <div class="lesson-grid" id="lessonList"></div>
 
     <div class="all-lessons">
-
         <h3>Ôn tập toàn bộ kiến thức</h3>
-
-        <p>
-            Làm bài kiểm tra tổng hợp với câu hỏi từ cả 8 bài học.
-            Có thể đảo ngẫu nhiên thứ tự câu hỏi.
-        </p>
-
-        <button
-            class="btn btn-primary"
-            id="startAllButton"
-            onclick="startAllLessons()">
-            Bắt đầu ôn tập tất cả
-        </button>
-
+        <p>Làm bài kiểm tra tổng hợp với câu hỏi từ cả 8 bài học. Có thể đảo ngẫu nhiên thứ tự câu hỏi.</p>
+        <button class="btn btn-primary" id="startAllButton" onclick="startAllLessons()">Bắt đầu ôn tập tất cả</button>
     </div>
-
 </section>
 
-
-<!-- =====================================
-     KHU VỰC LÀM BÀI
-===================================== -->
-
+<!-- KHU VỰC LÀM BÀI -->
 <section id="quizScreen" class="hidden">
-
     <div class="quiz-header">
-
         <div class="quiz-heading">
-
             <h2 id="quizTitle">Đang ôn tập</h2>
-
-            <div class="progress-info">
-                <span id="progressText">0/0 câu</span>
-            </div>
-
+            <div class="progress-info"><span id="progressText">0/0 câu</span></div>
         </div>
-
         <div class="progress-track">
-
-            <div
-                class="progress-bar"
-                id="progressBar">
-            </div>
-
+            <div class="progress-bar" id="progressBar"></div>
         </div>
-
     </div>
-
 
     <div class="quiz-layout">
-
-        <!-- KHU VỰC CÂU HỎI -->
-
         <div class="question-card">
-
             <div class="question-top">
-
-                <span
-                    class="question-number"
-                    id="questionNumber">
-                    Câu 1
-                </span>
-
-                <span
-                    class="question-type"
-                    id="questionType">
-                    Trắc nghiệm
-                </span>
-
+                <span class="question-number" id="questionNumber">Câu 1</span>
+                <span class="question-type" id="questionType">Trắc nghiệm</span>
             </div>
-
-            <div
-                class="question-content"
-                id="questionContent">
-            </div>
-
-            <div
-                class="question-note"
-                id="questionNote">
-            </div>
-
-            <div
-                class="answer-list"
-                id="answerArea">
-            </div>
-
-            <!-- KẾT QUẢ KIỂM TRA -->
-
-            <div
-                class="feedback hidden"
-                id="feedbackBox">
-            </div>
-
-            <!-- NÚT ĐIỀU HƯỚNG -->
+            <div class="question-content" id="questionContent"></div>
+            <div class="question-note" id="questionNote"></div>
+            <div class="answer-list" id="answerArea"></div>
+            <div class="feedback hidden" id="feedbackBox"></div>
 
             <div class="question-actions">
-
-                <button
-                    class="btn btn-secondary"
-                    id="prevButton"
-                    onclick="previousQuestion()">
-                    ← Câu trước
-                </button>
-
+                <button class="btn btn-secondary" id="prevButton" onclick="previousQuestion()">← Câu trước</button>
                 <div class="action-group">
-
-                    <button
-                        class="btn btn-primary"
-                        id="checkButton"
-                        onclick="checkAnswer()">
-                        Kiểm tra đáp án
-                    </button>
-
-                    <button
-                        class="btn btn-primary"
-                        id="nextButton"
-                        onclick="nextQuestion()">
-                        Câu tiếp →
-                    </button>
-
+                    <button class="btn btn-primary" id="checkButton" onclick="checkAnswer()">Kiểm tra đáp án</button>
+                    <button class="btn btn-primary" id="nextButton" onclick="nextQuestion()">Câu tiếp →</button>
                 </div>
-
             </div>
-
         </div>
-
-
-        <!-- DANH SÁCH CÂU HỎI -->
 
         <aside class="question-sidebar">
-
-            <h3 class="sidebar-title">
-                Danh sách câu hỏi
-            </h3>
-
-            <div
-                class="question-grid"
-                id="questionGrid">
-
-                <!-- JavaScript tạo danh sách câu hỏi -->
-
-            </div>
-
+            <h3 class="sidebar-title">Danh sách câu hỏi</h3>
+            <div class="question-grid" id="questionGrid"></div>
             <div class="status-guide">
-
-                <div class="status-item">
-                    <span class="status-dot dot-empty"></span>
-                    Chưa làm
-                </div>
-
-                <div class="status-item">
-                    <span class="status-dot dot-correct"></span>
-                    Trả lời đúng
-                </div>
-
-                <div class="status-item">
-                    <span class="status-dot dot-wrong"></span>
-                    Trả lời sai
-                </div>
-
+                <div class="status-item"><span class="status-dot dot-empty"></span>Chưa làm</div>
+                <div class="status-item"><span class="status-dot dot-correct"></span>Trả lời đúng</div>
+                <div class="status-item"><span class="status-dot dot-wrong"></span>Trả lời sai</div>
             </div>
-
         </aside>
-
     </div>
-
 </section>
 
-
-<!-- =====================================
-     TRANG KẾT QUẢ
-===================================== -->
-
+<!-- TRANG KẾT QUẢ -->
 <section id="resultScreen" class="hidden">
-
     <div class="result-card">
-
         <h2>Hoàn thành bài ôn tập!</h2>
-
-        <p>
-            Dưới đây là kết quả bài làm của bạn.
-        </p>
-
-        <div
-            class="result-score"
-            id="finalScore">
-            0/0
-        </div>
-
+        <p>Dưới đây là kết quả bài làm của bạn.</p>
+        <div class="result-score" id="finalScore">0/0</div>
         <p>Điểm số của bạn</p>
-
         <div class="result-grid">
-
-            <div class="result-item">
-                <strong
-                    id="correctCount"
-                    style="color: var(--success)">
-                    0
-                </strong>
-                <span>Câu đúng</span>
-            </div>
-
-            <div class="result-item">
-                <strong
-                    id="wrongCount"
-                    style="color: var(--danger)">
-                    0
-                </strong>
-                <span>Câu sai</span>
-            </div>
-
-            <div class="result-item">
-                <strong
-                    id="unansweredCount"
-                    style="color: var(--warning)">
-                    0
-                </strong>
-                <span>Chưa làm</span>
-            </div>
-
+            <div class="result-item"><strong id="correctCount" style="color: var(--success)">0</strong><span>Câu đúng</span></div>
+            <div class="result-item"><strong id="wrongCount" style="color: var(--danger)">0</strong><span>Câu sai</span></div>
+            <div class="result-item"><strong id="unansweredCount" style="color: var(--warning)">0</strong><span>Chưa làm</span></div>
         </div>
-
         <div class="result-actions">
-
-            <button
-                class="btn btn-primary"
-                onclick="retryAll()">
-                Làm lại toàn bộ
-            </button>
-
-            <button
-                class="btn btn-danger"
-                id="retryWrongButton"
-                onclick="retryWrong()">
-                Làm lại câu sai
-            </button>
-
-            <button
-                class="btn btn-secondary"
-                onclick="goHome()">
-                Về trang chủ
-            </button>
-
+            <button class="btn btn-primary" onclick="retryAll()">Làm lại toàn bộ</button>
+            <button class="btn btn-danger" id="retryWrongButton" onclick="retryWrong()">Làm lại câu sai</button>
+            <button class="btn btn-secondary" onclick="goHome()">Về trang chủ</button>
         </div>
-
     </div>
-
 </section>
 
 </main>
 
-
-<!-- =====================================
-     FOOTER
-===================================== -->
-
 <footer class="footer">
-
     Ôn tập Quản trị tác nghiệp thương mại điện tử
-
 </footer>
 
-<!-- PHẦN 2 SẼ NỐI TIẾP TẠI ĐÂY -->
-
 <script>
-
 /* =====================================================
-   PHẦN 2.1 - KHAI BÁO DỮ LIỆU VÀ BIẾN TOÀN CỤC
+   DỮ LIỆU CÂU HỎI (Dán toàn bộ câu hỏi của bạn vào đây)
 ===================================================== */
-
-// Dữ liệu câu hỏi sẽ được bổ sung ở Phần 3 đến Phần 6.
-const QUESTION_DATA = [];
+const QUESTION_DATA = [
+    // Ví dụ mẫu cho 5 dạng câu hỏi:
+    {
+        id: "b1_q1",
+        lesson: 1,
+        type: "truefalse",
+        question: "Xác định đúng hoặc sai cho các nhận định sau:",
+        statements: [
+            { text: "Doanh nghiệp kết hợp kinh doanh truyền thống và TMĐT phải tích hợp các quy trình tác nghiệp truyền thống và điện tử.", answer: true },
+            { text: "Quản trị tác nghiệp chỉ bao gồm chức năng kiểm soát, không bao gồm lập kế hoạch.", answer: false }
+        ]
+    }
+];
 
 let quizQuestions = [];
 let currentIndex = 0;
@@ -1152,23 +936,17 @@ let checkedResults = {};
 let currentMode = "lesson";
 let currentLesson = null;
 let wrongQuestionIds = [];
-
-// Mặc định xáo trộn thứ tự câu hỏi khi bắt đầu.
 let shuffleQuestions = true;
 
-// Xáo trộn bằng thuật toán Fisher-Yates.
 function shuffleArray(array) {
     const result = [...array];
-
     for (let i = result.length - 1; i > 0; i--) {
         const j = Math.floor(Math.random() * (i + 1));
         [result[i], result[j]] = [result[j], result[i]];
     }
-
     return result;
 }
 
-// Chuyển nội dung thành HTML an toàn.
 function escapeHTML(value) {
     return String(value ?? "")
         .replace(/&/g, "&amp;")
@@ -1178,18 +956,14 @@ function escapeHTML(value) {
         .replace(/'/g, "&#039;");
 }
 
-// So sánh hai mảng không phụ thuộc thứ tự.
 function sameArray(a, b) {
     if (!Array.isArray(a) || !Array.isArray(b)) return false;
     if (a.length !== b.length) return false;
-
     const x = [...a].map(String).sort();
     const y = [...b].map(String).sort();
-
     return x.every((value, index) => value === y[index]);
 }
 
-// Chuẩn hóa chuỗi để chấm câu điền khuyết.
 function normalizeAnswer(value) {
     return String(value ?? "")
         .trim()
@@ -1198,74 +972,40 @@ function normalizeAnswer(value) {
         .toLocaleLowerCase("vi-VN");
 }
 
-// Tìm câu hỏi bằng ID.
 function getQuestionById(id) {
     return QUESTION_DATA.find(q => q.id === id);
 }
 
-
-/* =====================================================
-   PHẦN 2.2 - TẠO DANH SÁCH BÀI HỌC
-===================================================== */
-
 function renderHome() {
     const lessonList = document.getElementById("lessonList");
-
     if (!lessonList) return;
 
-    const lessons = [...new Set(
-        QUESTION_DATA.map(q => Number(q.lesson))
-    )].sort((a, b) => a - b);
-
+    const lessons = [...new Set(QUESTION_DATA.map(q => Number(q.lesson)))].sort((a, b) => a - b);
     lessonList.innerHTML = "";
 
     lessons.forEach(lesson => {
-        const questions = QUESTION_DATA.filter(
-            q => Number(q.lesson) === lesson
-        );
-
+        const questions = QUESTION_DATA.filter(q => Number(q.lesson) === lesson);
         const card = document.createElement("div");
         card.className = "lesson-card";
-
         card.innerHTML = `
             <h3>Bài ${lesson}</h3>
             <p>${questions.length} câu hỏi ôn tập</p>
-            <button
-                class="btn btn-primary"
-                onclick="startLesson(${lesson})">
-                Bắt đầu học
-            </button>
+            <button class="btn btn-primary" onclick="startLesson(${lesson})">Bắt đầu học</button>
         `;
-
         lessonList.appendChild(card);
     });
 
-    document.getElementById("totalLessons").textContent =
-        lessons.length;
-
-    document.getElementById("totalQuestions").textContent =
-        QUESTION_DATA.length;
-
-    document.getElementById("startAllButton").disabled =
-        QUESTION_DATA.length === 0;
+    document.getElementById("totalLessons").textContent = lessons.length;
+    document.getElementById("totalQuestions").textContent = QUESTION_DATA.length;
+    document.getElementById("startAllButton").disabled = QUESTION_DATA.length === 0;
 }
-
-
-/* =====================================================
-   PHẦN 2.3 - CHUYỂN ĐỔI CÁC MÀN HÌNH
-===================================================== */
 
 function showScreen(screenId) {
     document.getElementById("homeScreen").classList.add("hidden");
     document.getElementById("quizScreen").classList.add("hidden");
     document.getElementById("resultScreen").classList.add("hidden");
-
     document.getElementById(screenId).classList.remove("hidden");
-
-    window.scrollTo({
-        top: 0,
-        behavior: "smooth"
-    });
+    window.scrollTo({ top: 0, behavior: "smooth" });
 }
 
 function goHome() {
@@ -1273,24 +1013,14 @@ function goHome() {
     renderHome();
 }
 
-
-/* =====================================================
-   PHẦN 2.4 - BẮT ĐẦU BÀI ÔN TẬP
-===================================================== */
-
 function startLesson(lesson) {
-    const questions = QUESTION_DATA.filter(
-        q => Number(q.lesson) === Number(lesson)
-    );
-
+    const questions = QUESTION_DATA.filter(q => Number(q.lesson) === Number(lesson));
     if (questions.length === 0) {
         alert("Bài học này chưa có dữ liệu câu hỏi.");
         return;
     }
-
     currentMode = "lesson";
     currentLesson = Number(lesson);
-
     startQuiz(questions);
 }
 
@@ -1299,10 +1029,8 @@ function startAllLessons() {
         alert("Chưa có dữ liệu câu hỏi.");
         return;
     }
-
     currentMode = "all";
     currentLesson = null;
-
     startQuiz(QUESTION_DATA);
 }
 
@@ -1311,30 +1039,15 @@ function startQuiz(questions) {
         alert("Không có câu hỏi để ôn tập.");
         return;
     }
-
-    quizQuestions = shuffleQuestions
-        ? shuffleArray(questions)
-        : [...questions];
-
+    quizQuestions = shuffleQuestions ? shuffleArray(questions) : [...questions];
     currentIndex = 0;
-
     currentAnswers = {};
     checkedResults = {};
-
     showScreen("quizScreen");
-
     document.getElementById("quizTitle").textContent =
-        currentMode === "all"
-            ? "Ôn tập toàn bộ kiến thức"
-            : "Ôn tập Bài " + currentLesson;
-
+        currentMode === "all" ? "Ôn tập toàn bộ kiến thức" : "Ôn tập Bài " + currentLesson;
     renderQuestion();
 }
-
-
-/* =====================================================
-   PHẦN 2.5 - LẤY CÂU HỎI HIỆN TẠI
-===================================================== */
 
 function getCurrentQuestion() {
     return quizQuestions[currentIndex];
@@ -1348,569 +1061,218 @@ function getQuestionTypeName(type) {
         matching: "Câu hỏi ghép nối",
         fill: "Điền vào chỗ trống"
     };
-
     return names[type] || "Câu hỏi";
 }
 
-
-/* =====================================================
-   PHẦN 2.6 - HIỂN THỊ CÂU HỎI
-===================================================== */
-
 function renderQuestion() {
     if (quizQuestions.length === 0) return;
-
     const question = getCurrentQuestion();
 
-    document.getElementById("questionNumber").textContent =
-        `Câu ${currentIndex + 1}/${quizQuestions.length}`;
-
-    document.getElementById("questionType").textContent =
-        getQuestionTypeName(question.type);
-
-    document.getElementById("questionContent").textContent =
-        question.question;
-
-    document.getElementById("questionNote").textContent =
-        question.note || "";
+    document.getElementById("questionNumber").textContent = `Câu ${currentIndex + 1}/${quizQuestions.length}`;
+    document.getElementById("questionType").textContent = getQuestionTypeName(question.type);
+    document.getElementById("questionContent").textContent = question.question;
+    document.getElementById("questionNote").textContent = question.note || "";
 
     const answerArea = document.getElementById("answerArea");
-
     answerArea.innerHTML = "";
 
-    // Hiển thị theo từng dạng câu hỏi.
     switch (question.type) {
-        case "single":
-            renderSingleQuestion(question, answerArea);
-            break;
-
-        case "multiple":
-            renderMultipleQuestion(question, answerArea);
-            break;
-
-        case "truefalse":
-            renderTrueFalseQuestion(question, answerArea);
-            break;
-
-        case "matching":
-            renderMatchingQuestion(question, answerArea);
-            break;
-
-        case "fill":
-            renderFillQuestion(question, answerArea);
-            break;
-
-        default:
-            answerArea.innerHTML =
-                "<p>Chưa hỗ trợ dạng câu hỏi này.</p>";
+        case "single": renderSingleQuestion(question, answerArea); break;
+        case "multiple": renderMultipleQuestion(question, answerArea); break;
+        case "truefalse": renderTrueFalseQuestion(question, answerArea); break;
+        case "matching": renderMatchingQuestion(question, answerArea); break;
+        case "fill": renderFillQuestion(question, answerArea); break;
+        default: answerArea.innerHTML = "<p>Chưa hỗ trợ dạng câu hỏi này.</p>";
     }
 
-    // Khôi phục kết quả nếu câu đã được kiểm tra.
     const feedbackBox = document.getElementById("feedbackBox");
-
     feedbackBox.classList.add("hidden");
     feedbackBox.innerHTML = "";
 
-    if (checkedResults[question.id]) {
+    if (checkedResults[question.id] !== undefined) {
         showFeedback(question);
         lockAnswerInputs();
     }
 
-    // Cập nhật trạng thái điều hướng.
-    document.getElementById("prevButton").disabled =
-        currentIndex === 0;
-
+    document.getElementById("prevButton").disabled = currentIndex === 0;
     document.getElementById("nextButton").textContent =
-        currentIndex === quizQuestions.length - 1
-            ? "Hoàn thành bài"
-            : "Câu tiếp →";
-
-    document.getElementById("checkButton").disabled =
-        Boolean(checkedResults[question.id]);
+        currentIndex === quizQuestions.length - 1 ? "Hoàn thành bài" : "Câu tiếp →";
+    document.getElementById("checkButton").disabled = checkedResults[question.id] !== undefined;
 
     renderQuestionGrid();
     updateProgress();
 }
 
-
-/* =====================================================
-   PHẦN 2.7 - TRẮC NGHIỆM MỘT ĐÁP ÁN
-===================================================== */
-
-// Cấu trúc:
-// type: "single"
-// options: [{id:"A", text:"..."}, ...]
-// answer: "A"
-
 function renderSingleQuestion(question, area) {
     const selected = currentAnswers[question.id];
-
     question.options.forEach(option => {
         const label = document.createElement("label");
-
         label.className = "answer-option";
-
         label.innerHTML = `
-            <input
-                type="radio"
-                name="singleAnswer"
-                value="${escapeHTML(option.id)}"
-                ${selected === option.id ? "checked" : ""}
-            >
-
-            <span>
-                <strong>${escapeHTML(option.id)}.</strong>
-                ${escapeHTML(option.text)}
-            </span>
+            <input type="radio" name="singleAnswer" value="${escapeHTML(option.id)}" ${selected === option.id ? "checked" : ""}>
+            <span><strong>${escapeHTML(option.id)}.</strong> ${escapeHTML(option.text)}</span>
         `;
-
         const input = label.querySelector("input");
-
         input.addEventListener("change", () => {
             currentAnswers[question.id] = input.value;
         });
-
         area.appendChild(label);
     });
 }
-
-
-/* =====================================================
-   PHẦN 2.8 - TRẮC NGHIỆM NHIỀU ĐÁP ÁN
-===================================================== */
-
-// Cấu trúc:
-// type: "multiple"
-// answer: ["A", "C"]
 
 function renderMultipleQuestion(question, area) {
     const selected = currentAnswers[question.id] || [];
-
-    question.options.forEach(option => {
-        const label = document.createElement("label");
-
-        label.className = "answer-option";
-
-        label.innerHTML = `
-            <input
-                type="checkbox"
-                value="${escapeHTML(option.id)}"
-                ${selected.includes(option.id) ? "checked" : ""}
-            >
-
-            <span>
-                <strong>${escapeHTML(option.id)}.</strong>
-                ${escapeHTML(option.text)}
-            </span>
-        `;
-
-        const input = label.querySelector("input");
-
-        input.addEventListener("change", () => {
-            const answers = [...area.querySelectorAll(
-                'input[type="checkbox"]:checked'
-            )].map(item => item.value);
-
-            currentAnswers[question.id] = answers;
-        });
-
-        area.appendChild(label);
-    });
-
     const note = document.createElement("p");
     note.className = "question-note";
     note.textContent = "Có thể chọn nhiều phương án.";
-    area.prepend(note);
+    area.appendChild(note);
+
+    question.options.forEach(option => {
+        const label = document.createElement("label");
+        label.className = "answer-option";
+        label.innerHTML = `
+            <input type="checkbox" value="${escapeHTML(option.id)}" ${selected.includes(option.id) ? "checked" : ""}>
+            <span><strong>${escapeHTML(option.id)}.</strong> ${escapeHTML(option.text)}</span>
+        `;
+        const input = label.querySelector("input");
+        input.addEventListener("change", () => {
+            const answers = [...area.querySelectorAll('input[type="checkbox"]:checked')].map(item => item.value);
+            currentAnswers[question.id] = answers;
+        });
+        area.appendChild(label);
+    });
 }
-
-
-/* =====================================================
-   PHẦN 2.9 - CÂU HỎI ĐÚNG / SAI
-===================================================== */
-
-// Cấu trúc:
-// type: "truefalse"
-// statements: [
-//   {text:"...", answer:true},
-//   {text:"...", answer:false}
-// ]
 
 function renderTrueFalseQuestion(question, area) {
     const selected = currentAnswers[question.id] || {};
-
     const list = document.createElement("div");
     list.className = "statement-list";
 
     question.statements.forEach((statement, index) => {
         const item = document.createElement("div");
         item.className = "statement-item";
-
         item.innerHTML = `
-            <div class="statement-text">
-                <strong>${index + 1}.</strong>
-                ${escapeHTML(statement.text)}
-            </div>
-
+            <div class="statement-text"><strong>${index + 1}.</strong> ${escapeHTML(statement.text)}</div>
             <div class="statement-choices">
-
                 <label>
-                    <input
-                        type="radio"
-                        name="tf_${index}"
-                        value="true"
-                        ${selected[index] === true ? "checked" : ""}
-                    >
-                    Đúng
+                    <input type="radio" name="tf_${index}" value="true" ${selected[index] === true ? "checked" : ""}> Đúng
                 </label>
-
                 <label>
-                    <input
-                        type="radio"
-                        name="tf_${index}"
-                        value="false"
-                        ${selected[index] === false ? "checked" : ""}
-                    >
-                    Sai
+                    <input type="radio" name="tf_${index}" value="false" ${selected[index] === false ? "checked" : ""}> Sai
                 </label>
-
             </div>
         `;
-
-        item.querySelectorAll("input").forEach(input => {
-            input.addEventListener("change", () => {
-                const answers = {
-                    ...(currentAnswers[question.id] || {})
-                };
-
-                answers[index] = input.value === "true";
-
-                currentAnswers[question.id] = answers;
+        item.querySelectorAll('input[type="radio"]').forEach(radio => {
+            radio.addEventListener("change", () => {
+                if (!currentAnswers[question.id]) currentAnswers[question.id] = {};
+                currentAnswers[question.id][index] = radio.value === "true";
             });
         });
-
         list.appendChild(item);
     });
-
     area.appendChild(list);
 }
 
-
-/* =====================================================
-   PHẦN 2.10 - CÂU HỎI GHÉP NỐI
-===================================================== */
-
-// Cấu trúc:
-// type: "matching"
-// pairs: [
-//   {left:"Nội dung A", right:"Đáp án A"},
-//   {left:"Nội dung B", right:"Đáp án B"}
-// ]
-//
-// Giá trị lưu là chỉ số của cặp gốc.
-// Cột phải được xáo trộn nhưng quan hệ đáp án không đổi.
-
 function renderMatchingQuestion(question, area) {
-    const pairs = question.pairs;
-
     const selected = currentAnswers[question.id] || {};
-
-    if (!question._rightOrder) {
-        question._rightOrder = shuffleArray(
-            pairs.map((pair, index) => index)
-        );
-    }
-
-    const rightOrder = question._rightOrder;
-
     const list = document.createElement("div");
     list.className = "match-list";
+    const rightOptions = question.options || question.pairs.map(p => p.right);
 
-    pairs.forEach((pair, index) => {
+    question.pairs.forEach((pair, index) => {
         const item = document.createElement("div");
         item.className = "match-item";
 
-        const optionsHTML = rightOrder.map(rightIndex => `
-            <option
-                value="${rightIndex}"
-                ${Number(selected[index]) === rightIndex ? "selected" : ""}
-            >
-                ${escapeHTML(pairs[rightIndex].right)}
-            </option>
-        `).join("");
+        const left = document.createElement("div");
+        left.className = "match-left";
+        left.innerHTML = `<strong>${index + 1}.</strong> ${escapeHTML(pair.left)}`;
 
-        item.innerHTML = `
-            <div class="match-left">
-                <strong>${index + 1}.</strong>
-                ${escapeHTML(pair.left)}
-            </div>
-
-            <select data-left-index="${index}">
-                <option value="">-- Chọn đáp án --</option>
-                ${optionsHTML}
-            </select>
-        `;
-
-        const select = item.querySelector("select");
+        const select = document.createElement("select");
+        select.innerHTML = `<option value="">-- Chọn đáp án --</option>` +
+            rightOptions.map(opt => `<option value="${escapeHTML(opt)}" ${selected[index] === opt ? "selected" : ""}>${escapeHTML(opt)}</option>`).join("");
 
         select.addEventListener("change", () => {
-            const answers = {
-                ...(currentAnswers[question.id] || {})
-            };
-
-            if (select.value === "") {
-                delete answers[index];
-            } else {
-                answers[index] = Number(select.value);
-            }
-
-            currentAnswers[question.id] = answers;
+            if (!currentAnswers[question.id]) currentAnswers[question.id] = {};
+            currentAnswers[question.id][index] = select.value;
         });
 
+        item.appendChild(left);
+        item.appendChild(select);
         list.appendChild(item);
     });
-
     area.appendChild(list);
 }
 
-
-/* =====================================================
-   PHẦN 2.11 - CÂU HỎI ĐIỀN VÀO CHỖ TRỐNG
-===================================================== */
-
-// Cấu trúc:
-// type: "fill"
-// blanks: [
-//   {answers:["đáp án chuẩn","đáp án tương đương"]}
-// ]
-//
-// Nếu chỉ có một chỗ trống, tạo một phần tử blanks.
-
 function renderFillQuestion(question, area) {
-    const selected = currentAnswers[question.id] || {};
-
-    const blanks = question.blanks || [];
-
-    blanks.forEach((blank, index) => {
-        const wrapper = document.createElement("div");
-        wrapper.style.marginBottom = "14px";
-
-        const label = document.createElement("label");
-
-        label.className = "question-note";
-        label.textContent = `Câu trả lời ${index + 1}`;
-
-        const input = document.createElement("input");
-
-        input.type = "text";
-        input.className = "fill-input";
-        input.placeholder = "Nhập câu trả lời...";
-        input.value = selected[index] || "";
-
-        input.addEventListener("input", () => {
-            const answers = {
-                ...(currentAnswers[question.id] || {})
-            };
-
-            answers[index] = input.value;
-
-            currentAnswers[question.id] = answers;
-        });
-
-        wrapper.appendChild(label);
-        wrapper.appendChild(input);
-
-        area.appendChild(wrapper);
+    const input = document.createElement("input");
+    input.type = "text";
+    input.className = "fill-input";
+    input.placeholder = "Nhập câu trả lời của bạn...";
+    input.value = currentAnswers[question.id] || "";
+    input.addEventListener("input", () => {
+        currentAnswers[question.id] = input.value;
     });
+    area.appendChild(input);
 }
-
-
-/* =====================================================
-   PHẦN 2.12 - KIỂM TRA ĐÁP ÁN
-===================================================== */
 
 function checkAnswer() {
     const question = getCurrentQuestion();
+    const userAns = currentAnswers[question.id];
+    let isCorrect = false;
 
-    if (checkedResults[question.id]) return;
-
-    const answer = currentAnswers[question.id];
-
-    if (answer === undefined || answer === null) {
-        alert("Bạn hãy chọn hoặc nhập đáp án trước khi kiểm tra.");
-        return;
+    if (question.type === "single") {
+        isCorrect = userAns === question.answer;
+    } else if (question.type === "multiple") {
+        isCorrect = sameArray(userAns || [], question.answer);
+    } else if (question.type === "truefalse") {
+        isCorrect = question.statements.every((st, idx) => userAns && userAns[idx] === st.answer);
+    } else if (question.type === "matching") {
+        isCorrect = question.pairs.every((p, idx) => userAns && userAns[idx] === p.right);
+    } else if (question.type === "fill") {
+        const expected = Array.isArray(question.answer) ? question.answer : [question.answer];
+        isCorrect = expected.some(ans => normalizeAnswer(userAns) === normalizeAnswer(ans));
     }
 
-    const isCorrect = evaluateAnswer(question, answer);
-
-    checkedResults[question.id] = {
-        correct: isCorrect
-    };
-
+    checkedResults[question.id] = isCorrect;
     showFeedback(question);
     lockAnswerInputs();
-
     document.getElementById("checkButton").disabled = true;
-
     renderQuestionGrid();
     updateProgress();
 }
 
-
-/* =====================================================
-   PHẦN 2.13 - ĐỐI CHIẾU ĐÁP ÁN
-===================================================== */
-
-function evaluateAnswer(question, userAnswer) {
-
-    // Trắc nghiệm một đáp án.
-    if (question.type === "single") {
-        return String(userAnswer) === String(question.answer);
-    }
-
-    // Trắc nghiệm nhiều đáp án.
-    if (question.type === "multiple") {
-        return sameArray(userAnswer, question.answer);
-    }
-
-    // Đúng / sai.
-    if (question.type === "truefalse") {
-        return question.statements.every((statement, index) => {
-            return userAnswer[index] === statement.answer;
-        }) && Object.keys(userAnswer).length ===
-            question.statements.length;
-    }
-
-    // Ghép nối.
-    if (question.type === "matching") {
-        return question.pairs.every((pair, index) => {
-            return Number(userAnswer[index]) === index;
-        }) && Object.keys(userAnswer).length ===
-            question.pairs.length;
-    }
-
-    // Điền vào chỗ trống.
-    if (question.type === "fill") {
-        return question.blanks.every((blank, index) => {
-            const acceptedAnswers = blank.answers || [];
-
-            const userValue = normalizeAnswer(userAnswer[index]);
-
-            return acceptedAnswers.some(
-                answer => normalizeAnswer(answer) === userValue
-            ) && userValue !== "";
-        }) && question.blanks.every((blank, index) =>
-            userAnswer[index] !== undefined &&
-            userAnswer[index] !== ""
-        );
-    }
-
-    return false;
-}
-
-
-/* =====================================================
-   PHẦN 2.14 - HIỂN THỊ ĐÁP ÁN ĐÚNG / SAI
-===================================================== */
-
-function getCorrectAnswerText(question) {
-
-    if (question.type === "single") {
-        const option = question.options.find(
-            item => String(item.id) === String(question.answer)
-        );
-
-        return option
-            ? `${option.id}. ${option.text}`
-            : String(question.answer);
-    }
-
-    if (question.type === "multiple") {
-        return question.answer.map(id => {
-            const option = question.options.find(
-                item => String(item.id) === String(id)
-            );
-
-            return option
-                ? `${option.id}. ${option.text}`
-                : id;
-        }).join("\n");
-    }
-
-    if (question.type === "truefalse") {
-        return question.statements.map((statement, index) =>
-            `${index + 1}. ${statement.text} — ${
-                statement.answer ? "Đúng" : "Sai"
-            }`
-        ).join("\n");
-    }
-
-    if (question.type === "matching") {
-        return question.pairs.map((pair, index) =>
-            `${index + 1}. ${pair.left} → ${pair.right}`
-        ).join("\n");
-    }
-
-    if (question.type === "fill") {
-        return question.blanks.map((blank, index) =>
-            `${index + 1}. ${blank.answers.join(" / ")}`
-        ).join("\n");
-    }
-
-    return "";
-}
-
 function showFeedback(question) {
-    const feedback = document.getElementById("feedbackBox");
+    const feedbackBox = document.getElementById("feedbackBox");
+    const isCorrect = checkedResults[question.id];
+    feedbackBox.classList.remove("hidden", "correct", "wrong");
+    feedbackBox.classList.add(isCorrect ? "correct" : "wrong");
 
-    const result = checkedResults[question.id];
-
-    feedback.classList.remove("hidden", "correct", "wrong");
-
-    if (result.correct) {
-        feedback.classList.add("correct");
-
-        feedback.innerHTML = `
-            <strong>✓ Chính xác!</strong>
-            <p>Bạn đã trả lời đúng câu hỏi này.</p>
-        `;
-    } else {
-        feedback.classList.add("wrong");
-
-        feedback.innerHTML = `
-            <strong>✗ Chưa chính xác!</strong>
-
-            <div class="correct-answer">
-                Đáp án đúng:
-
-                ${escapeHTML(
-                    getCorrectAnswerText(question)
-                )}
-            </div>
-        `;
+    let answerText = "";
+    if (!isCorrect) {
+        if (question.type === "single") {
+            answerText = `Đáp án đúng: ${question.answer}`;
+        } else if (question.type === "multiple") {
+            answerText = `Đáp án đúng: ${question.answer.join(", ")}`;
+        } else if (question.type === "truefalse") {
+            answerText = "Đáp án đúng:\n" + question.statements.map((s, i) => `${i + 1}. ${s.answer ? "Đúng" : "Sai"}`).join("\n");
+        } else if (question.type === "matching") {
+            answerText = "Đáp án đúng:\n" + question.pairs.map((p, i) => `${i + 1}. ${p.left} → ${p.right}`).join("\n");
+        } else if (question.type === "fill") {
+            answerText = `Đáp án đúng: ${Array.isArray(question.answer) ? question.answer.join(" / ") : question.answer}`;
+        }
     }
+
+    feedbackBox.innerHTML = `
+        <strong>${isCorrect ? "Chính xác!" : "Chưa chính xác!"}</strong>
+        ${answerText ? `<div class="correct-answer">${escapeHTML(answerText)}</div>` : ""}
+    `;
 }
-
-
-/* =====================================================
-   PHẦN 2.15 - KHÓA CÂU HỎI SAU KHI KIỂM TRA
-===================================================== */
 
 function lockAnswerInputs() {
-    const area = document.getElementById("answerArea");
-
-    area.querySelectorAll("input, select").forEach(input => {
-        input.disabled = true;
-    });
-
-    area.querySelectorAll(".answer-option").forEach(label => {
-        label.classList.add("disabled");
+    document.querySelectorAll("#answerArea input, #answerArea select").forEach(el => {
+        el.disabled = true;
     });
 }
-
-
-/* =====================================================
-   PHẦN 2.16 - CHUYỂN CÂU TRƯỚC / CÂU TIẾP
-===================================================== */
 
 function previousQuestion() {
     if (currentIndex > 0) {
@@ -1924,3342 +1286,68 @@ function nextQuestion() {
         currentIndex++;
         renderQuestion();
     } else {
-        showResults();
+        finishQuiz();
     }
 }
 
-// Chuyển nhanh tới câu hỏi bất kỳ.
-function goToQuestion(index) {
-    if (index < 0 || index >= quizQuestions.length) return;
-
-    currentIndex = index;
-
-    renderQuestion();
-}
-
-
-/* =====================================================
-   PHẦN 2.17 - DANH SÁCH CÂU HỎI
-===================================================== */
-
 function renderQuestionGrid() {
     const grid = document.getElementById("questionGrid");
-
     grid.innerHTML = "";
-
-    quizQuestions.forEach((question, index) => {
-
-        const button = document.createElement("button");
-
-        button.className = "question-index";
-        button.textContent = index + 1;
-
-        if (checkedResults[question.id]) {
-            button.classList.add(
-                checkedResults[question.id].correct
-                    ? "correct"
-                    : "wrong"
-            );
-        }
-
-        if (index === currentIndex) {
-            button.classList.add("current");
-        }
-
-        button.title = checkedResults[question.id]
-            ? checkedResults[question.id].correct
-                ? "Đã trả lời đúng"
-                : "Đã trả lời sai"
-            : "Chưa kiểm tra";
-
-        button.addEventListener("click", () => {
-            goToQuestion(index);
+    quizQuestions.forEach((q, idx) => {
+        const btn = document.createElement("button");
+        btn.className = "question-index";
+        btn.textContent = idx + 1;
+        if (idx === currentIndex) btn.classList.add("current");
+        if (checkedResults[q.id] === true) btn.classList.add("correct");
+        if (checkedResults[q.id] === false) btn.classList.add("wrong");
+        btn.addEventListener("click", () => {
+            currentIndex = idx;
+            renderQuestion();
         });
-
-        grid.appendChild(button);
+        grid.appendChild(btn);
     });
 }
 
-
-/* =====================================================
-   PHẦN 2.18 - THANH TIẾN TRÌNH
-===================================================== */
-
 function updateProgress() {
+    const answeredCount = Object.keys(checkedResults).length;
     const total = quizQuestions.length;
-
-    const checked = Object.keys(checkedResults).length;
-
-    const percentage = total > 0
-        ? (checked / total) * 100
-        : 0;
-
-    document.getElementById("progressBar").style.width =
-        percentage + "%";
-
-    document.getElementById("progressText").textContent =
-        `${checked}/${total} câu đã kiểm tra`;
+    document.getElementById("progressText").textContent = `${answeredCount}/${total} câu`;
+    document.getElementById("progressBar").style.width = total > 0 ? `${(answeredCount / total) * 100}%` : "0%";
 }
 
-
-/* =====================================================
-   PHẦN 2.19 - TỔNG KẾT KẾT QUẢ
-===================================================== */
-
-function calculateResults() {
+function finishQuiz() {
     let correct = 0;
     let wrong = 0;
+    wrongQuestionIds = [];
 
-    quizQuestions.forEach(question => {
-        const result = checkedResults[question.id];
-
-        if (!result) return;
-
-        if (result.correct) {
+    quizQuestions.forEach(q => {
+        if (checkedResults[q.id] === true) {
             correct++;
-        } else {
+        } else if (checkedResults[q.id] === false) {
             wrong++;
+            wrongQuestionIds.push(q.id);
         }
     });
 
     const unanswered = quizQuestions.length - correct - wrong;
-
-    const score = quizQuestions.length > 0
-        ? (correct / quizQuestions.length) * 10
-        : 0;
-
-    return {
-        correct,
-        wrong,
-        unanswered,
-        score: score.toFixed(2)
-    };
-}
-
-function showResults() {
-    const results = calculateResults();
-
-    document.getElementById("finalScore").textContent =
-        `${results.score}/10`;
-
-    document.getElementById("correctCount").textContent =
-        results.correct;
-
-    document.getElementById("wrongCount").textContent =
-        results.wrong;
-
-    document.getElementById("unansweredCount").textContent =
-        results.unanswered;
-
-    wrongQuestionIds = quizQuestions
-        .filter(question =>
-            checkedResults[question.id] &&
-            !checkedResults[question.id].correct
-        )
-        .map(question => question.id);
-
-    const retryButton = document.getElementById("retryWrongButton");
-
-    retryButton.disabled = wrongQuestionIds.length === 0;
-
+    document.getElementById("finalScore").textContent = `${correct}/${quizQuestions.length}`;
+    document.getElementById("correctCount").textContent = correct;
+    document.getElementById("wrongCount").textContent = wrong;
+    document.getElementById("unansweredCount").textContent = unanswered;
+    document.getElementById("retryWrongButton").disabled = wrongQuestionIds.length === 0;
     showScreen("resultScreen");
 }
 
-
-/* =====================================================
-   PHẦN 2.20 - LÀM LẠI TOÀN BỘ
-===================================================== */
-
 function retryAll() {
-    const questions = quizQuestions.map(question => {
-        // Xóa thứ tự ghép nối cũ để xáo trộn lại.
-        delete question._rightOrder;
-        return question;
-    });
-
-    startQuiz(questions);
+    startQuiz(quizQuestions);
 }
-
-
-/* =====================================================
-   PHẦN 2.21 - CHỈ LÀM LẠI CÂU SAI
-===================================================== */
 
 function retryWrong() {
-    const questions = wrongQuestionIds
-        .map(id => getQuestionById(id))
-        .filter(Boolean);
-
-    if (questions.length === 0) {
-        alert("Không có câu trả lời sai để làm lại.");
-        return;
-    }
-
-    questions.forEach(question => {
-        delete question._rightOrder;
-    });
-
-    currentMode = "wrong";
-
-    startQuiz(questions);
-
-    document.getElementById("quizTitle").textContent =
-        "Ôn tập lại các câu đã trả lời sai";
+    const wrongQuestions = wrongQuestionIds.map(id => getQuestionById(id)).filter(Boolean);
+    startQuiz(wrongQuestions);
 }
 
-
-/* =====================================================
-   PHẦN 2.22 - KHỞI TẠO WEBSITE
-===================================================== */
-
-function initializeWebsite() {
-    renderHome();
-
-    showScreen("homeScreen");
-}
-
-document.addEventListener("DOMContentLoaded", initializeWebsite);
-
+document.addEventListener("DOMContentLoaded", renderHome);
 </script>
-
-<script>
-
-/* =====================================================
-   PHẦN 3 - DỮ LIỆU CÂU HỎI BÀI 1 VÀ BÀI 2
-   Tổng: 55 câu
-===================================================== */
-
-QUESTION_DATA.push(
-
-/* =====================================================
-   BÀI 1 - QUẢN TRỊ TÁC NGHIỆP TMĐT
-   26 CÂU
-===================================================== */
-
-// BÀI 1 - CÂU 1
-{
-    id: "B1_C01",
-    lesson: 1,
-    type: "truefalse",
-    question: "Câu 1: Xác định đúng hoặc sai cho các nhận định sau:",
-    statements: [
-        {
-            text: "Doanh nghiệp kết hợp kinh doanh truyền thống và TMĐT phải tích hợp các quy trình tác nghiệp truyền thống và điện tử.",
-            answer: true
-        },
-        {
-            text: "Quản trị tác nghiệp chỉ bao gồm chức năng kiểm soát, không bao gồm lập kế hoạch.",
-            answer: false
-        },
-        {
-            text: "Quản trị tác nghiệp trong môi trường điện tử được xem là nhân tố quyết định thành bại của doanh nghiệp TMĐT.",
-            answer: true
-        },
-        {
-            text: "Quản trị tác nghiệp TMĐT giúp nhân viên nắm rõ nhiệm vụ và quy trình vận hành.",
-            answer: true
-        }
-    ]
-},
-
-// BÀI 1 - CÂU 2
-{
-    id: "B1_C02",
-    lesson: 1,
-    type: "truefalse",
-    question: "Câu 2: Xác định đúng hoặc sai cho các nhận định sau:",
-    statements: [
-        {
-            text: "TMĐT cho phép hoạt động kinh doanh diễn ra 24/7 thông qua website và Internet.",
-            answer: true
-        },
-        {
-            text: "Khi kinh doanh TMĐT, doanh nghiệp không cần tin học hóa hoạt động nội bộ.",
-            answer: false
-        },
-        {
-            text: "Thị trường Internet có biên giới rõ ràng nên chỉ doanh nghiệp lớn mới mở rộng thị trường được.",
-            answer: false
-        },
-        {
-            text: "Hệ thống thông tin như quản lý hàng, quản lý khách hàng, quản lý đơn hàng là cần thiết cho kinh doanh TMĐT.",
-            answer: true
-        }
-    ]
-},
-
-// BÀI 1 - CÂU 3
-{
-    id: "B1_C03",
-    lesson: 1,
-    type: "matching",
-    question: "Câu 3: Ghép yếu tố thông tin với tác động tương ứng.",
-    note: "Các yếu tố tác động (dùng để thả):",
-    pairs: [
-        {
-            left: "Thông tin từ khách hàng",
-            right: "Thay đổi quy trình chăm sóc khách hàng"
-        },
-        {
-            left: "Thông tin từ nhà cung cấp",
-            right: "Hỗ trợ lựa chọn nguồn hàng, giảm lưu kho"
-        },
-        {
-            left: "Điện tử hóa giao dịch",
-            right: "Hỗ trợ kinh doanh 24/7"
-        },
-        {
-            left: "Thông tin từ thị trường",
-            right: "Giúp nắm bắt nhu cầu, xu thế, đối thủ"
-        }
-    ]
-},
-
-// BÀI 1 - CÂU 4
-{
-    id: "B1_C04",
-    lesson: 1,
-    type: "fill",
-    question: "Câu 4: Điền từ thích hợp vào chỗ trống.",
-    note: "1. Việc tự động hóa các giao dịch thông qua website và Internet giúp hoạt động kinh doanh được thực hiện ____________ mà không mất thêm nhiều chi phí biến đổi.\n\n2. Quản trị tác nghiệp TMĐT là việc sử dụng kết hợp _____________ và các công nghệ số hóa để thực thi các hoạt động quản trị cần thiết.",
-    blanks: [
-        {
-            answers: ["24/7"]
-        },
-        {
-            answers: ["internnet"]
-        }
-    ]
-},
-
-// BÀI 1 - CÂU 5
-{
-    id: "B1_C05",
-    lesson: 1,
-    type: "matching",
-    question: "Câu 5: Ghép yếu tố thông tin với tác động tương ứng.",
-    pairs: [
-        {
-            left: "Thông tin từ thị trường",
-            right: "Giúp nắm bắt nhu cầu, xu thế, đối thủ"
-        },
-        {
-            left: "Điện tử hóa giao dịch",
-            right: "Hỗ trợ kinh doanh 24/7"
-        },
-        {
-            left: "Thông tin từ khách hàng",
-            right: "Thay đổi quy trình chăm sóc khách hàng"
-        },
-        {
-            left: "Thông tin từ nhà cung cấp",
-            right: "Hỗ trợ lựa chọn nguồn hàng, giảm lưu kho"
-        }
-    ]
-},
-
-// BÀI 1 - CÂU 6
-{
-    id: "B1_C06",
-    lesson: 1,
-    type: "single",
-    question: "Câu 6: Trong kinh doanh TMĐT, hệ thống thông tin có vai trò nào sau đây?",
-    options: [
-        {id: "A", text: "Chỉ dùng cho hoạt động marketing"},
-        {id: "B", text: "Chỉ phục vụ lưu trữ dữ liệu kế toán"},
-        {id: "C", text: "Làm giảm hoàn toàn nhu cầu phối hợp giữa các bộ phận"},
-        {id: "D", text: "Cải thiện hiệu năng vận hành, hỗ trợ ra quyết định và tạo ưu thế cạnh tranh"}
-    ],
-    answer: "D"
-},
-
-// BÀI 1 - CÂU 7
-{
-    id: "B1_C07",
-    lesson: 1,
-    type: "truefalse",
-    question: "Câu 7: Xác định đúng hoặc sai cho các nhận định sau:",
-    statements: [
-        {
-            text: "Mô hình kinh doanh TMĐT không ảnh hưởng đến quy trình tác nghiệp của doanh nghiệp.",
-            answer: false
-        },
-        {
-            text: "Khi xây dựng quy trình tác nghiệp TMĐT, nhà quản lý cần chủ động, linh hoạt và sáng tạo.",
-            answer: true
-        },
-        {
-            text: "TMĐT làm thay đổi hệ thống sản xuất từ sản xuất hàng loạt sang sản xuất theo yêu cầu của khách hàng.",
-            answer: true
-        },
-        {
-            text: "Các mô hình kinh doanh TMĐT khác nhau sẽ đặt ra các yêu cầu khác nhau đối với quy trình tác nghiệp.",
-            answer: true
-        }
-    ]
-},
-
-// BÀI 1 - CÂU 8
-{
-    id: "B1_C08",
-    lesson: 1,
-    type: "truefalse",
-    question: "Câu 8: Xác định đúng hoặc sai cho các nhận định sau:",
-    statements: [
-        {
-            text: "Doanh nghiệp triển khai TMĐT không cần xem xét lại cơ cấu tổ chức.",
-            answer: false
-        },
-        {
-            text: "Hệ thống thông tin tích hợp có thể hỗ trợ các quy trình tác nghiệp liên thông giữa các bộ phận.",
-            answer: true
-        },
-        {
-            text: "Ở giai đoạn hoạt động tùy biến, doanh nghiệp thường chưa có bộ phận chuyên trách TMĐT.",
-            answer: true
-        },
-        {
-            text: "Ở giai đoạn chính thức hóa, TMĐT đã khẳng định vai trò và doanh nghiệp hình thành bộ phận chính thức quản lý hoạt động TMĐT.",
-            answer: true
-        }
-    ]
-},
-
-// BÀI 1 - CÂU 9
-{
-    id: "B1_C09",
-    lesson: 1,
-    type: "matching",
-    question: "Câu 9: Ghép mô hình kinh doanh TMĐT ở cột A với nội dung phù hợp ở cột B.",
-    pairs: [
-        {
-            left: "Service Provider",
-            right: "Nhà cung cấp dịch vụ"
-        },
-        {
-            left: "Content Provider",
-            right: "Nhà cung cấp nội dung số"
-        },
-        {
-            left: "E-tailer",
-            right: "Bán lẻ điện tử"
-        },
-        {
-            left: "Portal",
-            right: "Cổng doanh nghiệp"
-        }
-    ]
-},
-
-// BÀI 1 - CÂU 10
-{
-    id: "B1_C10",
-    lesson: 1,
-    type: "matching",
-    question: "Câu 10: Ghép giai đoạn phát triển tổ chức TMĐT với đặc điểm tương ứng.",
-    pairs: [
-        {
-            left: "Hoạt động tùy biến",
-            right: "Chưa có bộ phận chuyên trách, hoạt động rải rác"
-        },
-        {
-            left: "Chính thức hóa",
-            right: "Hình thành bộ phận chính thức quản lý TMĐT"
-        },
-        {
-            left: "Tập trung các nỗ lực",
-            right: "Đã hình thành một số bộ phận tham gia kinh doanh TMĐT"
-        },
-        {
-            left: "Thể chế hóa năng lực",
-            right: "TMĐT liên kết với hoạt động cốt lõi của doanh nghiệp"
-        }
-    ]
-},
-
-// BÀI 1 - CÂU 11
-{
-    id: "B1_C11",
-    lesson: 1,
-    type: "single",
-    question: "Câu 11: Mô hình giao dịch TMĐT B2B là giao dịch được tiến hành:",
-    options: [
-        {
-            id: "A",
-            text: "Giữa hai doanh nghiệp thông qua Internet, mạng truyền thông và các phương tiện điện tử khác"
-        },
-        {
-            id: "B",
-            text: "Giữa doanh nghiệp với người tiêu dùng cuối cùng"
-        },
-        {
-            id: "C",
-            text: "Giữa cá nhân với cá nhân"
-        },
-        {
-            id: "D",
-            text: "Chỉ giữa doanh nghiệp với cơ quan nhà nước"
-        }
-    ],
-    answer: "A"
-},
-
-// BÀI 1 - CÂU 12
-{
-    id: "B1_C12",
-    lesson: 1,
-    type: "truefalse",
-    question: "Câu 12: Cho các nhận định sau về quản trị tác nghiệp thương mại điện tử, xác định đúng/sai:",
-    statements: [
-        {
-            text: "Quản trị tác nghiệp TMĐT chỉ tập trung vào hoạt động bán hàng trực tuyến và không liên quan đến các chức năng quản trị khác.",
-            answer: false
-        },
-        {
-            text: "Quản trị tác nghiệp là quá trình thiết kế, vận hành và liên tục hoàn thiện hệ thống nhằm tạo ra và cung cấp hàng hóa, dịch vụ.",
-            answer: true
-        },
-        {
-            text: "Đối với doanh nghiệp kết hợp kinh doanh truyền thống và TMĐT, quản trị tác nghiệp cần tích hợp các quy trình tác nghiệp truyền thống và điện tử một cách tối ưu.",
-            answer: true
-        }
-    ]
-},
-
-// BÀI 1 - CÂU 13
-{
-    id: "B1_C13",
-    lesson: 1,
-    type: "truefalse",
-    question: "Câu 13: Cho các nhận định sau về khung quản trị tác nghiệp trong kinh doanh thương mại điện tử, xác định đúng/sai:",
-    statements: [
-        {
-            text: "Công tác quản trị tác nghiệp TMĐT thường bao gồm các nội dung như quản trị bán hàng, quản trị mua hàng, quản trị dự trữ hàng hóa và cung ứng dịch vụ.",
-            answer: true
-        },
-        {
-            text: "Khi triển khai TMĐT, doanh nghiệp không cần điện tử hóa các hoạt động nội bộ vì giao dịch chủ yếu diễn ra trên Internet.",
-            answer: false
-        },
-        {
-            text: "Hệ thống thông tin như quản lý đơn hàng, quản lý khách hàng và quản lý hàng hóa đóng vai trò quan trọng trong việc vận hành quy trình tác nghiệp.",
-            answer: true
-        }
-    ]
-},
-
-// BÀI 1 - CÂU 14
-{
-    id: "B1_C14",
-    lesson: 1,
-    type: "truefalse",
-    question: "Câu 14: Một doanh nghiệp bán lẻ truyền thống triển khai website bán hàng trực tuyến. Tuy nhiên, doanh nghiệp vẫn xử lý đơn hàng thủ công bằng giấy tờ, không kết nối dữ liệu giữa website và kho hàng. Hãy xác định các nhận định sau là Đúng hay Sai:",
-    statements: [
-        {
-            text: "Doanh nghiệp nên xây dựng hệ thống thông tin tích hợp để đồng bộ dữ liệu đơn hàng, tồn kho và giao hàng nhằm nâng cao hiệu quả tác nghiệp.",
-            answer: true
-        },
-        {
-            text: "Trong trường hợp này, việc ứng dụng thương mại điện tử đã hoàn toàn số hóa quy trình tác nghiệp của doanh nghiệp.",
-            answer: false
-        },
-        {
-            text: "Doanh nghiệp có thể gặp tình trạng bán vượt số lượng tồn kho thực tế do dữ liệu không được cập nhật tự động giữa website và kho hàng.",
-            answer: true
-        }
-    ]
-},
-
-// BÀI 1 - CÂU 15
-{
-    id: "B1_C15",
-    lesson: 1,
-    type: "truefalse",
-    question: "Câu 15: Một công ty kinh doanh trực tuyến nhận thấy khách hàng thường yêu cầu sản phẩm được cá nhân hóa theo sở thích riêng. Ban lãnh đạo quyết định điều chỉnh quy trình sản xuất và bán hàng để đáp ứng nhu cầu này. Hãy xác định các nhận định sau là Đúng hay Sai:",
-    statements: [
-        {
-            text: "Quyết định cải tiến quy trình để đáp ứng yêu cầu cá nhân hóa giúp doanh nghiệp nâng cao khả năng cạnh tranh trên môi trường thương mại điện tử.",
-            answer: true
-        },
-        {
-            text: "Khi nhu cầu khách hàng thay đổi, doanh nghiệp không cần thay đổi quy trình tác nghiệp nếu hệ thống bán hàng trực tuyến vẫn hoạt động bình thường.",
-            answer: false
-        },
-        {
-            text: "Việc điều chỉnh quy trình sản xuất theo yêu cầu khách hàng thể hiện tác động của TMĐT trong việc chuyển từ sản xuất hàng loạt sang sản xuất linh hoạt hơn.",
-            answer: true
-        }
-    ]
-},
-
-// BÀI 1 - CÂU 16
-{
-    id: "B1_C16",
-    lesson: 1,
-    type: "single",
-    question: "Câu 16: Hệ thống hoạch định nguồn lực doanh nghiệp trong quản trị.",
-    options: [
-        {id: "A", text: "CRM"},
-        {id: "B", text: "ERP"},
-        {id: "C", text: "RFID"},
-        {id: "D", text: "SCM"}
-    ],
-    answer: "B"
-},
-
-// BÀI 1 - CÂU 17
-{
-    id: "B1_C17",
-    lesson: 1,
-    type: "single",
-    question: "Câu 17: Mô hình kinh doanh TMĐT được hiểu là:",
-    options: [
-        {id: "A", text: "Mô hình chỉ áp dụng cho doanh nghiệp sản xuất"},
-        {id: "B", text: "Mô hình chỉ dành cho doanh nghiệp lớn"},
-        {id: "C", text: "Mô hình kinh doanh sử dụng Internet và công nghệ web để thực hiện kinh doanh"},
-        {id: "D", text: "Mô hình kinh doanh chỉ sử dụng cửa hàng vật lý"}
-    ],
-    answer: "C"
-},
-
-// BÀI 1 - CÂU 18
-{
-    id: "B1_C18",
-    lesson: 1,
-    type: "single",
-    question: "Câu 18: Theo Anh/ Chị, nội dung nào sau đây thuộc mô hình kinh doanh TMĐT B2C?",
-    options: [
-        {id: "A", text: "Service Provider"},
-        {id: "B", text: "Industry Consortia"},
-        {id: "C", text: "Chuỗi cung ứng ngược"},
-        {id: "D", text: "E-distributor"}
-    ],
-    answer: "A"
-},
-
-// BÀI 1 - CÂU 19
-{
-    id: "B1_C19",
-    lesson: 1,
-    type: "single",
-    question: "Câu 19: Theo em, tái cấu trúc quy trình nghiệp vụ (BPR) là:",
-    options: [
-        {id: "A", text: "Tự động hóa quy trình thủ công hiện tại mà không thay đổi bản chất"},
-        {id: "B", text: "Chỉ tin học hóa một vài khâu nhỏ trong doanh nghiệp"},
-        {id: "C", text: "Suy nghĩ lại căn bản và thiết kế lại triệt để các quy trình nghiệp vụ để đạt cải thiện đáng kể"},
-        {id: "D", text: "Chỉ thay đổi giao diện website bán hàng"}
-    ],
-    answer: "C"
-},
-
-// BÀI 1 - CÂU 20
-{
-    id: "B1_C20",
-    lesson: 1,
-    type: "truefalse",
-    question: "Câu 20: Xác định đúng hoặc sai cho các nhận định sau (Bộ 1):",
-    statements: [
-        {
-            text: "Sàn điện tử trực tiếp giúp người mua là bộ phận quan trọng trong các thị trường B2B.",
-            answer: true
-        },
-        {
-            text: "Một số mô hình kinh doanh B2B dựa vào bán hàng không phụ thuộc vào chuỗi cung ứng mạng.",
-            answer: true
-        },
-        {
-            text: "Mô hình B2B chỉ thích hợp bán hàng qua quản lý.",
-            answer: false
-        },
-        {
-            text: "Các dịch vụ thiết kế là mang lại giá trị gia tăng cho doanh nghiệp trực tuyến quản lý trực tiếp.",
-            answer: true
-        }
-    ]
-},
-
-// BÀI 1 - CÂU 21
-{
-    id: "B1_C21",
-    lesson: 1,
-    type: "truefalse",
-    question: "Câu 21: Xác định đúng sai cho các nhận định sau (Bộ 1):",
-    statements: [
-        {
-            text: "Mua sắm qua mạng bao gồm các yếu tố như: tìm kiếm, đặt hàng, giao hàng và thanh toán.",
-            answer: true
-        },
-        {
-            text: "Chuỗi cung ứng trong TMĐT chỉ liên quan đến dịch vụ vận chuyển và lưu kho.",
-            answer: false
-        },
-        {
-            text: "BPR nên xem xét lại cấu trúc cấp thay đổi quy trình nghiệp vụ.",
-            answer: true
-        },
-        {
-            text: "Cắt giảm trung gian là yếu tố cốt lõi của cấu trúc kênh phân phối TMĐT hiện đại.",
-            answer: true
-        }
-    ]
-},
-
-// BÀI 1 - CÂU 22
-{
-    id: "B1_C22",
-    lesson: 1,
-    type: "matching",
-    question: "Câu 22: Ghép loại hình giao dịch B2B với nội dung phù hợp",
-    pairs: [
-        {
-            left: "Bên mua chủ đạo",
-            right: "Một người mua từ nhiều người bán"
-        },
-        {
-            left: "Thương mại hợp tác",
-            right: "Truyền thông, chia sẻ thông tin, thiết kế và lập kế hoạch giữa các đối tác"
-        },
-        {
-            left: "Qua trung gian (sàn giao dịch)",
-            right: "Nhiều người bán cho nhiều người mua"
-        },
-        {
-            left: "Bên bán chủ đạo",
-            right: "Một người bán cho nhiều người mua"
-        }
-    ]
-},
-
-// BÀI 1 - CÂU 23
-{
-    id: "B1_C23",
-    lesson: 1,
-    type: "matching",
-    question: "Câu 23: Ghép mức độ thay đổi quy trình với nội dung đúng",
-    pairs: [
-        {
-            left: "BPI",
-            right: "Tối ưu hóa quy trình hiện có"
-        },
-        {
-            left: "BPA",
-            right: "Tự động hóa cách làm việc thủ công hiện tại"
-        },
-        {
-            left: "BPR",
-            right: "Xem xét tổng thể và thiết kế lại triệt để quy trình"
-        },
-        {
-            left: "Đón đầu (anticipatory)",
-            right: "Chủ động thay đổi để nâng cao hiệu quả hoặc tạo lợi thế cạnh tranh"
-        }
-    ]
-},
-
-// BÀI 1 - CÂU 24
-{
-    id: "B1_C24",
-    lesson: 1,
-    type: "truefalse",
-    question: "Câu 24: Xác định đúng hoặc sai cho các nhận định sau (Bộ 1):",
-    statements: [
-        {
-            text: "Bán lẻ điện tử trực tiếp tới người tiêu dùng là bộ phận quan trọng nhất trong các hình thức giao dịch B2C.",
-            answer: true
-        },
-        {
-            text: "Một ưu điểm của bán lẻ điện tử là địa điểm bán hàng không ảnh hưởng nhiều đến hoạt động thương mại.",
-            answer: true
-        },
-        {
-            text: "Mô hình B2C chỉ phù hợp với hàng hóa có giá trị lớn.",
-            answer: false
-        },
-        {
-            text: "Giao dịch B2B có thể diễn ra trực tiếp giữa các doanh nghiệp hoặc thông qua bên thứ ba.",
-            answer: true
-        }
-    ]
-},
-
-// BÀI 1 - CÂU 25
-{
-    id: "B1_C25",
-    lesson: 1,
-    type: "truefalse",
-    question: "Câu 25: Xác định đúng hoặc sai c.ho các nhận định sau:",
-    statements: [
-        {
-            text: "Mua sắm qua mạng bao gồm yêu cầu mua hàng, ủy quyền, đặt hàng, giao hàng và thanh toán.",
-            answer: true
-        },
-        {
-            text: "Chuỗi cung ứng trong TMĐT chỉ liên quan đến đầu ra, không liên quan đến đầu vào.",
-            answer: false
-        },
-        {
-            text: "BPI, BPA và BPR là ba mức độ tiếp cận thay đổi quy trình tác nghiệp.",
-            answer: true
-        },
-        {
-            text: "ERP hỗ trợ doanh nghiệp từ khâu dự báo nhu cầu đến phân phối và bán hàng.",
-            answer: true
-        }
-    ]
-},
-
-// BÀI 1 - CÂU 26
-{
-    id: "B1_C26",
-    lesson: 1,
-    type: "matching",
-    question: "Câu 26: Ghép nội dung với mô tả phù hợp",
-    pairs: [
-        {
-            left: "JIT",
-            right: "Hệ thống cung ứng đúng lúc, giảm tối đa tồn kho."
-        },
-        {
-            left: "ERP",
-            right: "Hệ thống hoạch định nguồn lực doanh nghiệp."
-        },
-        {
-            left: "Chuỗi cung ứng (Upstream Supply Chain)",
-            right: "Quản lý nguồn nguyên liệu từ nhà cung cấp vào doanh nghiệp."
-        },
-        {
-            left: "Chuỗi phân phối (Downstream Supply Chain)",
-            right: "Quản lý nguồn hàng từ doanh nghiệp đến khách hàng, trung gian."
-        }
-    ]
-},
-
-
-/* =====================================================
-   BÀI 2 - QUẢN LÝ KHO HÀNG TRONG TMĐT
-   29 CÂU
-===================================================== */
-
-// BÀI 2 - CÂU 1
-{
-    id: "B2_C01",
-    lesson: 2,
-    type: "single",
-    question: "Câu 1: Kho hàng trong thương mại điện tử được hiểu là gì?",
-    options: [
-        {id: "A", text: "Cơ sở logistics dùng để dự trữ, bảo quản và chuẩn bị hàng hóa"},
-        {id: "B", text: "Nơi bán hàng trực tiếp cho khách"},
-        {id: "C", text: "Nơi quảng cáo sản phẩm"},
-        {id: "D", text: "Nơi sản xuất hàng hóa"}
-    ],
-    answer: "A"
-},
-
-// BÀI 2 - CÂU 2
-{
-    id: "B2_C02",
-    lesson: 2,
-    type: "fill",
-    question: "Câu 2: Điền từ vào chỗ trống",
-    note: "Quản lý kho hàng trong TMĐT bao gồm hoạt động _______ nhu cầu và lập kế hoạch đơn hàng.",
-    blanks: [
-        {answers: ["Dự đoán"]}
-    ]
-},
-
-// BÀI 2 - CÂU 3
-{
-    id: "B2_C03",
-    lesson: 2,
-    type: "matching",
-    question: "Câu 3: Ghép chức năng kho hàng với mô tả phù hợp",
-    pairs: [
-        {
-            left: "Bảo vệ số lượng và chất lượng hàng",
-            right: "Bảo quản"
-        },
-        {
-            left: "Tập hợp hàng lẻ thành lô lớn",
-            right: "Gom hàng"
-        },
-        {
-            left: "Tách và kết hợp hàng thành đơn hoàn chỉnh",
-            right: "Phối hợp hàng hóa"
-        }
-    ]
-},
-
-// BÀI 2 - CÂU 4
-{
-    id: "B2_C04",
-    lesson: 2,
-    type: "matching",
-    question: "Câu 4: Ghép hoạt động quản lý kho với nội dung",
-    pairs: [
-        {
-            left: "Thu thập và phân tích dữ liệu",
-            right: "Quản lý dữ liệu"
-        },
-        {
-            left: "Lấy hàng và giao cho khách",
-            right: "Xử lý đơn hàng"
-        },
-        {
-            left: "Theo dõi số lượng tồn kho",
-            right: "Quản lý kho"
-        }
-    ]
-},
-
-// BÀI 2 - CÂU 5
-{
-    id: "B2_C05",
-    lesson: 2,
-    type: "matching",
-    question: "Câu 5: Ghép vai trò với ý nghĩa",
-    pairs: [
-        {
-            left: "Đáp ứng kịp thời khách hàng",
-            right: "Đảm bảo hàng hóa"
-        },
-        {
-            left: "Phối hợp với marketing",
-            right: "Phối hợp bộ phận"
-        },
-        {
-            left: "Lập kế hoạch tồn kho",
-            right: "Dự báo nhu cầu"
-        }
-    ]
-},
-
-// BÀI 2 - CÂU 6
-{
-    id: "B2_C06",
-    lesson: 2,
-    type: "single",
-    question: "Câu 6: WMS (Warehouse Management System) là gì?",
-    options: [
-        {id: "A", text: "Hệ thống quản lý kho hàng"},
-        {id: "B", text: "Hệ thống kế toán"},
-        {id: "C", text: "Hệ thống quản lý nhân sự"},
-        {id: "D", text: "Hệ thống bán hàng online"}
-    ],
-    answer: "A"
-},
-
-// BÀI 2 - CÂU 7
-{
-    id: "B2_C07",
-    lesson: 2,
-    type: "single",
-    question: "Câu 7: Lợi ích chính của hệ thống WMS là gì?",
-    options: [
-        {id: "A", text: "Tự động hóa và tối ưu hóa quản lý kho"},
-        {id: "B", text: "Giảm khả năng kiểm soát kho"},
-        {id: "C", text: "Tăng chi phí vận hành"},
-        {id: "D", text: "Giảm tốc độ xử lý đơn hàng"}
-    ],
-    answer: "A"
-},
-
-// BÀI 2 - CÂU 8
-{
-    id: "B2_C08",
-    lesson: 2,
-    type: "matching",
-    question: "Câu 8: Ghép công nghệ với chức năng",
-    pairs: [
-        {
-            left: "Quản lý toàn bộ hoạt động kho",
-            right: "WMS"
-        },
-        {
-            left: "Nhận diện bằng sóng radio",
-            right: "RFID"
-        },
-        {
-            left: "Quét mã để lấy thông tin sản phẩm",
-            right: "Barcode"
-        }
-    ]
-},
-
-// BÀI 2 - CÂU 9
-{
-    id: "B2_C09",
-    lesson: 2,
-    type: "matching",
-    question: "Câu 9: Ghép thành phần RFID với chức năng",
-    pairs: [
-        {
-            left: "Thu và truyền tín hiệu",
-            right: "Máy đọc"
-        },
-        {
-            left: "Xử lý dữ liệu",
-            right: "Phần mềm"
-        },
-        {
-            left: "Lưu trữ thông tin",
-            right: "Thẻ RFID"
-        }
-    ]
-},
-
-// BÀI 2 - CÂU 10
-{
-    id: "B2_C10",
-    lesson: 2,
-    type: "matching",
-    question: "Câu 10: Ghép lợi ích với công nghệ",
-    pairs: [
-        {
-            left: "Nhập dữ liệu nhanh",
-            right: "Barcode"
-        },
-        {
-            left: "Theo dõi từ xa",
-            right: "RFID"
-        },
-        {
-            left: "Tối ưu vận hành kho",
-            right: "WMS"
-        }
-    ]
-},
-
-// BÀI 2 - CÂU 11
-{
-    id: "B2_C11",
-    lesson: 2,
-    type: "single",
-    question: "Câu 11: Phương thức JIT (Just-In-Time) có đặc điểm gì nổi bật?",
-    options: [
-        {id: "A", text: "Lưu trữ hàng hóa lâu dài"},
-        {id: "B", text: "Không cần nhà cung cấp"},
-        {id: "C", text: "Tăng tối đa lượng tồn kho"},
-        {id: "D", text: "Sản xuất khi có nhu cầu thực tế"}
-    ],
-    answer: "D"
-},
-
-// BÀI 2 - CÂU 12
-{
-    id: "B2_C12",
-    lesson: 2,
-    type: "single",
-    question: "Câu 12: Nguyên tắc của phương pháp FIFO là gì?",
-    options: [
-        {id: "A", text: "Xuất ngẫu nhiên"},
-        {id: "B", text: "Nhập trước – xuất trước"},
-        {id: "C", text: "Không theo thứ tự"},
-        {id: "D", text: "Nhập sau – xuất trước"}
-    ],
-    answer: "B"
-},
-
-// BÀI 2 - CÂU 13
-{
-    id: "B2_C13",
-    lesson: 2,
-    type: "matching",
-    question: "Câu 13: Ghép phương pháp với đặc điểm",
-    pairs: [
-        {
-            left: "Nhập trước xuất trước",
-            right: "FIFO"
-        },
-        {
-            left: "Sản xuất theo nhu cầu",
-            right: "JIT"
-        },
-        {
-            left: "Nhập sau xuất trước",
-            right: "LIFO"
-        }
-    ]
-},
-
-// BÀI 2 - CÂU 14
-{
-    id: "B2_C14",
-    lesson: 2,
-    type: "matching",
-    question: "Câu 14: Ghép phương pháp với ứng dụng",
-    pairs: [
-        {
-            left: "Hàng dễ hư hỏng",
-            right: "FIFO"
-        },
-        {
-            left: "Giảm tồn kho",
-            right: "JIT"
-        },
-        {
-            left: "Điều chỉnh giá gần nhất",
-            right: "LIFO"
-        }
-    ]
-},
-
-// BÀI 2 - CÂU 15
-{
-    id: "B2_C15",
-    lesson: 2,
-    type: "single",
-    question: "Câu 15: Mục tiêu chính của quản lý hàng tồn kho là gì?",
-    options: [
-        {id: "A", text: "Tăng thời gian giao hàng"},
-        {id: "B", text: "Đảm bảo sản xuất và kinh doanh liên tục"},
-        {id: "C", text: "Giảm số lượng hàng bán"},
-        {id: "D", text: "Tăng chi phí lưu kho"}
-    ],
-    answer: "B"
-},
-
-// BÀI 2 - CÂU 16
-{
-    id: "B2_C16",
-    lesson: 2,
-    type: "single",
-    question: "Câu 16: Tại sao doanh nghiệp cần có kho hàng?",
-    options: [
-        {id: "A", text: "Để lưu trữ hàng hóa khi cung và cầu không đồng bộ"},
-        {id: "B", text: "Để giảm số lượng hàng hóa"},
-        {id: "C", text: "Do cung và cầu luôn đồng bộ"},
-        {id: "D", text: "Để tăng chi phí vận hành"}
-    ],
-    answer: "A"
-},
-
-// BÀI 2 - CÂU 17
-{
-    id: "B2_C17",
-    lesson: 2,
-    type: "single",
-    question: "Câu 17: Chức năng nào sau đây KHÔNG phải của kho hàng?",
-    options: [
-        {id: "A", text: "Phối hợp hàng hóa"},
-        {id: "B", text: "Gom hàng"},
-        {id: "C", text: "Bảo quản hàng hóa"},
-        {id: "D", text: "Quảng cáo sản phẩm"}
-    ],
-    answer: "D"
-},
-
-// BÀI 2 - CÂU 18
-{
-    id: "B2_C18",
-    lesson: 2,
-    type: "fill",
-    question: "Câu 18: Điền từ vào chỗ trống",
-    note: "Kho hàng là cơ sở logistics thực hiện việc __________, bảo quản và chuẩn bị hàng hóa.",
-    blanks: [
-        {answers: ["Dự trữ"]}
-    ]
-},
-
-// BÀI 2 - CÂU 19
-{
-    id: "B2_C19",
-    lesson: 2,
-    type: "fill",
-    question: "Câu 19: Điền từ vào chỗ trống",
-    note: "Một trong các chức năng của kho hàng là __________ hàng hóa từ nhiều nguồn khác nhau.",
-    blanks: [
-        {answers: ["Gom"]}
-    ]
-},
-
-// BÀI 2 - CÂU 20
-{
-    id: "B2_C20",
-    lesson: 2,
-    type: "fill",
-    question: "Câu 20: Điền từ vào chỗ trống",
-    note: "Quản lý kho hiệu quả giúp nâng cao __________ khách hàng.",
-    blanks: [
-        {answers: ["Trải nghiệm"]}
-    ]
-},
-
-// BÀI 2 - CÂU 21
-{
-    id: "B2_C21",
-    lesson: 2,
-    type: "single",
-    question: "Câu 21: Điểm khác biệt của RFID so với mã vạch là gì?",
-    options: [
-        {id: "A", text: "RFID có thể đọc từ khoảng cách xa"},
-        {id: "B", text: "RFID không đọc được từ xa"},
-        {id: "C", text: "RFID cần tiếp xúc trực tiếp"},
-        {id: "D", text: "RFID không lưu trữ dữ liệu"}
-    ],
-    answer: "A"
-},
-
-// BÀI 2 - CÂU 22
-{
-    id: "B2_C22",
-    lesson: 2,
-    type: "single",
-    question: "Câu 22: Mã vạch (Barcode) được sử dụng chủ yếu để làm gì?",
-    options: [
-        {id: "A", text: "Lưu trữ video"},
-        {id: "B", text: "Tăng giá sản phẩm"},
-        {id: "C", text: "Trang trí sản phẩm"},
-        {id: "D", text: "Nhận diện và quản lý thông tin sản phẩm"}
-    ],
-    answer: "D"
-},
-
-// BÀI 2 - CÂU 23
-{
-    id: "B2_C23",
-    lesson: 2,
-    type: "fill",
-    question: "Câu 23: Điền từ vào chỗ trống",
-    note: "RFID sử dụng __________ để truyền và nhận dữ liệu.",
-    blanks: [
-        {answers: ["Sóng radio"]}
-    ]
-},
-
-// BÀI 2 - CÂU 24
-{
-    id: "B2_C24",
-    lesson: 2,
-    type: "single",
-    question: "Câu 24: Phương pháp LIFO phù hợp với trường hợp nào?\nĐÁP NÀO XUẤT HIỆN ĐẦU TIÊN THÌ CHỌN",
-    options: [
-        {id: "A", text: "Điều chỉnh giá theo chi phí gần nhất"},
-        {id: "B", text: "Hàng dễ hư hỏng"},
-        {id: "C", text: "Hàng cần xuất theo thứ tự thời gian"},
-        {id: "D", text: "Điều chỉnh giá theo chi phí gần nhất"}
-    ],
-    answer: "A"
-},
-
-// BÀI 2 - CÂU 25
-{
-    id: "B2_C25",
-    lesson: 2,
-    type: "fill",
-    question: "Câu 25: Điền vào chỗ trống",
-    note: "LIFO là phương pháp __________ trước.\n\nFIFO là nguyên tắc _________ trước.",
-    blanks: [
-        {answers: ["nhập sau xuất"]},
-        {answers: ["nhập trước xuất"]}
-    ]
-},
-
-// BÀI 2 - CÂU 26
-{
-    id: "B2_C26",
-    lesson: 2,
-    type: "fill",
-    question: "Câu 26: Điền vào chỗ trống",
-    note: "JIT yêu cầu sự phối hợp chặt chẽ với __________ để cung cấp hàng đúng thời điểm.",
-    blanks: [
-        {answers: ["Nhà cung cấp"]}
-    ]
-},
-
-// BÀI 2 - CÂU 27
-{
-    id: "B2_C27",
-    lesson: 2,
-    type: "fill",
-    question: "Câu 27: WMS giúp doanh nghiệp ________ các hoạt động trong kho từ đầu vào đến đầu ra.",
-    blanks: [
-        {answers: ["Quản lý"]}
-    ]
-},
-
-// BÀI 2 - CÂU 28
-{
-    id: "B2_C28",
-    lesson: 2,
-    type: "fill",
-    question: "Câu 28: Mã vạch giúp nhập dữ liệu nhanh và _____ hơn so với thủ công.",
-    blanks: [
-        {answers: ["Chính xác"]}
-    ]
-},
-
-// BÀI 2 - CÂU 29
-{
-    id: "B2_C29",
-    lesson: 2,
-    type: "fill",
-    question: "Câu 29: JIT giúp giảm thiểu lượng hàng ____ trong kho.",
-    blanks: [
-        {answers: ["Tồn kho"]}
-    ]
-}
-
-);
-
-
-/* =====================================================
-   KIỂM TRA SỐ LƯỢNG DỮ LIỆU SAU KHI THÊM
-===================================================== */
-
-console.log("Đã nạp dữ liệu Bài 1 và Bài 2.");
-
-console.log(
-    "Số câu Bài 1:",
-    QUESTION_DATA.filter(q => q.lesson === 1).length
-);
-
-console.log(
-    "Số câu Bài 2:",
-    QUESTION_DATA.filter(q => q.lesson === 2).length
-);
-
-console.log(
-    "Tổng số câu hiện có:",
-    QUESTION_DATA.length
-);
-
-</script>
-
-<script>
-QUESTION_DATA.push(
-
-/* =========================
-   BÀI 3 – 31 CÂU
-========================= */
-
-{
-  id: "B3_1", lesson: 3, type: "matching",
-  question: "Ghép nối hình thức quản lý đơn hàng với đặc điểm tương ứng",
-  pairs: [
-    { left: "Quản lý theo chức năng", right: "Phân chia theo bộ phận nghiệp vụ." },
-    { left: "Quản lý trực tiếp", right: "Chia nhân viên thành các nhóm nhỏ dưới sự giám sát của trưởng nhóm." },
-    { left: "Quản lý theo sản phẩm", right: "Quản lý theo từng nhóm sản phẩm." },
-    { left: "Quản lý theo địa lý", right: "Phân chia khách hàng theo khu vực." }
-  ]
-},
-
-{
-  id: "B3_2", lesson: 3, type: "matching",
-  question: "Ghép nối rủi ro trong quản lý đơn hàng với biểu hiện của rủi ro",
-  pairs: [
-    { left: "Rủi ro mất thông tin đơn hàng", right: "Không biết đơn hàng đang ở giai đoạn nào." },
-    { left: "Rủi ro thất thoát đơn hàng", right: "Bỏ sót đơn hàng khi số lượng đơn tăng cao." },
-    { left: "Rủi ro không hiển thị hàng tồn kho", right: "Giao hàng chậm hoặc không đủ hàng." },
-    { left: "Rủi ro chọn và phân loại đơn hàng", right: "Gửi sai sản phẩm hoặc sai số lượng." }
-  ]
-},
-
-{
-  id: "B3_3", lesson: 3, type: "matching",
-  question: "Ghép nối nguyên nhân với loại rủi ro tương ứng",
-  pairs: [
-    { left: "Xử lý đơn hàng không theo thứ tự.", right: "Đơn hàng chồng chéo." },
-    { left: "Nhập dữ liệu đơn hàng thủ công.", right: "Rủi ro chọn và phân loại đơn hàng." },
-    { left: "Không cập nhật tồn kho kịp thời.", right: "Rủi ro không hiển thị hàng tồn kho." },
-    { left: "Không gắn mã theo dõi đơn hàng.", right: "Rủi ro mất thông tin đơn hàng." }
-  ]
-},
-
-{
-  id: "B3_4", lesson: 3, type: "fill",
-  question: "Quản lý đơn hàng là quá trình theo dõi và _____ tất cả các công đoạn của đơn hàng.",
-  blanks: [{ answers: ["Xử lý", "xử lý"] }]
-},
-
-{
-  id: "B3_5", lesson: 3, type: "fill",
-  question: "Việc _____ nhu cầu giúp doanh nghiệp tránh thiếu hoặc dư hàng tồn kho.",
-  blanks: [{ answers: ["Dự đoán", "dự đoán"] }]
-},
-
-{
-  id: "B3_6", lesson: 3, type: "fill",
-  question: "Không có mã theo dõi sẽ khiến doanh nghiệp không thể _____ trạng thái đơn hàng.",
-  blanks: [{ answers: ["Theo dõi", "theo dõi"] }]
-},
-
-{
-  id: "B3_7", lesson: 3, type: "matching",
-  question: "Ghép nối khái niệm với nội dung mô tả phù hợp",
-  pairs: [
-    { left: "Trải nghiệm mua hàng liền mạch.", right: "Tạo trải nghiệm mua sắm thuận tiện cho khách hàng." },
-    { left: "Quản lý đơn hàng.", right: "Theo dõi và xử lý đơn hàng từ khi nhận đến sau bán hàng." },
-    { left: "Quản lý chi phí.", right: "Giảm chi phí nhân công và vận chuyển." },
-    { left: "Dự báo nhu cầu.", right: "Dự đoán số lượng sản phẩm cần cung ứng." }
-  ]
-},
-
-{
-  id: "B3_8", lesson: 3, type: "truefalse",
-  question: "Xác định các nhận định sau là Đúng hay Sai",
-  statements: [
-    { text: "Quản lý theo chức năng là hình thức phân chia nhân viên theo các bộ phận nghiệp vụ dựa trên tính chất công việc.", answer: true },
-    { text: "Quản lý đơn hàng chỉ có vai trò đối với hoạt động bán hàng mà không ảnh hưởng đến chi phí vận hành của doanh nghiệp.", answer: false },
-    { text: "Quản lý đơn hàng là quá trình theo dõi và xử lý các công đoạn từ lấy hàng, đóng gói, vận chuyển đến xử lý sau bán hàng.", answer: true }
-  ]
-},
-
-{
-  id: "B3_9", lesson: 3, type: "single",
-  question: "Bước đầu tiên trong quy trình quản lý đơn hàng là gì?",
-  options: [
-    { id: "A", text: "Vận chuyển." },
-    { id: "B", text: "Tiếp nhận đơn hàng." },
-    { id: "C", text: "Xử lý đơn hàng." },
-    { id: "D", text: "Hậu mãi." }
-  ],
-  answer: "B"
-},
-
-{
-  id: "B3_10", lesson: 3, type: "single",
-  question: "Nội dung nào cần kiểm tra khi tiếp nhận đơn hàng?",
-  options: [
-    { id: "A", text: "Thông tin sản phẩm." },
-    { id: "B", text: "Phương thức thanh toán." },
-    { id: "C", text: "Tất cả các đáp án trên." },
-    { id: "D", text: "Thông tin khách hàng." }
-  ],
-  answer: "C"
-},
-
-{
-  id: "B3_11", lesson: 3, type: "single",
-  question: "Mục đích chính của hoạt động quản lý đơn hàng trong thương mại điện tử là gì?",
-  options: [
-    { id: "A", text: "Chỉ theo dõi doanh thu bán hàng." },
-    { id: "B", text: "Chỉ quản lý hoạt động marketing." },
-    { id: "C", text: "Chỉ quản lý kho hàng." },
-    { id: "D", text: "Theo dõi và xử lý các công đoạn để hoàn tất đơn hàng." }
-  ],
-  answer: "D"
-},
-
-{
-  id: "B3_12", lesson: 3, type: "fill",
-  question: "Bước đầu tiên trong quy trình quản lý đơn hàng là _____ đơn hàng.",
-  blanks: [{ answers: ["Tiếp nhận", "tiếp nhận"] }]
-},
-
-{
-  id: "B3_13", lesson: 3, type: "fill",
-  question: "Phương pháp FIFO có nghĩa là _____ trước xuất trước.",
-  blanks: [{ answers: ["Nhập", "nhập"] }]
-},
-
-{
-  id: "B3_14", lesson: 3, type: "fill",
-  question: "Hệ thống OMS giúp _____ tất cả các đơn hàng từ nhiều kênh bán hàng.",
-  blanks: [{ answers: ["Theo dõi", "theo dõi"] }]
-},
-
-{
-  id: "B3_15", lesson: 3, type: "truefalse",
-  question: "Một cửa hàng trực tuyến không cập nhật số lượng tồn kho thường xuyên. Nhiều khách hàng đã đặt mua sản phẩm nhưng sau đó được thông báo hết hàng. Cho biết các nhận định sau đúng hay sai:",
-  statements: [
-    { text: "Việc kiểm soát hàng tồn kho tốt có thể giúp giảm tình trạng hủy đơn hàng.", answer: true },
-    { text: "Đây là biểu hiện của rủi ro không hiển thị chính xác hàng tồn kho.", answer: true },
-    { text: "Tình huống trên không ảnh hưởng đến trải nghiệm mua sắm của khách hàng.", answer: false }
-  ]
-},
-
-{
-  id: "B3_16a", lesson: 3, type: "matching",
-  question: "Ghép nối ý nghĩa của quản lý đơn hàng với lợi ích tương ứng",
-  pairs: [
-    { left: "Giảm thiểu rủi ro và tối ưu chi phí.", right: "Kiểm soát đơn hàng và giảm sai sót." },
-    { left: "Tăng trưởng doanh thu.", right: "Hỗ trợ phân tích dữ liệu bán hàng và dự báo doanh thu." },
-    { left: "Xây dựng trải nghiệm mua hàng liền mạch.", right: "Nâng cao sự hài lòng và giữ chân khách hàng." },
-    { left: "Dự đoán nhu cầu.", right: "Dự báo chính xác lượng hàng cần cung cấp." }
-  ]
-},
-
-{
-  id: "B3_16b", lesson: 3, type: "single",
-  question: "Quản lý đơn hàng trong thương mại điện tử là gì?",
-  options: [
-    { id: "A", text: "Quản lý nhân sự" },
-    { id: "B", text: "Quản lý hoạt động marketing" },
-    { id: "C", text: "Theo dõi và xử lý toàn bộ quá trình đơn hàng" },
-    { id: "D", text: "Quản lý tài chính doanh nghiệp" }
-  ],
-  answer: "C"
-},
-
-{
-  id: "B3_17", lesson: 3, type: "single",
-  question: "Rủi ro nào xảy ra khi không có mã theo dõi đơn hàng?",
-  options: [
-    { id: "A", text: "Giảm chi phí" },
-    { id: "B", text: "Tăng doanh thu" },
-    { id: "C", text: "Tăng tốc độ giao hàng" },
-    { id: "D", text: "Không theo dõi được trạng thái đơn hàng" }
-  ],
-  answer: "D"
-},
-
-{
-  id: "B3_18", lesson: 3, type: "single",
-  question: "Hoạt động nào thuộc bước xử lý đơn hàng?",
-  options: [
-    { id: "A", text: "Tuyển dụng nhân viên" },
-    { id: "B", text: "Phân tích tài chính" },
-    { id: "C", text: "Đóng gói hàng hóa" },
-    { id: "D", text: "Lập kế hoạch marketing" }
-  ],
-  answer: "C"
-},
-
-{
-  id: "B3_19", lesson: 3, type: "truefalse",
-  question: "Cho biết các nhận định sau đúng hay sai:",
-  statements: [
-    { text: "Quản lý đơn hàng hiệu quả có thể góp phần tăng doanh thu cho doanh nghiệp.", answer: true },
-    { text: "Không gắn mã theo dõi đơn hàng có thể dẫn đến mất thông tin đơn hàng.", answer: true }
-  ]
-},
-
-{
-  id: "B3_20", lesson: 3, type: "fill",
-  question: "Bước đầu tiên trong quy trình quản lý đơn hàng là …………….",
-  blanks: [{ answers: ["Tiếp nhận đơn hàng", "tiếp nhận đơn hàng"] }]
-},
-
-{
-  id: "B3_21", lesson: 3, type: "matching",
-  question: "Ghép loại rủi ro với biểu hiện của nó",
-  pairs: [
-    { left: "Rủi ro mất thông tin đơn hàng.", right: "Không theo dõi được trạng thái đơn hàng." },
-    { left: "Rủi ro vận chuyển đơn hàng.", right: "Giao hàng sai hoặc chi phí vận chuyển cao." },
-    { left: "Rủi ro thất thoát đơn hàng.", right: "Bỏ sót đơn hàng khi số lượng đơn tăng." }
-  ]
-},
-
-{
-  id: "B3_22", lesson: 3, type: "single",
-  question: "Một cửa hàng trực tuyến không cập nhật số lượng tồn kho thường xuyên. Nhiều khách hàng đã đặt mua sản phẩm nhưng sau đó được thông báo hết hàng. Hình thức quản lý đơn hàng nào phân chia khách hàng theo từng khu vực để áp dụng phương pháp quản lý phù hợp?",
-  options: [
-    { id: "A", text: "Quản lý theo chức năng" },
-    { id: "B", text: "Quản lý theo địa lý" },
-    { id: "C", text: "Quản lý trực tiếp" },
-    { id: "D", text: "Quản lý theo sản phẩm" }
-  ],
-  answer: "B"
-},
-
-{
-  id: "B3_23", lesson: 3, type: "single",
-  question: "Lợi ích nào dưới đây thể hiện vai trò của quản lý đơn hàng đối với việc dự đoán nhu cầu?",
-  options: [
-    { id: "A", text: "Giúp doanh nghiệp tránh tồn kho quá nhiều hoặc thiếu hàng." },
-    { id: "B", text: "Tăng giá bán sản phẩm." },
-    { id: "C", text: "Giảm chi phí quảng cáo." },
-    { id: "D", text: "Tăng số lượng nhân viên bán hàng." }
-  ],
-  answer: "A"
-},
-
-{
-  id: "B3_24", lesson: 3, type: "matching",
-  question: "Ghép nối ý nghĩa của quản lý đơn hàng với lợi ích tương ứng",
-  pairs: [
-    { left: "Giảm thiểu rủi ro và tối ưu chi phí.", right: "Kiểm soát đơn hàng và giảm sai sót." },
-    { left: "Tăng trưởng doanh thu.", right: "Hỗ trợ phân tích dữ liệu bán hàng và dự báo doanh thu." },
-    { left: "Xây dựng trải nghiệm mua hàng liền mạch.", right: "Nâng cao sự hài lòng và giữ chân khách hàng." },
-    { left: "Dự đoán nhu cầu.", right: "Dự báo chính xác lượng hàng cần cung cấp." }
-  ]
-},
-
-{
-  id: "B3_25", lesson: 3, type: "single",
-  question: "Đâu là mục tiêu chính của quản lý đơn hàng?",
-  options: [
-    { id: "A", text: "Đảm bảo giao hàng đúng và hiệu quả" },
-    { id: "B", text: "Tăng chi phí" },
-    { id: "C", text: "Tăng quảng cáo" },
-    { id: "D", text: "Giảm nhân lực" }
-  ],
-  answer: "A"
-},
-
-{
-  id: "B3_26", lesson: 3, type: "single",
-  question: "Yếu tố nào giúp giảm sai sót trong quản lý đơn hàng?",
-  options: [
-    { id: "A", text: "Sử dụng hệ thống quản lý" },
-    { id: "B", text: "Giảm số lượng đơn hàng" },
-    { id: "C", text: "Không kiểm tra thông tin" },
-    { id: "D", text: "Làm thủ công" }
-  ],
-  answer: "A"
-},
-
-{
-  id: "B3_27", lesson: 3, type: "truefalse",
-  question: "Cho biết các nhận định sau đúng hay sai:",
-  statements: [
-    { text: "Dự đoán nhu cầu giúp doanh nghiệp lập kế hoạch hàng tồn kho hiệu quả hơn.", answer: true },
-    { text: "Quản lý đơn hàng chỉ liên quan đến việc giao hàng cho khách.", answer: false },
-    { text: "Quản lý đơn hàng có ảnh hưởng đến trải nghiệm mua sắm của khách hàng.", answer: true }
-  ]
-},
-
-{
-  id: "B3_28", lesson: 3, type: "single",
-  question: "Hoạt động nào KHÔNG thuộc quản lý đơn hàng?",
-  options: [
-    { id: "A", text: "Vận chuyển" },
-    { id: "B", text: "Đóng gói" },
-    { id: "C", text: "Xử lý sau bán" },
-    { id: "D", text: "Tuyển dụng nhân sự" }
-  ],
-  answer: "D"
-},
-
-{
-  id: "B3_29", lesson: 3, type: "single",
-  question: "Quản trị tác nghiệp TMĐT là việc:",
-  options: [
-    { id: "A", text: "Thực hiện các nhiệm vụ tác nghiệp trong hoạt động TMĐT bằng cách kết hợp Internet và công nghệ số hóa" },
-    { id: "B", text: "Chỉ ứng dụng mạng xã hội vào bán hàng" },
-    { id: "C", text: "Chỉ quản lý website bán hàng của doanh nghiệp" },
-    { id: "D", text: "Chuyển toàn bộ hoạt động doanh nghiệp sang hình thức trực tiếp" }
-  ],
-  answer: "A"
-},
-
-{
-  id: "B3_30", lesson: 3, type: "single",
-  question: "Khi doanh nghiệp chỉ chuyên hoạt động TMĐT, nhiệm vụ của quản trị tác nghiệp tập trung chủ yếu vào:",
-  options: [
-    { id: "A", text: "Chỉ tập trung vào quảng cáo số" },
-    { id: "B", text: "Loại bỏ mọi hoạt động truyền thống" },
-    { id: "C", text: "Giảm hoàn toàn chi phí nhân sự" },
-    { id: "D", text: "Xây dựng và vận hành các quy trình tác nghiệp trên các mô hình kinh doanh cụ thể" }
-  ],
-  answer: "D"
-},
-
-{
-  id: "B3_31", lesson: 3, type: "fill",
-  question: "Điền từ thích hợp vào chỗ trống",
-  note: "1) Một cửa hàng trực tuyến bán mỹ phẩm trực tiếp cho người tiêu dùng cuối cùng thông qua website. Đây là mô hình ....\n\n2) Doanh nghiệp sử dụng một hệ thống tích hợp để quản lý kế toán, bán hàng, tồn kho và sản xuất trên cùng một nền tảng. Hệ thống đó là .....\n\n3) Một công ty sản xuất linh kiện điện tử thực hiện giao dịch mua bán với các doanh nghiệp khác thông qua Internet. Mô hình này được gọi là .....",
-  blanks: [
-    { answers: ["B2C"] },
-    { answers: ["ERP"] },
-    { answers: ["B2B"] }
-  ]
-},
-
-/* =========================
-   BÀI 4 – 29 CÂU
-========================= */
-
-{
-  id: "B4_1", lesson: 4, type: "single",
-  question: "Trong chuỗi cung ứng hàng hóa, đối tượng nào có chức năng sản xuất ra sản phẩm để cung cấp cho thị trường?",
-  options: [
-    { id: "A", text: "Nhà sản xuất" },
-    { id: "B", text: "Khách hàng" },
-    { id: "C", text: "Nhà phân phối" },
-    { id: "D", text: "Nhà bán lẻ" }
-  ],
-  answer: "A"
-},
-
-{
-  id: "B4_2", lesson: 4, type: "single",
-  question: "Chuỗi cung ứng giản đơn gồm những thành phần nào?",
-  options: [
-    { id: "A", text: "Nhà cung ứng – Nhà sản xuất – Khách hàng" },
-    { id: "B", text: "Nhà cung ứng – Nhà sản xuất – Nhà phân phối – Khách hàng" },
-    { id: "C", text: "Nhà cung ứng – Nhà phân phối – Nhà bán lẻ" },
-    { id: "D", text: "Nhà sản xuất – Nhà bán lẻ – Khách hàng" }
-  ],
-  answer: "A"
-},
-
-{
-  id: "B4_3", lesson: 4, type: "single",
-  question: "Hình thức liên kết nào trong chuỗi cung ứng giúp doanh nghiệp tập trung vào năng lực cốt lõi và hợp tác với các đối tác bên ngoài?",
-  options: [
-    { id: "A", text: "Liên kết ảo" },
-    { id: "B", text: "Liên kết ngang" },
-    { id: "C", text: "Liên kết dọc" },
-    { id: "D", text: "Liên kết nội bộ" }
-  ],
-  answer: "A"
-},
-
-{
-  id: "B4_4", lesson: 4, type: "matching",
-  question: "Ghép loại nhà cung cấp dịch vụ với hoạt động tương ứng",
-  pairs: [
-    { left: "Dịch vụ khác", right: "Quảng cáo, nghiên cứu thị trường" },
-    { left: "Dịch vụ vận tải và kho", right: "Vận chuyển và lưu kho hàng hóa" },
-    { left: "Dịch vụ tài chính", right: "Cho vay và phân tích tín dụng" }
-  ]
-},
-
-{
-  id: "B4_5", lesson: 4, type: "matching",
-  question: "Ghép hình thức liên kết với đặc điểm",
-  pairs: [
-    { left: "Liên kết dọc", right: "Doanh nghiệp cố gắng kiểm soát phần lớn các yếu tố trong chuỗi cung ứng" },
-    { left: "Liên kết ảo", right: "Hợp tác với các đối tác có thế mạnh riêng" }
-  ]
-},
-
-{
-  id: "B4_6", lesson: 4, type: "fill",
-  question: "Một doanh nghiệp tự sản xuất sản phẩm từ nguyên liệu mua của một nhà cung cấp và bán trực tiếp cho khách hàng. Mô hình này được gọi là chuỗi cung ứng [..........]",
-  blanks: [{ answers: ["giản đơn", "Giản đơn"] }]
-},
-
-{
-  id: "B4_7", lesson: 4, type: "matching",
-  question: "Ghép hoạt động với mục tiêu chính",
-  pairs: [
-    { left: "Vận tải", right: "Vận chuyển hàng hóa" },
-    { left: "Sản xuất", right: "Tạo ra sản phẩm đáp ứng nhu cầu" },
-    { left: "Tồn kho", right: "Xác định mức tồn trữ hợp lý" },
-    { left: "Thông tin", right: "Thu thập và chia sẻ dữ liệu" }
-  ]
-},
-
-{
-  id: "B4_8", lesson: 4, type: "matching",
-  question: "Ghép phương thức vận tải với đặc điểm phù hợp",
-  pairs: [
-    { left: "Xe tải", right: "Linh hoạt, có thể đến nhiều nơi" },
-    { left: "Tàu thủy", right: "Chậm nhưng chi phí thấp" },
-    { left: "Máy bay", right: "Nhanh nhất nhưng chi phí cao" }
-  ]
-},
-
-{
-  id: "B4_9", lesson: 4, type: "matching",
-  question: "Ghép loại tồn kho với ý nghĩa",
-  pairs: [
-    { left: "Tồn kho an toàn", right: "Phòng ngừa rủi ro do sai lệch dự báo" },
-    { left: "Tồn kho chu kỳ", right: "Đáp ứng nhu cầu giữa các lần mua hàng" },
-    { left: "Tồn kho theo mùa", right: "Đáp ứng nhu cầu tăng đột biến theo mùa" }
-  ]
-},
-
-{
-  id: "B4_10", lesson: 4, type: "matching",
-  question: "Ghép phương pháp lưu kho với đặc điểm",
-  pairs: [
-    { left: "Tồn trữ theo lô", right: "Hàng hóa liên quan đến cùng khách hàng được lưu cùng nhau" },
-    { left: "Cross-docking", right: "Hàng hóa được chuyển trực tiếp lên xe tải" },
-    { left: "SKU", right: "Sản phẩm cùng loại được lưu cùng nhau" }
-  ]
-},
-
-{
-  id: "B4_11", lesson: 4, type: "fill",
-  question: "Doanh nghiệp dự báo nhu cầu bánh trung thu sẽ tăng mạnh vào tháng 8 âm lịch nên chủ động tăng lượng hàng dự trữ trước đó. Đây là hình thức tồn kho ___________.",
-  blanks: [{ answers: ["theo mùa", "Theo mùa"] }]
-},
-
-{
-  id: "B4_12", lesson: 4, type: "single",
-  question: "Mô hình quản lý chuỗi cung ứng nào tập trung vào việc loại bỏ lãng phí và giảm chi phí trong toàn bộ chuỗi cung ứng?",
-  options: [
-    { id: "A", text: "Lean" },
-    { id: "B", text: "SCOR" },
-    { id: "C", text: "PDCA" },
-    { id: "D", text: "Agile" }
-  ],
-  answer: "A"
-},
-
-{
-  id: "B4_13", lesson: 4, type: "fill",
-  question: "Một doanh nghiệp hoạt động trong thị trường ổn định muốn giảm tồn kho, cắt giảm lãng phí và tối ưu chi phí vận hành. Doanh nghiệp nên áp dụng mô hình ___________.",
-  blanks: [{ answers: ["Lean", "lean"] }]
-},
-
-{
-  id: "B4_14", lesson: 4, type: "fill",
-  question: "Sau khi triển khai một quy trình mới, doanh nghiệp tiến hành đánh giá kết quả đạt được so với mục tiêu ban đầu trước khi đưa ra điều chỉnh. Đây là bước ___________ trong mô hình PDCA.",
-  blanks: [{ answers: ["Check", "check"] }]
-},
-
-{
-  id: "B4_15", lesson: 4, type: "fill",
-  question: "Một doanh nghiệp kinh doanh thời trang trực tuyến thường xuyên điều chỉnh kế hoạch sản xuất theo phản hồi và xu hướng mua sắm mới của khách hàng. Mô hình quản lý chuỗi cung ứng phù hợp nhất là ___________.",
-  blanks: [{ answers: ["Agile", "agile"] }]
-},
-
-{
-  id: "B4_16", lesson: 4, type: "matching",
-  question: "Ghép đối tượng trong chuỗi cung ứng với chức năng phù hợp",
-  pairs: [
-    { left: "Nhà sản xuất", right: "Sản xuất hàng hóa" },
-    { left: "Nhà bán lẻ", right: "Bán sản phẩm với số lượng nhỏ" },
-    { left: "Nhà cung ứng", right: "Cung cấp đầu vào cho sản xuất" },
-    { left: "Khách hàng", right: "Mua và sử dụng sản phẩm" }
-  ]
-},
-
-{
-  id: "B4_17", lesson: 4, type: "matching",
-  question: "Ghép loại chuỗi cung ứng với đặc điểm phù hợp",
-  pairs: [
-    { left: "Chuỗi cung ứng giản đơn", right: "Gồm nhà cung ứng, nhà sản xuất và khách hàng" },
-    { left: "Chuỗi cung ứng mở rộng", right: "Có nhiều tổ chức tham gia trực tiếp và gián tiếp" }
-  ]
-},
-
-{
-  id: "B4_18", lesson: 4, type: "fill",
-  question: "Một doanh nghiệp TMĐT lựa chọn hợp tác với công ty vận tải, công ty kho bãi và đơn vị quảng cáo thay vì tự thực hiện tất cả các hoạt động. Đây là hình thức liên kết ________ trong chuỗi cung ứng.",
-  blanks: [{ answers: ["ảo", "Ảo"] }]
-},
-
-{
-  id: "B4_19", lesson: 4, type: "fill",
-  question: "Một cửa hàng bán lẻ điện tử thường xuyên thu thập phản hồi của người mua về nhu cầu và sở thích sản phẩm. Trong chuỗi cung ứng, thông tin này được thu thập từ đối tượng ________.",
-  blanks: [{ answers: ["khách hàng", "Khách hàng"] }]
-},
-
-{
-  id: "B4_20", lesson: 4, type: "single",
-  question: "Hoạt động nào trong chuỗi cung ứng tập trung vào việc xác định mức tồn trữ tối ưu cho nguyên vật liệu và thành phẩm?",
-  options: [
-    { id: "A", text: "Tồn kho" },
-    { id: "B", text: "Thông tin" },
-    { id: "C", text: "Vận tải" },
-    { id: "D", text: "Sản xuất" }
-  ],
-  answer: "A"
-},
-
-{
-  id: "B4_21", lesson: 4, type: "single",
-  question: "Phương thức vận tải nào có tốc độ nhanh nhất trong chuỗi cung ứng?",
-  options: [
-    { id: "A", text: "Máy bay" },
-    { id: "B", text: "Tàu thủy" },
-    { id: "C", text: "Tàu hỏa" },
-    { id: "D", text: "Xe tải" }
-  ],
-  answer: "A"
-},
-
-{
-  id: "B4_22", lesson: 4, type: "single",
-  question: "Hoạt động nào có chức năng thu thập, xử lý và truyền tải thông tin giữa các bộ phận trong chuỗi cung ứng?",
-  options: [
-    { id: "A", text: "Vận tải" },
-    { id: "B", text: "Thông tin" },
-    { id: "C", text: "Sản xuất" },
-    { id: "D", text: "Tồn kho" }
-  ],
-  answer: "B"
-},
-
-{
-  id: "B4_23", lesson: 4, type: "fill",
-  question: "Một công ty TMĐT cần giao gấp linh kiện điện tử có giá trị cao cho khách hàng ở nước ngoài. Để đảm bảo thời gian giao hàng ngắn nhất, công ty nên lựa chọn vận tải bằng ________.",
-  blanks: [{ answers: ["máy bay", "Máy bay"] }]
-},
-
-{
-  id: "B4_24", lesson: 4, type: "fill",
-  question: "Một doanh nghiệp muốn giảm chi phí lưu kho bằng cách không đưa hàng vào kho mà chuyển trực tiếp từ xe nhận hàng sang xe giao hàng. Phương pháp này được gọi là ________.",
-  blanks: [{ answers: ["cross-docking", "Cross-docking", "Cross docking", "cross docking"] }]
-},
-
-{
-  id: "B4_25", lesson: 4, type: "single",
-  question: "Yêu cầu nào của chuỗi cung ứng nhấn mạnh việc các thành viên có chung mục tiêu, quy trình và hệ thống thông tin?",
-  options: [
-    { id: "A", text: "Tính chuyên môn hóa" },
-    { id: "B", text: "Tính đơn giản" },
-    { id: "C", text: "Tính thống nhất" },
-    { id: "D", text: "Tính linh hoạt" }
-  ],
-  answer: "C"
-},
-
-{
-  id: "B4_26", lesson: 4, type: "single",
-  question: "Trong mô hình SCOR, hoạt động nào liên quan đến việc thu mua nguyên vật liệu và lựa chọn nhà cung cấp?",
-  options: [
-    { id: "A", text: "Plan" },
-    { id: "B", text: "Return" },
-    { id: "C", text: "Source" },
-    { id: "D", text: "Deliver" }
-  ],
-  answer: "C"
-},
-
-{
-  id: "B4_27", lesson: 4, type: "single",
-  question: "Quản trị tác nghiệp được hiểu là:",
-  options: [
-    { id: "A", text: "Quản lý riêng hoạt động bán hàng trực tuyến." },
-    { id: "B", text: "Thiết kế, vận hành và liên tục hoàn thiện hệ thống để tạo ra và cung cấp hàng hóa, dịch vụ." },
-    { id: "C", text: "Kiểm soát duy nhất hoạt động tài chính doanh nghiệp." },
-    { id: "D", text: "Hoạt động quảng bá thương hiệu trên môi trường số." }
-  ],
-  answer: "B"
-},
-
-{
-  id: "B4_28", lesson: 4, type: "single",
-  question: "Hình thức quản lý đơn hàng theo khu vực địa lý nhằm mục đích gì?",
-  options: [
-    { id: "A", text: "Giảm chi phí marketing" },
-    { id: "B", text: "Tăng giá bán" },
-    { id: "C", text: "Phân chia khách hàng theo vùng để quản lý hiệu quả" },
-    { id: "D", text: "Tăng số lượng sản phẩm" }
-  ],
-  answer: "C"
-},
-
-{
-  id: "B4_29", lesson: 4, type: "fill",
-  question: "Điền từ thích hợp vào chỗ trống",
-  note: "1. Khi doanh nghiệp xem xét lại toàn bộ quy trình kinh doanh và thiết kế lại từ đầu để nâng cao hiệu quả hoạt động TMĐT, doanh nghiệp đang thực hiện ____\n\n2. Doanh nghiệp phối hợp với nhà cung cấp, kho hàng và đơn vị vận chuyển nhằm đưa sản phẩm đến khách hàng nhanh nhất. Hoạt động này thuộc quản trị ______",
-  blanks: [
-    { answers: ["BPR", "bpr"] },
-    { answers: ["Chuỗi cung ứng", "chuỗi cung ứng"] }
-  ]
-}
-
-);
-
-console.log("Đã thêm dữ liệu Bài 3 và Bài 4.");
-console.log("Tổng số câu trong QUESTION_DATA:", QUESTION_DATA.length);
-</script>
-
-<script>
-QUESTION_DATA.push(
-
-/* =========================
-   BÀI 5 – 26 CÂU
-========================= */
-
-{
- id:"B5_1",lesson:5,type:"single",
- question:"Đặc điểm nào của dịch vụ vận chuyển thể hiện khách hàng không thể đánh giá đầy đủ trước khi sử dụng?",
- options:[
-  {id:"A",text:"Tính ổn định"},{id:"B",text:"Tính lưu trữ"},
-  {id:"C",text:"Tính vô hình"},{id:"D",text:"Tính hữu hình"}
- ],answer:"C"
-},
-{
- id:"B5_2",lesson:5,type:"single",
- question:"Chủ thể nào chịu trách nhiệm trực tiếp vận hành phương tiện vận tải?",
- options:[
-  {id:"A",text:"Nhà cung cấp sản phẩm"},{id:"B",text:"Người gửi hàng"},
-  {id:"C",text:"Đơn vị vận tải"},{id:"D",text:"Người nhận hàng"}
- ],answer:"C"
-},
-{
- id:"B5_3",lesson:5,type:"single",
- question:"Loại hình vận tải nào có tính linh hoạt cao trong việc giao nhận hàng hóa?",
- options:[
-  {id:"A",text:"Đường sắt"},{id:"B",text:"Đường bộ"},
-  {id:"C",text:"Đường thủy"},{id:"D",text:"Đường ống"}
- ],answer:"B"
-},
-{
- id:"B5_4",lesson:5,type:"matching",
- question:"Ghép chủ thể với trách nhiệm",
- pairs:[
-  {left:"Người nhận hàng",right:"Tiếp nhận hàng hóa"},
-  {left:"Đơn vị vận tải",right:"Thực hiện quá trình vận chuyển"},
-  {left:"Người gửi hàng",right:"Bàn giao hàng hóa cho vận chuyển"}
- ]
-},
-{
- id:"B5_5",lesson:5,type:"fill",
- question:"Một doanh nghiệp bán hàng trên toàn quốc nhận thấy chi phí vận chuyển tăng mạnh khi giao hàng đến các tỉnh xa. Yếu tố ảnh hưởng trực tiếp nhất trong trường hợp này là __________ vận chuyển.",
- blanks:[{answers:["Khoảng cách","khoảng cách"]}]
-},
-{
- id:"B5_6",lesson:5,type:"fill",
- question:"Một cửa hàng trực tuyến cần giao hàng tận nơi cho khách trong nội thành với khả năng thay đổi tuyến đường linh hoạt. Loại hình vận tải phù hợp nhất là vận tải __________.",
- blanks:[{answers:["Đường bộ","đường bộ"]}]
-},
-{
- id:"B5_7",lesson:5,type:"matching",
- question:"Ghép công việc với nội dung phù hợp",
- pairs:[
-  {left:"Chuẩn bị hàng hóa",right:"Kiểm tra và tập hợp sản phẩm"},
-  {left:"Giao hàng",right:"Bàn giao hàng cho khách"},
-  {left:"Đóng gói hàng hóa",right:"Bảo vệ hàng hóa khi vận chuyển"}
- ]
-},
-{
- id:"B5_8",lesson:5,type:"matching",
- question:"Ghép loại hàng hóa với yêu cầu đóng gói",
- pairs:[
-  {left:"Hàng dễ vỡ",right:"Chống va đập, chống sốc"},
-  {left:"Hàng chất lỏng",right:"Chống thấm nước"},
-  {left:"Hàng điện tử",right:"Hạn chế rung lắc và tĩnh điện"}
- ]
-},
-{
- id:"B5_9",lesson:5,type:"matching",
- question:"Ghép chứng từ với chức năng dưới đây",
- pairs:[
-  {left:"Phiếu giao hàng",right:"Xác nhận việc giao hàng cho khách"},
-  {left:"Hợp đồng vận chuyển",right:"Xác nhận cam kết giữa các bên"},
-  {left:"Giấy vận tải",right:"Theo dõi quá trình giao nhận"}
- ]
-},
-{
- id:"B5_10",lesson:5,type:"fill",
- question:"Một doanh nghiệp kinh doanh đồ thủy tinh chuẩn bị giao sản phẩm cho khách hàng ở tỉnh khác. Để hạn chế hư hỏng trong quá trình vận chuyển, doanh nghiệp cần sử dụng vật liệu chống __________ khi đóng gói.",
- blanks:[{answers:["sốc","Sốc"]}]
-},
-{
- id:"B5_11",lesson:5,type:"fill",
- question:"Một cửa hàng trực tuyến nhận được phản hồi rằng hàng hóa thường bị hư hỏng khi đến tay khách hàng. Để khắc phục tình trạng này, doanh nghiệp cần chú trọng hơn đến khâu __________ hàng hóa trước khi vận chuyển.",
- blanks:[{answers:["Đóng gói","đóng gói"]}]
-},
-{
- id:"B5_12",lesson:5,type:"matching",
- question:"Ghép phương án vận chuyển với điều kiện áp dụng",
- pairs:[
-  {left:"Vận chuyển thẳng",right:"Muốn giao hàng trực tiếp từ nhà cung cấp đến khách hàng"},
-  {left:"Trung tâm phân phối",right:"Doanh nghiệp có hệ thống kho và mạng lưới phân phối"},
-  {left:"Tuyến đường vòng",right:"Khách hàng tập trung trên cùng khu vực giao hàng"}
- ]
-},
-{
- id:"B5_13",lesson:5,type:"fill",
- question:"Một doanh nghiệp bán hàng trực tuyến muốn giảm lượng hàng tồn kho và giao hàng trực tiếp từ nhà cung cấp đến khách hàng. Phương án vận chuyển phù hợp nhất là __________.",
- blanks:[{answers:["Dropshipping","dropshipping"]}]
-},
-{
- id:"B5_14",lesson:5,type:"single",
- question:"Tiêu chí nào được xem là quan trọng khi lựa chọn đơn vị vận tải trong thương mại điện tử?",
- options:[
-  {id:"A",text:"Thiết kế logo doanh nghiệp"},
-  {id:"B",text:"Uy tín và chất lượng dịch vụ"},
-  {id:"C",text:"Màu sắc phương tiện vận chuyển"},
-  {id:"D",text:"Số lượng văn phòng giao dịch"}
- ],answer:"B"
-},
-{
- id:"B5_15",lesson:5,type:"single",
- question:"Một trong những ưu điểm của phối hợp vận tải là:",
- options:[
-  {id:"A",text:"Giảm hiệu quả giao hàng"},
-  {id:"B",text:"Tối ưu chi phí và thời gian vận chuyển"},
-  {id:"C",text:"Làm tăng chi phí vận chuyển"},
-  {id:"D",text:"Không cần quản lý vận chuyển"}
- ],answer:"B"
-},
-{
- id:"B5_16",lesson:5,type:"matching",
- question:"Ghép loại hình vận tải với ưu thế nổi bật",
- pairs:[
-  {left:"Đường bộ",right:"Linh hoạt, giao nhận tận nơi"},
-  {left:"Đường sắt",right:"Chuyên chở khối lượng lớn"},
-  {left:"Đường hàng không",right:"Tốc độ vận chuyển nhanh"}
- ]
-},
-{
- id:"B5_17",lesson:5,type:"matching",
- question:"Ghép yếu tố với tác động đến vận chuyển",
- pairs:[
-  {left:"Khoảng cách vận chuyển",right:"Tăng chi phí nhiên liệu"},
-  {left:"Thời gian giao hàng",right:"Ảnh hưởng mức độ hài lòng khách hàng"},
-  {left:"Chất lượng dịch vụ",right:"Tác động đến khả năng cạnh tranh"}
- ]
-},
-{
- id:"B5_18",lesson:5,type:"single",
- question:"Bước đầu tiên trong quy trình vận chuyển hàng hóa trong thương mại điện tử là:",
- options:[
-  {id:"A",text:"Giao hàng cho khách hàng."},
-  {id:"B",text:"Chuẩn bị hàng hóa."},
-  {id:"C",text:"Thanh toán đơn hàng."},
-  {id:"D",text:"Xử lý trả hàng."}
- ],answer:"B"
-},
-{
- id:"B5_19",lesson:5,type:"single",
- question:"Khi giao hàng cho đơn vị vận tải, doanh nghiệp cần thực hiện bước nào trước?",
- options:[
-  {id:"A",text:"Hủy đơn hàng."},
-  {id:"B",text:"Thu tiền khách hàng."},
-  {id:"C",text:"Đóng cửa kho hàng."},
-  {id:"D",text:"Kiểm tra hàng hóa."}
- ],answer:"D"
-},
-{
- id:"B5_20",lesson:5,type:"single",
- question:"Vận chuyển thẳng trong thương mại điện tử còn được gọi là:",
- options:[
-  {id:"A",text:"Cross Docking."},
-  {id:"B",text:"Outsourcing."},
-  {id:"C",text:"Fulfillment."},
-  {id:"D",text:"Dropshipping."}
- ],answer:"D"
-},
-{
- id:"B5_21",lesson:5,type:"single",
- question:"Ưu điểm nổi bật của phương án vận chuyển thẳng là:",
- options:[
-  {id:"A",text:"Tăng chi phí vận hành."},
-  {id:"B",text:"Giảm số lượng khách hàng."},
-  {id:"C",text:"Tăng lượng hàng tồn kho."},
-  {id:"D",text:"Giảm các khâu trung gian trong vận chuyển."}
- ],answer:"D"
-},
-{
- id:"B5_22",lesson:5,type:"single",
- question:"Điều kiện phù hợp để áp dụng phương án vận chuyển tuyến đường vòng là:",
- options:[
-  {id:"A",text:"Khách hàng phân bố dày đặc trên tuyến giao hàng."},
-  {id:"B",text:"Khách hàng chỉ tập trung tại một điểm duy nhất."},
-  {id:"C",text:"Chỉ có một khách hàng."},
-  {id:"D",text:"Không có phương tiện vận tải."}
- ],answer:"A"
-},
-{
- id:"B5_23",lesson:5,type:"matching",
- question:"Ghép phương án vận chuyển với đặc điểm tương ứng",
- pairs:[
-  {left:"Trung tâm phân phối",right:"Có kho trung gian"},
-  {left:"Vận chuyển thẳng",right:"Không qua kho trung gian"},
-  {left:"Tuyến đường vòng",right:"Giao hàng đến nhiều điểm trên cùng tuyến"}
- ]
-},
-{
- id:"B5_24",lesson:5,type:"matching",
- question:"Ghép phương án vận chuyển với ưu điểm tương ứng",
- pairs:[
-  {left:"Vận chuyển đáp ứng nhanh",right:"Tăng tính linh hoạt trong giao hàng."},
-  {left:"Vận chuyển thẳng",right:"Giảm các khâu trung gian."},
-  {left:"Trung tâm phân phối",right:"Tối ưu chi phí vận chuyển xa."}
- ]
-},
-{
- id:"B5_25",lesson:5,type:"single",
- question:"Mục đích chính của việc đóng gói hàng hóa là:",
- options:[
-  {id:"A",text:"Tăng giá bán sản phẩm."},
-  {id:"B",text:"Giảm số lượng đơn hàng."},
-  {id:"C",text:"Đảm bảo an toàn cho hàng hóa khi vận chuyển."},
-  {id:"D",text:"Tăng trọng lượng hàng hóa."}
- ],answer:"C"
-},
-{
- id:"B5_26",lesson:5,type:"single",
- question:"Phối hợp vận tải là việc:",
- options:[
-  {id:"A",text:"Thuê nhiều đơn vị vận tải cùng lúc."},
-  {id:"B",text:"Chỉ áp dụng cho vận tải quốc tế."},
-  {id:"C",text:"Sử dụng duy nhất một phương thức vận chuyển."},
-  {id:"D",text:"Kết hợp nhiều phương thức vận chuyển để giao hàng."}
- ],answer:"D"
-},
-
-/* =========================
-   BÀI 6 – 42 CÂU
-========================= */
-
-{
- id:"B6_1",lesson:6,type:"multiple",
- question:"Dữ liệu trong thương mại điện tử được hiểu là: [Chọn 2 đáp án đúng]",
- options:[
-  {id:"A",text:"Tập hợp các dạng thông tin đa dạng như số liệu, văn bản, hình ảnh, âm thanh hoặc hành vi người dùng phát sinh từ các tương tác trực tuyến."},
-  {id:"B",text:"Những nhận xét, đánh giá của khách hàng về sản phẩm trên các trang mạng xã hội."},
-  {id:"C",text:"Tập hợp các báo cáo tài chính và kế toán của doanh nghiệp."},
-  {id:"D",text:"Tập hợp các thông tin thô phát sinh từ quá trình tương tác, giao dịch và vận hành trên các nền tảng trực tuyến."}
- ],answer:["A","D"]
-},
-{
- id:"B6_2",lesson:6,type:"multiple",
- question:"Khi doanh nghiệp tìm hiểu dữ liệu từ lịch sử tìm kiếm, các bộ lọc mà khách hàng sử dụng (giá, thương hiệu, kích thước) để nhận diện nhu cầu thực sự của họ, doanh nghiệp đang sử dụng dữ liệu nhằm mục đích nào sau đây? [Chọn 2 đáp án đúng]",
- options:[
-  {id:"A",text:"Đo lường hiệu quả tài chính."},
-  {id:"B",text:"Cải thiện hoạt động vận hành kho."},
-  {id:"C",text:"Cá nhân hóa trải nghiệm mua sắm và chiến lược tiếp thị."},
-  {id:"D",text:"Hiểu rõ thị trường và khách hàng."}
- ],answer:["C","D"]
-},
-{
- id:"B6_3",lesson:6,type:"multiple",
- question:"Anh Nam là chủ một website bán hàng thời trang. Anh nhận thấy tỷ lệ bỏ giỏ hàng rất cao. Dựa trên vai trò của các loại dữ liệu, em hãy cho biết những giải pháp nào dưới đây anh Nam có thể vận dụng để tìm hiểu nguyên nhân và cải thiện vấn đề này? [Chọn 3 đáp án đúng]",
- options:[
-  {id:"A",text:"Khai thác dữ liệu về sản phẩm hiện có trong giỏ hàng và thời gian lưu giỏ để tìm hiểu mức độ quan tâm của khách, từ đó gửi thông báo nhắc nhở hoặc ưu đãi cá nhân hóa nhằm thúc đẩy khách hàng quay lại."},
-  {id:"B",text:"Tìm hiểu dữ liệu hành vi mua sắm và lịch sử tương tác qua website để nhận diện nhóm khách hàng đã bỏ giỏ hàng, từ đó thực hiện các chiến dịch nhắc nhở qua email."},
-  {id:"C",text:"Tìm hiểu dữ liệu hành vi khách hàng tại bước thanh toán để xác định rào cản cụ thể."},
-  {id:"D",text:"Thu thập dữ liệu về thời gian xem sản phẩm, số lượt click vào trang web để xác định những sản phẩm được quan tâm nhất, từ đó áp dụng chương trình giảm giá đồng loạt kèm ưu đãi vận chuyển cho tất cả đơn hàng trên toàn hệ thống."}
- ],answer:["A","B","C"]
-},
-{
- id:"B6_4",lesson:6,type:"truefalse",
- question:"Công ty TMĐT XYZ gần đây nhận thấy hệ thống dữ liệu của mình gặp nhiều trục trặc khiến việc ra quyết định kinh doanh gặp khó khăn. Dựa trên các kiến thức về dữ liệu đã học, em hãy xác định nhận định nào đúng, nhận định nào sai:",
- statements:[
-  {text:"Dữ liệu khách hàng bị sai lệch hoặc thiếu thông tin quan trọng là biểu hiện của vấn đề về chất lượng dữ liệu dẫn đến hệ quả doanh nghiệp ra quyết định kinh doanh không chính xác.",answer:true},
-  {text:"Dữ liệu thường bị phân tán ở nhiều hệ thống khác nhau như website, ứng dụng di động, CRM và ERP; điều này khiến doanh nghiệp khó tổng hợp dữ liệu để có cái nhìn toàn diện về hành trình khách hàng.",answer:true},
-  {text:"Trong các phương pháp thu thập dữ liệu, phương pháp thu thập trực tiếp thông qua khảo sát hoặc phỏng vấn luôn tiết kiệm chi phí hơn và mang lại dữ liệu chính xác hơn so với phương pháp thu thập gián tiếp.",answer:false},
-  {text:"Theo các nguyên tắc quản lý dữ liệu trong TMĐT, doanh nghiệp chỉ cần ưu tiên đảm bảo tính bảo mật và tính toàn vẹn của dữ liệu còn các yêu cầu về tính cập nhật theo thời gian thực và tính nhất quán giữa các hệ thống là không bắt buộc.",answer:false}
- ]
-},
-{
- id:"B6_5",lesson:6,type:"matching",
- question:"Một công ty TMĐT vừa ra mắt dòng sản phẩm mới. Họ muốn sử dụng nguồn dữ liệu marketing để đánh giá mức độ quan tâm ban đầu của thị trường. Hãy kéo thả các dạng dữ liệu dưới đây vào nhóm tương ứng:",
- pairs:[
-  {left:"Dữ liệu thời gian xử lý đơn hàng trung bình",right:"Nhóm dữ liệu không phù hợp"},
-  {left:"Dữ liệu tương tác trên nội dung Livestream",right:"Nhóm dữ liệu marketing"}
- ]
-},
-{
- id:"B6_6",lesson:6,type:"matching",
- question:"Hãy phân biệt hai phương pháp thu thập dữ liệu trực tiếp và gián tiếp bằng cách kéo thả các nội dung mô tả dưới đây vào đúng cột tương ứng:",
- pairs:[
-  {left:"Phương pháp thu thập trực tiếp: Doanh nghiệp tương tác trực tiếp với khách hàng thông qua khảo sát hoặc phỏng vấn.",right:"Cột A: Phương pháp thu thập trực tiếp"},
-  {left:"Phương pháp thu thập trực tiếp: Doanh nghiệp quan sát và ghi chép trực tiếp hành vi khách hàng mà không cần tương tác với họ.",right:"Cột A: Phương pháp thu thập trực tiếp"},
-  {left:"Phương pháp thu thập gián tiếp: Doanh nghiệp sử dụng công cụ phân tích web để theo dõi hành vi khách hàng.",right:"Cột B: Phương pháp thu thập gián tiếp"},
-  {left:"Phương pháp thu thập gián tiếp: Doanh nghiệp thu thập dữ liệu thông qua các hệ thống công nghệ và phần mềm, không cần tương tác trực tiếp với khách hàng.",right:"Cột B: Phương pháp thu thập gián tiếp"}
- ]
-},
-{
- id:"B6_7",lesson:6,type:"multiple",
- question:"Vì sao doanh nghiệp cần có khả năng thu thập và xử lý dữ liệu theo thời gian thực? [Chọn 2 đáp án đúng]",
- options:[
-  {id:"A",text:"Vì dữ liệu khách hàng là cơ sở duy nhất để doanh nghiệp theo dõi đối thủ cạnh tranh và điều chỉnh chiến lược."},
-  {id:"B",text:"Vì dữ liệu nếu chậm cập nhật sẽ không phản ánh đúng tình hình thực tế."},
-  {id:"C",text:"Vì hành vi của khách hàng trên môi trường số thay đổi liên tục."},
-  {id:"D",text:"Vì dữ liệu khách hàng thường bị phân tán ở nhiều hệ thống khác nhau."}
- ],answer:["B","C"]
-},
-{
- id:"B6_8",lesson:6,type:"truefalse",
- question:"Hãy xác định nhận định nào đúng, nhận định nào sai khi nói về hậu quả của việc dữ liệu bị phân tán ở nhiều hệ thống khác nhau:",
- statements:[
-  {text:"Khiến hệ thống xử lý bị quá tải.",answer:false},
-  {text:"Làm dữ liệu bị mất mát hoặc thay đổi trong quá trình lưu trữ vì không có sự đồng bộ.",answer:false},
-  {text:"Dữ liệu bị phân tán khiến doanh nghiệp không có cái nhìn toàn diện về khách hàng, khó phân tích hành trình khách hàng và giảm hiệu quả của các quyết định dựa trên dữ liệu.",answer:true},
-  {text:"Làm tăng chi phí đầu tư ban đầu cho hệ thống lưu trữ nội bộ.",answer:false}
- ]
-},
-{
- id:"B6_9",lesson:6,type:"matching",
- question:"Hãy phân biệt ưu điểm của mô hình lưu trữ nội bộ và lưu trữ đám mây bằng cách kéo thả các ưu điểm vào đúng cột tương ứng:",
- pairs:[
-  {left:"Doanh nghiệp được toàn quyền kiểm soát dữ liệu và hệ thống lưu trữ.",right:"Ưu điểm của lưu trữ nội bộ"},
-  {left:"Chi phí đầu tư ban đầu thấp, dễ dàng mở rộng dung lượng lưu trữ.",right:"Ưu điểm của lưu trữ đám mây"},
-  {left:"Mức độ bảo mật cao hơn.",right:"Ưu điểm của lưu trữ nội bộ"},
-  {left:"Khả năng tùy chỉnh hệ thống linh hoạt.",right:"Ưu điểm của lưu trữ nội bộ"}
- ]
-},
-{
- id:"B6_10",lesson:6,type:"multiple",
- question:"Để đảm bảo dữ liệu luôn chính xác, an toàn và thống nhất giữa các hệ thống, doanh nghiệp cần làm gì? [Chọn 3 đáp án đúng]",
- options:[
-  {id:"A",text:"Thường xuyên kiểm tra, làm sạch và xác thực dữ liệu từ nhiều nguồn khác nhau."},
-  {id:"B",text:"Chỉ tập trung thu thập dữ liệu từ một nền tảng duy nhất."},
-  {id:"C",text:"Mã hóa dữ liệu, phân quyền truy cập và giám sát hệ thống."},
-  {id:"D",text:"Xây dựng hệ thống tích hợp dữ liệu giữa các nền tảng."}
- ],answer:["A","C","D"]
-},
-{
- id:"B6_11",lesson:6,type:"multiple",
- question:"Công ty TMĐT A vừa tổ chức một buổi Livestream bán hàng để giới thiệu dòng sản phẩm mới. Để đánh giá chính xác mức độ quan tâm của thị trường ngay trong buổi livestream, nhóm marketing cần sử dụng những dạng dữ liệu nào? [Chọn 3 đáp án đúng]",
- options:[
-  {id:"A",text:"Dữ liệu nhân khẩu học của khách hàng và hành vi tìm kiếm trong quá khứ."},
-  {id:"B",text:"Dữ liệu tương tác nội dung trên fanpage Facebook/Instagram."},
-  {id:"C",text:"Dữ liệu vận hành."},
-  {id:"D",text:"Dữ liệu tương tác nội dung trên nền tảng Livestream."},
-  {id:"E",text:"Dữ liệu hiệu suất quảng cáo."}
- ],answer:["B","D","E"]
-},
-{
- id:"B6_12",lesson:6,type:"multiple",
- question:"Doanh nghiệp B đang gặp khó khăn khi dữ liệu về thông tin khách hàng không khớp với dữ liệu trên hệ thống bán hàng và vận hành kho. Vấn đề này liên quan đến những nguyên tắc quản lý dữ liệu nào? [Chọn 2 đáp án đúng]",
- options:[
-  {id:"A",text:"Nguyên tắc đảm bảo tính chính xác."},
-  {id:"B",text:"Nguyên tắc đảm bảo tính đầy đủ."},
-  {id:"C",text:"Nguyên tắc đảm bảo tính nhất quán."},
-  {id:"D",text:"Nguyên tắc đảm bảo tính bảo mật."}
- ],answer:["A","C"]
-},
-{
- id:"B6_13",lesson:6,type:"matching",
- question:"Startup TMĐT C vừa mới thành lập, có ngân sách hạn chế nhưng lại có tốc độ tăng trưởng lượng dữ liệu đơn hàng và khách hàng rất nhanh. Đồng thời, họ muốn khai thác dữ liệu và sử dụng AI để cá nhân hóa trải nghiệm người dùng. Hãy kéo thả các đặc điểm dưới đây vào đúng cột mô hình lưu trữ tương ứng:",
- pairs:[
-  {left:"Chi phí đầu tư ban đầu cao, đòi hỏi hạ tầng máy chủ và nhân sự kỹ thuật riêng.",right:"Cột A: Đặc điểm của lưu trữ nội bộ"},
-  {left:"Chi phí đầu tư ban đầu thấp, phù hợp với doanh nghiệp có ngân sách hạn chế.",right:"Cột B: Đặc điểm của lưu trữ đám mây"},
-  {left:"Gặp khó khăn trong việc mở rộng dung lượng lưu trữ khi dữ liệu tăng nhanh.",right:"Cột A: Đặc điểm của lưu trữ nội bộ"},
-  {left:"Dễ dàng mở rộng dung lượng lưu trữ linh hoạt theo nhu cầu sử dụng thực tế.",right:"Cột B: Đặc điểm của lưu trữ đám mây"},
-  {left:"Việc tích hợp với các công cụ phân tích dữ liệu và AI thường tốn kém và phức tạp nếu tự xây dựng.",right:"Cột A: Đặc điểm của lưu trữ nội bộ"},
-  {left:"Có khả năng tích hợp tốt, dễ dàng với các công cụ phân tích dữ liệu và AI hiện đại.",right:"Cột B: Đặc điểm của lưu trữ đám mây"}
- ]
-},
-{
- id:"B6_14",lesson:6,type:"truefalse",
- question:"Em hãy xác định nhận định nào đúng, nhận định nào sai về mục đích của dữ liệu hành vi khách hàng:",
- statements:[
-  {text:"Dữ liệu hành vi khách hàng cho phép doanh nghiệp triển khai các chiến dịch marketing cá nhân hóa, hiển thị quảng cáo phù hợp với từng người dùng.",answer:true},
-  {text:"Dữ liệu hành vi khách hàng giúp doanh nghiệp hiểu rõ nhu cầu, sở thích của từng nhóm khách hàng.",answer:true},
-  {text:"Dữ liệu hành vi khách hàng giúp doanh nghiệp phân bổ lại nguồn lực cho bộ phận vận hành kho.",answer:false},
-  {text:"Dữ liệu hành vi khách hàng chủ yếu được sử dụng để xác định các điểm nghẽn trong chuỗi cung ứng và đo lường thời gian xử lý đơn hàng.",answer:false}
- ]
-},
-{
- id:"B6_15",lesson:6,type:"multiple",
- question:"Doanh nghiệp TMĐT muốn đánh giá hiệu quả hoạt động của chuỗi cung ứng nhằm rút ngắn thời gian từ khi khách đặt hàng đến khi khách nhận được sản phẩm. Những chỉ số/dữ liệu nào dưới đây doanh nghiệp cần theo dõi và tối ưu hóa? [Chọn 3 đáp án đúng]",
- options:[
-  {id:"A",text:"Tỷ lệ bỏ giỏ hàng."},
-  {id:"B",text:"Mức độ hài lòng của khách hàng."},
-  {id:"C",text:"Dữ liệu thời gian vận chuyển thực tế và tỷ lệ giao hàng đúng hạn."},
-  {id:"D",text:"Dữ liệu thời gian xử lý đơn hàng."},
-  {id:"E",text:"Thời gian hoàn tất đơn hàng."}
- ],answer:["A","C","D"]
-},
-{
- id:"B6_16",lesson:6,type:"matching",
- question:"Hãy ghép mỗi loại dữ liệu phù hợp với từng mục đích:",
- pairs:[
-  {left:"Dữ liệu thời gian xử lý đơn hàng",right:"Giúp doanh nghiệp xác định các điểm nghẽn trong chuỗi cung ứng"},
-  {left:"Dữ liệu hành vi khách hàng",right:"Giúp doanh nghiệp hiểu nhu cầu, sở thích của từng nhóm khách hàng."},
-  {left:"Dữ liệu tồn kho theo thời gian thực.",right:"Giúp doanh nghiệp tránh tình trạng thiếu hàng hoặc tồn kho quá mức"},
-  {left:"Dữ liệu hiệu suất chiến dịch quảng cáo",right:"Giúp doanh nghiệp đánh giá hiệu quả từng chiến dịch và phân bổ ngân sách marketing"}
- ]
-},
-{
- id:"B6_17",lesson:6,type:"truefalse",
- question:"Shop bán lẻ đồ gia dụng trực tuyến muốn tăng chỉ số \"Giá trị đơn hàng trung bình (AOV)\". Họ có dữ liệu về lịch sử mua hàng của từng khách. Em hãy xác định nhận định nào đúng, nhận định nào sai dưới đây:",
- statements:[
-  {text:"Sử dụng dữ liệu phản hồi của khách hàng để cải thiện chất lượng sản phẩm, từ đó tăng giá trị đơn hàng trung bình.",answer:false},
-  {text:"Sử dụng dữ liệu hiệu suất quảng cáo để tăng lượt hiển thị cho tất cả sản phẩm, từ đó kích thích khách hàng mua với số lượng nhiều hơn.",answer:false},
-  {text:"Sử dụng dữ liệu lịch sử mua hàng để xác định các khu vực giao hàng nhanh nhất và tập trung kho hàng tại đó.",answer:false},
-  {text:"Sử dụng dữ liệu hành vi mua sắm để đề xuất các sản phẩm bổ sung (bán chéo) hoặc sản phẩm cao cấp hơn (bán thêm) cho khách hàng ngay khi họ mua hàng.",answer:true}
- ]
-},
-{
- id:"B6_18",lesson:6,type:"multiple",
- question:"Doanh nghiệp X ghi nhận sự gia tăng đột biến về số lượng đơn hàng bị trả lại, kèm theo những đánh giá và bình luận tiêu cực về chất lượng sản phẩm trên website. Dựa trên ứng dụng của dữ liệu trong chăm sóc khách hàng, doanh nghiệp nên áp dụng những giải pháp nào sau đây? Chọn 2",
- options:[
-  {id:"A",text:"Tập trung đẩy mạnh chiến dịch quảng cáo trên các nền tảng mạng xã hội để thu hút thêm nhiều lượt truy cập mới."},
-  {id:"B",text:"Điều chỉnh chiến lược SEO và tối ưu từ khóa tìm kiếm để tăng thứ hạng hiển thị của sản phẩm trên các trang kết quả tìm kiếm."},
-  {id:"C",text:"Sử dụng dữ liệu phản hồi của khách hàng để nhận diện sớm các vấn đề về sản phẩm, từ đó cải thiện chất lượng và nâng cao trải nghiệm sau mua."},
-  {id:"D",text:"Phân nhóm khách hàng dựa trên giá trị vòng đời và hành vi mua lặp lại để thiết kế các chương trình chăm sóc khách hàng trung thành phù hợp."}
- ],answer:["C","D"]
-},
-{
- id:"B6_19",lesson:6,type:"matching",
- question:"Hãy ghép mỗi loại dữ liệu phù hợp với từng mục đích:",
- pairs:[
-  {left:"Dữ liệu hiệu suất chiến dịch quảng cáo",right:"Đánh giá hiệu quả từng chiến dịch marketing"},
-  {left:"Dữ liệu phản hồi khách hàng",right:"Nhận diện sớm các vấn đề về sản phẩm hoặc dịch vụ"},
-  {left:"Dữ liệu tồn kho theo thời gian thực",right:"Tránh tình trạng thiếu hàng hoặc tồn kho quá mức"},
-  {left:"Dữ liệu thời gian xử lý đơn hàng, thời gian đóng hàng và giao hàng",right:"Xác định các điểm nghẽn trong chuỗi cung ứng"}
- ]
-},
-{
- id:"B6_20",lesson:6,type:"matching",
- question:"Hãy nối loại dữ liệu ở cột A với ví dụ tương ứng ở cột B.",
- pairs:[
-  {left:"Dữ liệu giao dịch bán hàng",right:"Mã đơn hàng, tổng giá trị, chi phí vận chuyển"},
-  {left:"Dữ liệu sản phẩm",right:"Mức tồn kho, biến thể sản phẩm"},
-  {left:"Dữ liệu khách hàng",right:"Tuổi, giới tính, lịch sử duyệt web"}
- ]
-},
-{
- id:"B6_21",lesson:6,type:"truefalse",
- question:"Phát biểu sau đây đúng hay sai:",
- statements:[
-  {text:"Dữ liệu hành vi người dùng chỉ tồn tại dưới dạng số liệu và con số, không bao gồm văn bản hay hình ảnh.",answer:false}
- ]
-},
-{
- id:"B6_22",lesson:6,type:"multiple",
- question:"Vai trò nào của dữ liệu được thể hiện rõ nhất qua ví dụ: \"Thông qua phân tích đối thủ cạnh tranh và dữ liệu đơn hàng tại các tỉnh nhỏ, doanh nghiệp quyết định mở kho địa phương, từ đó tăng doanh thu vượt bậc\"? (Chọn 2)",
- options:[
-  {id:"A",text:"Phân tích thị trường và nhận diện phân khúc tiềm năng chưa được khai thác"},
-  {id:"B",text:"Cá nhân hóa trải nghiệm khách hàng."},
-  {id:"C",text:"Đưa ra quyết định chiến lược và hiểu thị trường."},
-  {id:"D",text:"Giảm chi phí vận hành thông qua tối ưu hóa chuỗi cung ứng."}
- ],answer:["A","C"]
-},
-{
- id:"B6_23",lesson:6,type:"matching",
- question:"Một doanh nghiệp bán hàng trên Shopee nhận thấy số lượng đơn hàng bị hủy hoặc trả lại tăng đột biến trong tháng qua. Để tìm ra nguyên nhân và cải thiện tình hình, doanh nghiệp cần ưu tiên nghiên cứu các loại dữ liệu nào? Hãy sắp xếp theo thứ tự từ quan trọng nhất đến ít quan trọng hơn.",
- pairs:[
-  {left:"1 (ưu tiên cao nhất) → A. Dữ liệu lý do hoàn trả và thời gian xử lý đơn hàng",right:"Thứ tự 1"},
-  {left:"2 → B. Dữ liệu đánh giá, phản hồi và khiếu nại của khách hàng",right:"Thứ tự 2"},
-  {left:"4 → D. Dữ liệu nhân khẩu học (tuổi, giới tính, vị trí địa lý) của khách hàng",right:"Thứ tự 4"},
-  {left:"3 → C. Dữ liệu hành vi duyệt web và giỏ hàng",right:"Thứ tự 3"}
- ]
-},
-{
- id:"B6_24",lesson:6,type:"matching",
- question:"Trong thương mại điện tử, mỗi nhóm chỉ số dữ liệu dưới đây thường được sử dụng để đánh giá hiệu quả của một lĩnh vực hoạt động cụ thể. Hãy ghép mỗi nhóm chỉ số ở Cột A phù hợp với lĩnh vực đánh giá tương ứng ở Cột B.",
- pairs:[
-  {left:"Tỷ lệ giao hàng đúng hạn, Thời gian đóng gói trung bình, Thời gian hoàn tất đơn hàng",right:"Vận hành và hậu cần (logistics)"},
-  {left:"Lượt xem trang, Thời gian ở lại trang, Tỷ lệ thoát, Nguồn lưu lượng truy cập",right:"Hiệu quả website / trải nghiệm người dùng"},
-  {left:"Tỷ lệ bỏ giỏ hàng, Giá trị đơn hàng trung bình, Tỷ lệ chuyển đổi",right:"Marketing và bán hàng"},
-  {left:"Thời gian phản hồi trung bình, Tỷ lệ giải quyết yêu cầu trong lần tiếp xúc đầu tiên, Mức độ hài lòng của khách hàng",right:"Chăm sóc khách hàng và dịch vụ sau bán"}
- ]
-},
-{
- id:"B6_25",lesson:6,type:"multiple",
- question:"Những nguồn dữ liệu nào dưới đây không thuộc nhóm Dữ liệu khách hàng? (Chọn 2)",
- options:[
-  {id:"A",text:"Dữ liệu vận chuyển."},
-  {id:"B",text:"Thông tin nhân khẩu học và hành vi."},
-  {id:"C",text:"Dữ liệu hiệu suất chiến dịch quảng cáo."},
-  {id:"D",text:"Dữ liệu về hành vi tìm kiếm."}
- ],answer:["A","C"]
-},
-{
- id:"B6_26",lesson:6,type:"multiple",
- question:"Những nhận định nào dưới đây là đặc điểm hoặc hạn chế của mô hình lưu trữ nội bộ? (chọn 3)",
- options:[
-  {id:"A",text:"Doanh nghiệp được toàn quyền kiểm soát dữ liệu và hệ thống, giảm phụ thuộc vào nhà cung cấp dịch vụ bên ngoài."},
-  {id:"B",text:"Gặp khó khăn trong việc mở rộng dung lượng lưu trữ khi dữ liệu tăng nhanh."},
-  {id:"C",text:"Đòi hỏi chi phí đầu tư ban đầu cao."},
-  {id:"D",text:"Có chi phí đầu tư ban đầu thấp, dễ dàng tăng dung lượng lưu trữ theo nhu cầu sử dụng."}
- ],answer:["A","B","C"]
-},
-{
- id:"B6_27",lesson:6,type:"multiple",
- question:"Những chỉ số nào dưới đây được sử dụng để đánh giá hiệu quả của quy trình bán hàng trực tuyến và xác định rào cản khiến khách hàng không hoàn tất giao dịch? (chọn 2)",
- options:[
-  {id:"A",text:"Giá trị đơn hàng trung bình"},
-  {id:"B",text:"Tỷ lệ mua lại"},
-  {id:"C",text:"Tỷ lệ chuyển đổi"},
-  {id:"D",text:"Tỷ lệ bỏ giỏ hàng"}
- ],answer:["C","D"]
-},
-{
- id:"B6_28",lesson:6,type:"multiple",
- question:"Trong chiến lược phát triển dài hạn và xây dựng mối quan hệ bền vững với khách hàng, những chỉ số nào dưới đây được dùng để đánh giá giá trị và sự gắn bó của khách hàng đối với doanh nghiệp? (chọn 3)",
- options:[
-  {id:"A",text:"Giá trị vòng đời khách hàng"},
-  {id:"B",text:"Tỷ lệ mua lại"},
-  {id:"C",text:"Giá trị đơn hàng trung bình"},
-  {id:"D",text:"Thời gian hoàn tất đơn hàng"},
-  {id:"F",text:"Tỷ lệ chuyển đổi"}
- ],answer:["A","B","C"]
-},
-{
- id:"B6_29",lesson:6,type:"multiple",
- question:"Một doanh nghiệp thời trang nhận thấy có một tỷ lệ lớn khách hàng thêm sản phẩm vào giỏ hàng nhưng sau đó thoát ra và không thanh toán. Dựa trên ứng dụng của dữ liệu trong hoạt động marketing, bán hàng, theo em những hướng điều chỉnh nào dưới đây là hợp lý? (Hãy chọn 3 đáp án đúng nhất!)",
- options:[
-  {id:"A",text:"Sử dụng dữ liệu hiệu suất chiến dịch quảng cáo để xác định kênh mang lại chuyển đổi cao, từ đó phân bổ ngân sách hợp lý nhằm gia tăng tỷ lệ mua hàng cho nhóm khách hàng mục tiêu."},
-  {id:"B",text:"Điều chỉnh quy trình thanh toán, bổ sung phương thức thanh toán, hoặc áp dụng chương trình ưu đãi dựa trên dữ liệu hành vi mua sắm và giỏ hàng."},
-  {id:"C",text:"Yêu cầu khách hàng điền khảo sát trước khi bắt đầu thanh toán"},
-  {id:"D",text:"Ngừng chạy các chiến dịch quảng cáo trên TikTok để tiết kiệm chi phí."},
-  {id:"F",text:"Khai thác dữ liệu hành vi khách hàng để vận hành hệ thống gợi ý sản phẩm nhằm đề xuất sản phẩm phù hợp với nhu cầu của khách hàng."}
- ],answer:["A","B","F"]
-},
-{
- id:"B6_30",lesson:6,type:"single",
- question:"Dữ liệu phản hồi của khách hàng (đánh giá, bình luận, khiếu nại) giúp doanh nghiệp làm gì trong hoạt động chăm sóc khách hàng?",
- options:[
-  {id:"A",text:"Xác định các rào cản trong quy trình thanh toán."},
-  {id:"B",text:"Tối ưu hóa hệ thống gợi ý sản phẩm cho khách hàng."},
-  {id:"C",text:"Đo lường tỷ lệ chuyển đổi của các chiến dịch marketing."},
-  {id:"D",text:"Nhận diện sớm các vấn đề về sản phẩm hoặc dịch vụ để cải thiện chất lượng."}
- ],answer:"D"
-},
-{
- id:"B6_31",lesson:6,type:"matching",
- question:"Ghép yêu cầu của chuỗi cung ứng với nội dung phù hợp",
- pairs:[
-  {left:"Tính thống nhất",right:"Thống nhất mục tiêu, ứng dụng và quy trình; dữ liệu tin cậy, mạch lạc, gắn kết."},
-  {left:"Phù hợp chiến lược cạnh tranh",right:"Thích ứng với ưu tiên chiến lược, hỗ trợ thực hiện chiến lược doanh nghiệp."},
-  {left:"Tính đơn giản",right:"Sản phẩm có tính tiêu chuẩn cao, giảm số nhà cung cấp, tiêu chuẩn hóa quy trình."},
-  {left:"Tính xuyên suốt",right:"Tích hợp quy trình và hệ thống thông tin từ nhà cung cấp đến khách hàng."}
- ]
-},
-{
- id:"B6_32",lesson:6,type:"matching",
- question:"Ghép mô hình quản lý với đặc điểm nổi bật",
- pairs:[
-  {left:"PDCA",right:"Cải tiến liên tục theo vòng tròn."},
-  {left:"Lean",right:"Loại bỏ lãng phí và tối ưu chi phí."},
-  {left:"Agile",right:"Thích ứng nhanh với biến động."}
- ]
-},
-{
- id:"B6_33",lesson:6,type:"matching",
- question:"Ghép quy trình SCOR với chức năng chính",
- pairs:[
-  {left:"Make",right:"Sản xuất."},
-  {left:"Deliver",right:"Giao hàng."},
-  {left:"Plan",right:"Lập kế hoạch."},
-  {left:"Source",right:"Thu mua nguyên liệu."}
- ]
-},
-{
- id:"B6_34",lesson:6,type:"matching",
- question:"Các giai đoạn chính của quản trị chuỗi cung ứng TMĐT",
- pairs:[
-  {left:"Giai đoạn 1",right:"Bổ sung hàng hóa từ nhà sản xuất đến các trung tâm phân phối (DCs) hoặc nhà kho."},
-  {left:"Giai đoạn 2",right:"Thực hiện đơn hàng tại trung tâm phân phối TMĐT qua các hoạt động sắp xếp, chọn và đóng gói đơn hàng."},
-  {left:"Giai đoạn 3",right:"Giao nhanh các đơn đặt hàng từ trung tâm phân phối (DC) cho khách hàng."}
- ]
-},
-{
- id:"B6_35",lesson:6,type:"single",
- question:"Trong mô hình chuỗi giá trị cập nhật cho TMĐT (Deise et al., 2000), yêu cầu nổi bật của quy trình tác nghiệp là gì?",
- options:[
-  {id:"A",text:"Chỉ tập trung lưu kho số lượng lớn."},
-  {id:"B",text:"Linh hoạt và phản ứng nhanh."},
-  {id:"C",text:"Loại bỏ hoàn toàn truyền thông điện tử."},
-  {id:"D",text:"Chỉ áp dụng cho doanh nghiệp truyền thống không có Internet."}
- ],answer:"B"
-},
-{
- id:"B6_36",lesson:6,type:"matching",
- question:"Phân biệt hai nhóm hậu cần trong chuỗi cung ứng",
- pairs:[
-  {left:"Hậu cần cung ứng",right:"Quản lý nguồn nguyên liệu nhập vào tổ chức từ nhà cung cấp và đối tác."},
-  {left:"Hậu cần phân phối",right:"Quản lý nguồn nguyên liệu/sản phẩm cung cấp từ tổ chức đến khách hàng và trung gian thương mại."}
- ]
-},
-{
- id:"B6_37",lesson:6,type:"matching",
- question:"Nêu các quy trình chính trong mô hình SCOR",
- pairs:[
-  {left:"Plan",right:"Lập kế hoạch."},
-  {left:"Source",right:"Nguồn cung."},
-  {left:"Make",right:"Sản xuất."},
-  {left:"Deliver",right:"Giao hàng."},
-  {left:"Return",right:"Hoàn trả."},
-  {left:"Enable",right:"Kích hoạt."}
- ]
-},
-{
- id:"B6_38",lesson:6,type:"matching",
- question:"Ghép phương thức vận tải với đặc điểm nổi bật",
- pairs:[
-  {left:"Đường thủy",right:"Chi phí thấp."},
-  {left:"Đường hàng không",right:"Tốc độ nhanh."},
-  {left:"Đường bộ",right:"Linh hoạt."}
- ]
-},
-{
- id:"B6_39",lesson:6,type:"matching",
- question:"Ghép hình thức vận tải với đặc điểm",
- pairs:[
-  {left:"Phối hợp vận tải",right:"Tối ưu hóa việc sử dụng các phương tiện vận chuyển."},
-  {left:"Vận tải đa phương thức",right:"Kết hợp nhiều loại hình vận tải."},
-  {left:"Vận tải đơn phương thức",right:"Chỉ sử dụng một loại hình vận tải."}
- ]
-},
-{
- id:"B6_40",lesson:6,type:"matching",
- question:"Ghép tiêu chí lựa chọn đơn vị vận tải với nội dung phù hợp",
- pairs:[
-  {left:"Thời gian giao hàng",right:"Tốc độ hoàn thành đơn hàng."},
-  {left:"Độ tin cậy",right:"Khả năng giao hàng đúng hẹn."},
-  {left:"Chi phí vận chuyển",right:"Mức giá dịch vụ vận chuyển."}
- ]
-},
-{
- id:"B6_41",lesson:6,type:"fill",
- question:"Điền từ vào chỗ trống",
- note:"Ý 1:\n\nMột cửa hàng trực tuyến thường xuyên nhận phản ánh về việc giao hàng chậm. Khi lựa chọn đơn vị vận tải mới, doanh nghiệp cần ưu tiên tiêu chí _______ giao hàng để nâng cao trải nghiệm khách hàng.\n\nÝ 2:\n\nMột doanh nghiệp kinh doanh trực tuyến cần giao hàng từ Việt Nam sang châu Âu. Để giảm chi phí nhưng vẫn đảm bảo thời gian giao hàng hợp lý, doanh nghiệp quyết định kết hợp vận tải đường biển và đường bộ. Đây là hình thức vận tải _______.",
- blanks:[
-  {answers:["Thời gian","thời gian"]},
-  {answers:["Đa phương thức","đa phương thức"]}
- ]
-},
-{
- id:"B6_42",lesson:6,type:"matching",
- question:"Ghép bước thiết lập chuỗi cung ứng với nội dung tương ứng",
- pairs:[
-  {left:"Tìm hiểu thị trường",right:"Nghiên cứu nhu cầu khách hàng."},
-  {left:"Phát triển khả năng cần thiết",right:"Cân đối tính kịp thời và hiệu quả."},
-  {left:"Xác định vai trò doanh nghiệp",right:"Xác định năng lực cạnh tranh cốt lõi."}
- ]
-}
-
-);
-
-console.log("Đã thêm dữ liệu Bài 5 và Bài 6.");
-console.log("Tổng số câu trong QUESTION_DATA:", QUESTION_DATA.length);
-</script>
-
-QUESTION_DATA.push(
-
-  // =========================
-  // BÀI 7 - CÂU 1 ĐẾN CÂU 5
-  // =========================
-
-  {
-    id: "B7_C1",
-    lesson: 7,
-    type: "single",
-    question: "Câu 1: Vì sao doanh nghiệp gặp nhiều khó khăn khi cố gắng chuẩn hóa một quy trình tác nghiệp bán hàng chung cho toàn bộ nhân viên?",
-    options: [
-      { id: "A", text: "Vì các kênh bán hàng trực tuyến không cho phép chuẩn hóa quy trình." },
-      { id: "B", text: "Vì doanh nghiệp không đủ ngân sách để mua phần mềm quản lý." },
-      { id: "C", text: "Vì mỗi nhân viên có phương pháp, cách tiếp cận và xây dựng quy trình bán hàng khác nhau, dẫn đến nhiều luồng ý kiến trái chiều." },
-      { id: "D", text: "Vì nhân viên kinh doanh có kỹ năng giao tiếp kém." }
-    ],
-    answer: "C"
-  },
-
-  {
-    id: "B7_C2",
-    lesson: 7,
-    type: "multiple",
-    question: "Câu 2: Giai đoạn Cân nhắc trong hành trình khách hàng, những mô tả nào dưới đây đúng với giai đoạn này? (chọn 2)",
-    options: [
-      { id: "A", text: "Cung cấp nội dung giáo dục để khách hàng hiểu rõ vấn đề của họ." },
-      { id: "B", text: "Cung cấp các đánh giá, nhận xét của khách hàng khác để hỗ trợ khách hàng so sánh, đánh giá các lựa chọn và đưa ra quyết định." },
-      { id: "C", text: "Cung cấp nội dung marketing giúp khách hàng lựa chọn giữa các lựa chọn và cuối cùng chọn sản phẩm/dịch vụ của doanh nghiệp." },
-      { id: "D", text: "Tạo ra trải nghiệm chào đón tuyệt vời sau khi khách hàng đã mua hàng." }
-    ],
-    answer: ["B", "C"]
-  },
-
-  {
-    id: "B7_C3",
-    lesson: 7,
-    type: "multiple",
-    question: "Câu 3: Trong Bước 1 (Lên kế hoạch cụ thể) của quy trình bán hàng, việc xác định đối tượng khách hàng mục tiêu mang lại những lợi ích nào cho doanh nghiệp? (chọn 3)",
-    options: [
-      { id: "A", text: "Giúp doanh nghiệp lựa chọn, tối ưu hóa các kênh truyền thông phù hợp với hành vi của nhóm khách hàng mục tiêu." },
-      { id: "B", text: "Giúp doanh nghiệp tiếp cận đúng đối tượng và xây dựng các chiến lược bán hàng phù hợp." },
-      { id: "C", text: "Giúp doanh nghiệp mở rộng quy mô sản xuất để tạo ra nhiều mẫu mã sản phẩm khác nhau." },
-      { id: "D", text: "Giúp doanh nghiệp tối ưu hóa nguồn lực (ngân sách, nhân sự) bằng cách tập trung vào nhóm khách hàng tiềm năng thay vì dàn trải cho mọi đối tượng." },
-      { id: "E", text: "Giúp doanh nghiệp cá nhân hóa nội dung và thông điệp marketing dựa trên nhu cầu, sở thích, tính cách của từng nhóm khách hàng." }
-    ],
-    answer: ["B", "D", "E"]
-  },
-
-  {
-    id: "B7_C4",
-    lesson: 7,
-    type: "truefalse",
-    question: "Câu 4: Tại Bước 5 (Báo giá sản phẩm và thuyết phục khách hàng) trong quy trình 7 bước bán hàng, hãy xác định nhận định đúng hoặc sai về cách doanh nghiệp điều chỉnh phương thức thuyết phục khách hàng:",
-    statements: [
-      {
-        text: "1) Cách thuyết phục cần được điều chỉnh chủ yếu dựa trên độ tuổi và giới tính của khách hàng.",
-        answer: false
-      },
-      {
-        text: "2) Cách thuyết phục cần được điều chỉnh dựa trên sự khác biệt về nhu cầu của các nhóm khách hàng.",
-        answer: true
-      },
-      {
-        text: "3) Cách thuyết phục cần được điều chỉnh dựa trên tần suất truy cập website và thời gian khách hàng ở lại trang web.",
-        answer: false
-      },
-      {
-        text: "4) Cách thuyết phục cần được điều chỉnh dựa trên thời gian mua hàng trung bình của khách hàng.",
-        answer: false
-      }
-    ]
-  },
-
-  {
-    id: "B7_C5",
-    lesson: 7,
-    type: "matching",
-    question: "Câu 5: Dựa trên nội dung các tiêu chí của hệ thống quản lý bán hàng đạt chuẩn, hãy ghép nối tên gọi tiêu chí với ý nghĩa/mục đích tương ứng:",
-    pairs: [
-      {
-        left: "Tính tương thích và tích hợp",
-        right: "Hệ thống cần có khả năng tương thích và tích hợp với các hệ thống khác trong doanh nghiệp như hệ thống kế toán, CRM, quản lý kho... để đảm bảo dữ liệu đồng bộ."
-      },
-      {
-        left: "Tính linh hoạt",
-        right: "Hệ thống cần có khả năng thích ứng với sự thay đổi của môi trường kinh doanh, đồng thời có khả năng mở rộng và điều chỉnh để đáp ứng nhu cầu tăng trưởng của doanh nghiệp."
-      },
-      {
-        left: "Tính toàn diện",
-        right: "Hệ thống cần bao gồm các chức năng quản lý toàn diện như quản lý khách hàng, đơn hàng, kho hàng, báo cáo, phân tích... để đảm bảo các hoạt động được liên kết với nhau."
-      },
-      {
-        left: "Tính bảo mật",
-        right: "Hệ thống cần có các biện pháp đảm bảo an toàn cho dữ liệu khách hàng, giao dịch và dữ liệu liên quan, đồng thời tuân thủ các quy định pháp lý."
-      }
-    ]
-  },
-
-  // =========================
-  // BÀI 7 - CÂU 6 ĐẾN CÂU 10
-  // =========================
-
-  {
-    id: "B7_C6",
-    lesson: 7,
-    type: "single",
-    question: "Câu 6: Một doanh nghiệp thời trang vừa ra mắt dòng sản phẩm hoàn toàn mới, chưa từng có trên thị trường. Để thu hút sự chú ý và giới thiệu sản phẩm này đến đông đảo khách hàng tiềm năng, doanh nghiệp nên tập trung nỗ lực vào giai đoạn nào của hành trình khách hàng?",
-    options: [
-      { id: "A", text: "Giai đoạn Trung thành." },
-      { id: "B", text: "Giai đoạn Nhận thức." },
-      { id: "C", text: "Giai đoạn Duy trì." },
-      { id: "D", text: "Giai đoạn Quyết định mua." }
-    ],
-    answer: "B"
-  },
-
-  {
-    id: "B7_C7",
-    lesson: 7,
-    type: "multiple",
-    question: "Câu 7: Một công ty kinh doanh đồ điện tử muốn tăng cường mức độ trung thành của khách hàng, đồng thời tạo ra hiệu ứng lan tỏa để thu hút thêm khách hàng mới mà không tốn quá nhiều chi phí quảng cáo. Dựa trên quy trình 7 bước bán hàng, những chiến lược nào dưới đây là phù hợp? (chọn 2)",
-    options: [
-      { id: "A", text: "Tối ưu hóa giao diện trang web và quy trình thanh toán để giảm tỷ lệ bỏ giỏ hàng." },
-      { id: "B", text: "Chạy các chiến dịch quảng cáo Google Adwords hàng tháng để tăng khả năng tiếp cận thương hiệu." },
-      { id: "C", text: "Xây dựng chương trình tiếp thị và tạo ra cộng đồng khách hàng trung thành." },
-      { id: "D", text: "Tận dụng khách hàng trung thành hiện có, khuyến khích họ chia sẻ trải nghiệm tích cực và giới thiệu sản phẩm đến người thân, bạn bè." }
-    ],
-    answer: ["C", "D"]
-  },
-
-  {
-    id: "B7_C8",
-    lesson: 7,
-    type: "multiple",
-    question: "Câu 8: Công ty thời trang X đang gặp tình trạng nhân viên bán hàng mỗi người mỗi kiểu, không có một quy trình tác nghiệp bán hàng thống nhất. Họ nhận thấy hiệu quả kinh doanh thấp và việc đào tạo nhân sự mới gặp nhiều khó khăn. Theo em, những giải pháp nào dưới đây là hợp lý mà công ty X nên thực hiện? (chọn 3)",
-    options: [
-      { id: "A", text: "Tổ chức đào tạo và lấy ý kiến thống nhất từ các nhân viên trước khi chính thức triển khai quy trình chung, nhằm giảm thiểu các luồng ý kiến trái chiều và xung đột nội bộ." },
-      { id: "B", text: "Chuẩn hóa quy trình bán hàng thành các tài liệu hướng dẫn cụ thể để dễ dàng đào tạo nhân viên mới và đảm bảo sự nhất quán." },
-      { id: "C", text: "Yêu cầu nhân viên bán hàng tự do sáng tạo phương pháp riêng, không cần bị ràng buộc bởi bất kỳ quy trình chung nào." },
-      { id: "D", text: "Tự xây dựng một quy trình bán hàng riêng cho công ty mình, dựa trên mô hình kinh doanh, chiến lược bán hàng và chân dung khách hàng mục tiêu cụ thể." },
-      { id: "E", text: "Buộc toàn bộ nhân viên sao chép và áp dụng nguyên vẹn quy trình bán hàng của đối thủ cạnh tranh vì họ đang thành công." }
-    ],
-    answer: ["A", "B", "D"]
-  },
-
-  {
-    id: "B7_C9",
-    lesson: 7,
-    type: "single",
-    question: "Câu 9: Bước đầu tiên trong quy trình bán hàng 7 bước do Dubinsky phát triển là gì?",
-    options: [
-      { id: "A", text: "Báo giá sản phẩm và thuyết phục khách hàng." },
-      { id: "B", text: "Tìm kiếm khách hàng tiềm năng." },
-      { id: "C", text: "Chăm sóc khách hàng sau bán." },
-      { id: "D", text: "Lên kế hoạch cụ thể." }
-    ],
-    answer: "D"
-  },
-
-  {
-    id: "B7_C10",
-    lesson: 7,
-    type: "multiple",
-    question: "Câu 10: Trong quy trình 7 bước bán hàng, những bước nào có vai trò thu hút và duy trì khách hàng trung thành, tận dụng khách hàng cũ để tạo hiệu ứng lan tỏa và tăng cơ hội tiếp cận khách hàng tiềm năng mới? (chọn 2)",
-    options: [
-      { id: "A", text: "Bước 4: Giới thiệu sản phẩm." },
-      { id: "B", text: "Bước 5: Báo giá sản phẩm và thuyết phục khách hàng." },
-      { id: "C", text: "Bước 7: Chăm sóc khách hàng sau bán." },
-      { id: "D", text: "Bước 3: Tiếp cận khách hàng mục tiêu." }
-    ],
-    answer: ["C", "D"]
-  },
-
-  // =========================
-  // BÀI 7 - CÂU 11 ĐẾN CÂU 15
-  // =========================
-
-  {
-    id: "B7_C11",
-    lesson: 7,
-    type: "multiple",
-    question: "Câu 11: Trong các tiêu chí đạt chuẩn của hệ thống tác nghiệp bán hàng, những tiêu chí nào bắt buộc hệ thống cần phải đáp ứng? (chọn 3)",
-    options: [
-      { id: "A", text: "Tính tương thích và tích hợp" },
-      { id: "B", text: "Tính cạnh tranh" },
-      { id: "C", text: "Tính toàn diện" },
-      { id: "D", text: "Tính linh hoạt" },
-      { id: "E", text: "Tính thẩm mỹ" }
-    ],
-    answer: ["A", "C", "D"]
-  },
-
-  {
-    id: "B7_C12",
-    lesson: 7,
-    type: "multiple",
-    question: "Câu 12: Ở Bước 2 (Tìm kiếm khách hàng) của nội dung thiết lập kế hoạch bán hàng, khuyên doanh nghiệp nên nghiên cứu đối thủ cạnh tranh. Em hãy cho biết lý do tại sao? (chọn 2)",
-    options: [
-      { id: "A", text: "Để tùy tình huống áp dụng các chiến lược hiệu quả cho sản phẩm/dịch vụ của mình." },
-      { id: "B", text: "Để học hỏi các chiến dịch marketing thành công của đối thủ." },
-      { id: "C", text: "Để tìm ra những điểm yếu của đối thủ và tấn công vào thị phần của họ." },
-      { id: "D", text: "Để sao chép y hệt chiến dịch quảng cáo của đối thủ." }
-    ],
-    answer: ["A", "B"]
-  },
-
-  {
-    id: "B7_C13",
-    lesson: 7,
-    type: "multiple",
-    question: "Câu 13: Ở Bước 5 (Báo giá và thuyết phục) trong nội dung thiết lập kế hoạch bán hàng, doanh nghiệp cần lưu ý điều gì khi thuyết phục khách hàng? (chọn 2)",
-    options: [
-      { id: "A", text: "Chỉ tập trung vào việc hạ thấp giá bán cho tất cả khách hàng để cạnh tranh." },
-      { id: "B", text: "Đối với nhóm khách hàng so sánh đối thủ, cần nhấn mạnh điểm mạnh và sự khác biệt của sản phẩm." },
-      { id: "C", text: "Áp dụng một chiến lược thuyết phục duy nhất cho mọi đối tượng khách hàng." },
-      { id: "D", text: "Xác định rõ phân khúc khách hàng dựa trên tiêu chí như trọng giá, trọng chất lượng." }
-    ],
-    answer: ["B", "D"]
-  },
-
-  {
-    id: "B7_C14",
-    lesson: 7,
-    type: "truefalse",
-    question: "Câu 14: Theo tiêu chí Tính toàn diện trong xây dựng hệ thống tác nghiệp bán hàng đạt chuẩn, em hãy xác định những nội dung mô tả sau đúng hay sai:",
-    statements: [
-      {
-        text: "1) Hệ thống cần bao gồm các chức năng quản lý khách hàng, đơn hàng và kho hàng để đảm bảo tính toàn diện.",
-        answer: true
-      },
-      {
-        text: "2) Hệ thống cần bao gồm chức năng quản lý quy trình sản xuất và nhập liệu nguyên vật liệu đầu vào.",
-        answer: false
-      },
-      {
-        text: "3) Hệ thống cần tích hợp các chức năng báo cáo và phân tích doanh số, giúp quản lý hoạt động bán hàng một cách liên kết.",
-        answer: true
-      },
-      {
-        text: "4) Hệ thống cần bao gồm chức năng quản lý lương thưởng, đào tạo và đánh giá nhân sự toàn bộ công ty.",
-        answer: false
-      }
-    ]
-  },
-
-  {
-    id: "B7_C15",
-    lesson: 7,
-    type: "truefalse",
-    question: "Câu 15: Dựa theo nội dung Bước 6 (Giải đáp thắc mắc và chốt đơn) của quy trình 7 bước bán hàng, em hãy cho biết những nhận định sau là đúng hay sai:",
-    statements: [
-      {
-        text: "1) Việc giải đáp thắc mắc và lắng nghe khách hàng ở bước này sẽ giúp khách hàng cảm thấy sản phẩm đáng giá với số tiền mà họ chi trả.",
-        answer: true
-      },
-      {
-        text: "2) Bước này diễn ra ngay sau khi nhân viên bán hàng đã thực hiện báo giá sản phẩm ở Bước 5.",
-        answer: true
-      },
-      {
-        text: "3) Nhân viên bán hàng ở bước này chỉ cần tập trung trình bày đặc điểm kỹ thuật, không cần quan tâm đến nhu cầu và mối quan ngại của khách hàng.",
-        answer: false
-      }
-    ]
-  },
-
-  // =========================
-  // BÀI 7 - CÂU 16 ĐẾN CÂU 20
-  // =========================
-
-  {
-    id: "B7_C16",
-    lesson: 7,
-    type: "matching",
-    question: "Câu 16: Dựa vào nội dung quy trình 7 bước bán hàng, hãy ghép nối mỗi bước với mục đích tương ứng:",
-    pairs: [
-      {
-        left: "Bước 3 - Tận dụng khách hàng trung thành để quảng bá sản phẩm mới",
-        right: "Tận dụng sự tin tưởng của khách hàng cũ để tạo hiệu ứng lan tỏa, tăng độ nhận diện cho sản phẩm mới."
-      },
-      {
-        left: "Bước 6 - Lắng nghe khách hàng, hiểu rõ nhu cầu của họ, trình bày lợi ích cụ thể và giải quyết mọi thắc mắc trước khi chốt đơn.",
-        right: "Lắng nghe, giải đáp mọi thắc mắc và mối quan ngại của khách hàng, giúp họ thấy sản phẩm xứng đáng với chi phí bỏ ra."
-      },
-      {
-        left: "Bước 1 - Xác định rõ sản phẩm, đối tượng khách hàng mục tiêu và thiết lập kế hoạch bán hàng chi tiết.",
-        right: "Đặt nền móng, tránh rủi ro và sai sót khi triển khai quy trình bán hàng."
-      },
-      {
-        left: "Bước 4 - Chuyển từ việc trình bày đặc điểm sản phẩm sang cung cấp giải pháp, sử dụng nội dung đa dạng để tiếp cận khách hàng.",
-        right: "Không chỉ bán sản phẩm mà còn cung cấp giải pháp, truyền tải thông điệp linh hoạt qua nhiều kênh và hình thức khác nhau."
-      }
-    ]
-  },
-
-  {
-    id: "B7_C17",
-    lesson: 7,
-    type: "truefalse",
-    question: "Câu 17: Dựa theo nội dung Bước 6 (Giải đáp thắc mắc và chốt đơn) trong quy trình 7 bước bán hàng, hãy xác định những mô tả dưới đây đúng hoặc sai:",
-    statements: [
-      {
-        text: "1) Nhiệm vụ chính của nhân viên bán hàng là trình bày đặc điểm kỹ thuật của sản phẩm, không cần quan tâm đến những mối quan ngại hay thắc mắc của khách hàng liên quan đến chi phí và lợi ích.",
-        answer: false
-      },
-      {
-        text: "2) Bước này được thực hiện trước khi doanh nghiệp tiến hành báo giá sản phẩm cho khách hàng ở bước 5",
-        answer: false
-      },
-      {
-        text: "3) Trong bước này, nhân viên bán hàng cần lắng nghe khách hàng, hiểu rõ nhu cầu, mục tiêu và mong muốn của họ để tư vấn một cách hợp lý",
-        answer: true
-      },
-      {
-        text: "4) Việc trình bày chi tiết lợi ích mà sản phẩm mang lại và giải đáp mọi thắc mắc của khách hàng ở bước này dẽ giúp chốt đơn hàng thành công",
-        answer: true
-      }
-    ]
-  },
-
-  {
-    id: "B7_C18",
-    lesson: 7,
-    type: "single",
-    question: "Câu 18: Một khách hàng tiềm năng đang có nhu cầu mua máy tính xách tay, nhưng đang băn khoăn so sánh giữa sản phẩm của doanh nghiệp bạn và một đối thủ cạnh tranh có mức giá thấp hơn. Dựa theo Bước 5 (Báo giá và thuyết phục) trong nội dung thiết lập kế hoạch bán hàng , nhân viên bán hàng nên xử lý thế nào?",
-    options: [
-      { id: "A", text: "Chỉ tập trung vào các chính sách, khuyến mại" },
-      { id: "B", text: "Từ chối tư vấn vì khách hàng đang so sánh giá" },
-      { id: "C", text: "Tập trung nhấn mạnh vào điểm mạnh, sự khác biệt và giá trị vượt trộ mà sản phẩm của doanh nghiệp mang lại so với đối thủ" },
-      { id: "D", text: "Giảm giá ngay lập tức để bằng hoặc thấp hơn đối thủ" }
-    ],
-    answer: "C"
-  },
-
-  {
-    id: "B7_C19",
-    lesson: 7,
-    type: "single",
-    question: "Câu 19: Theo kết quả nghiên cứu, trung bình một khách hàng trung thành có thể giới thiệu sản phẩm hoặc dịch vụ tới bao nhiêu người để tạo hiệu ứng lan tỏa mạnh mẽ?",
-    options: [
-      { id: "A", text: "10 người" },
-      { id: "B", text: "3 người" },
-      { id: "C", text: "5 người" },
-      { id: "D", text: "1 người" }
-    ],
-    answer: "B"
-  },
-
-  {
-    id: "B7_C20",
-    lesson: 7,
-    type: "multiple",
-    question: "Câu 20: Một doanh nghiệp mới thành lập, có ngân sách marketing hạn chế. Họ muốn tìm kiếm nguồn khách hàng tiềm năng ở Bước 2 của quy trình bán hàng mà không tốn quá nhiều chi phí. Em hãy xác định những phương phù hợp dưới đây? (Chọn 2)",
-    options: [
-      { id: "A", text: "Tận dụng mạng xã hội để tìm kiếm khách hàng" },
-      { id: "B", text: "Sử dụng Google Adwords để mua từ khóa" },
-      { id: "C", text: "Tìm kiếm khách hàng qua KOLs nổi tiếng" },
-      { id: "D", text: "Nghiên cứu các chiến dịch marketing từ đối thủ cạnh tranh để học hỏi và điều chỉnh chiến lược cho phù hợp" }
-    ],
-    answer: ["A", "D"]
-  },
-
-  // =========================
-  // BÀI 7 - CÂU 21 ĐẾN CÂU 23
-  // =========================
-
-  {
-    id: "B7_C21",
-    lesson: 7,
-    type: "multiple",
-    question: "Câu 21: Doanh nghiệp thời trang X đang gặp phải tình trạng tỷ lệ khách hàng bỏ giỏ hàng cao và nhiều khách hàng chưa quyết định mua dù đã tìm hiểu kỹ sản phẩm. Để cải thiện tỷ lệ chuyển đổi, doanh nghiệp nên tập trung tối ưu hóa những bước nào trong quy trình 7 bước bán hàng? (chọn 2)",
-    options: [
-      { id: "A", text: "Bước 7 (Chăm sóc khách hàng sau bán)" },
-      { id: "B", text: "Bước 6 (Giải đáp thắc mắc và chốt đơn)" },
-      { id: "C", text: "Bước 5 (Báo giá và thuyết phục)" },
-      { id: "D", text: "Bước 2 (Tìm kiếm khách hàng)" }
-    ],
-    answer: ["B", "C"]
-  },
-
-  {
-    id: "B7_C22",
-    lesson: 7,
-    type: "multiple",
-    question: "Câu 22: Quy trình tác nghiệp bán hàng trong thương mại điện tử được hiểu là: (chọn 2)",
-    options: [
-      { id: "A", text: "Một chuỗi các bước được áp dụng đồng bộ trong toàn bộ hệ thống tác nghiệp của doanh nghiệp để đảm bảo tính đồng bộ và hiệu quả." },
-      { id: "B", text: "Một tập hợp các chiến dịch quảng cáo và marketing trên các nền tảng mạng xã hội nhằm tăng nhận diện thương hiệu." },
-      { id: "C", text: "Một chuỗi các bước được sắp xếp theo một trình tự hợp lý nhằm mục đích chuyển đổi khách hàng." },
-      { id: "D", text: "Một hệ thống quản lý hàng tồn kho và xuất nhập hàng hóa nhằm đảm bảo nguồn cung." }
-    ],
-    answer: ["A", "C"]
-  },
-
-  {
-    id: "B7_C23",
-    lesson: 7,
-    type: "truefalse",
-    question: "Câu 23: Hãy xác định nhận định nào đúng hoặc sai khi đề cập tới Hành trình khách hàng trong thương mại điện tử:",
-    statements: [
-      {
-        text: "1. Là một khái niệm tài chính, tập trung chủ yếu vào việc theo dõi tổng số tiền mà khách hàng chi trả cho doanh nghiệp trong suốt vòng đời mua hàng của họ.",
-        answer: false
-      },
-      {
-        text: "2. Là toàn bộ trải nghiệm và tương tác của khách hàng với doanh nghiệp trên tất cả các kênh, bắt đầu từ khi nhận thức về sản phẩm, dịch vụ cho đến khi trở thành khách hàng trung thành.",
-        answer: true
-      },
-      {
-        text: "3. Đồng nhất với quy trình doanh nghiệp quảng cáo sản phẩm của mình trên các trang báo, tạp chí, và các kênh truyền thông đại chúng.",
-        answer: false
-      },
-      {
-        text: "4. Bao gồm các bước xử lý hậu cần và vận hành, từ khi khách hàng đặt hàng, đóng gói đến khi giao hàng thành công.",
-        answer: false
-      }
-    ]
-  }
-
-);
-
-QUESTION_DATA.push(
-
-  // =========================
-  // BÀI 8 - CÂU 1 ĐẾN CÂU 5
-  // =========================
-
-  {
-    id: "B8_C1",
-    lesson: 8,
-    type: "multiple",
-    question: "Câu 1: Trong hoạt động quản trị tác nghiệp của doanh nghiệp thương mại điện tử, việc ứng dụng trí tuệ nhân tạo và máy học vào tự động hóa quy trình mang lại những mục đích chính nào sau đây? (Chọn 2)",
-    options: [
-      { id: "A", text: "Hỗ trợ quản lý chuỗi cung ứng và tự động hóa xử lý các tài liệu hợp đồng phức tạp" },
-      { id: "B", text: "Tự động hóa các nhiệm vụ để giảm thiểu sai sót do con người, tăng năng suất và tiết kiệm chi phí." },
-      { id: "C", text: "Yêu cầu doanh nghiệp phải tăng cường tuyển dụng thêm nhân sự để chuyên xử lý các hóa đơn và email thủ công, đảm bảo độ chính xác." },
-      { id: "D", text: "Thay thế hoàn toàn vai trò của các nhà quản lý cấp cao trong việc đưa ra các quyết định chiến lược dài hạn của doanh nghiệp." }
-    ],
-    answer: ["A", "B"]
-  },
-
-  {
-    id: "B8_C2",
-    lesson: 8,
-    type: "matching",
-    question: "Câu 2: Trong kỷ nguyên số, các doanh nghiệp TMĐT khai thác dữ liệu từ nhiều nguồn để phục vụ các mục đích tác nghiệp khác nhau. Hãy ghép nối mỗi nguồn/loại dữ liệu và mục đích phân tích với tác động/ứng dụng thực tiễn tương ứng:",
-    pairs: [
-      {
-        left: "Thu thập và phân tích dữ liệu về hiệu suất làm việc của nhân viên và hoạt động nội bộ.",
-        right: "Giúp nhận diện các cơ hội đổi mới, tìm ra các khoảng trống hiệu quả và các điểm tắc nghẽn trong quy trình tác nghiệp để tối ưu hóa hoạt động."
-      },
-      {
-        left: "Ứng dụng AI để phân tích dữ liệu lớn từ hoạt động bán hàng và tương tác trực tuyến.",
-        right: "Tạo ra cơ sở cho các chiến dịch tiếp thị cá nhân hóa, đề xuất sản phẩm theo ngữ cảnh và dự đoán xu hướng thị trường để chủ động điều chỉnh chiến lược tác nghiệp."
-      },
-      {
-        left: "Khai thác dữ liệu từ hệ thống quản lý kho, logistics và chuỗi cung ứng.",
-        right: "Tối ưu hóa dự báo nhu cầu hàng hóa, tự động hóa quy trình tồn kho, và nâng cao hiệu quả vận hành hậu cần."
-      },
-      {
-        left: "Phân tích dữ liệu hành vi khách hàng từ mạng xã hội và thiết bị di động.",
-        right: "Giúp doanh nghiệp hiểu rõ nhu cầu, xu hướng tiêu dùng, từ đó điều chỉnh chiến lược kinh doanh, phát triển sản phẩm/dịch vụ phù hợp."
-      }
-    ]
-  },
-
-  {
-    id: "B8_C3",
-    lesson: 8,
-    type: "truefalse",
-    question: "Câu 3: Trong bối cảnh doanh nghiệp TMĐT cần quản lý tập trung các luồng tương tác khách hàng từ nhiều nền tảng khác nhau, BotCake được xây dựng như một công cụ tự động hóa đa nền tảng. Em hãy xác định những nội dung mô tả dưới đây là đúng hay sai:",
-    statements: [
-      {
-        text: "BotCake có thể quản lý, xử lý hội thoại trên các nền tảng như Messenger, Zalo và Instagram, nhưng hoàn toàn không thể kết nối với nền tảng WhatsApp.",
-        answer: false
-      },
-      {
-        text: "BotCake không chỉ hoạt động trên các nền tảng nhắn tin mà còn cho phép người dùng quản lý trực tiếp đơn hàng và tương tác khách hàng trên các sàn thương mại điện tử như Shopee, Lazada, Tiki và Sendo.",
-        answer: false
-      },
-      {
-        text: "BotCake cho phép doanh nghiệp TMĐT kết nối và vận hành chatbot trên các nền tảng tương tác phổ biến như Messenger, ZaloOA, Instagram,...",
-        answer: true
-      }
-    ]
-  },
-
-  {
-    id: "B8_C4",
-    lesson: 8,
-    type: "truefalse",
-    question: "Câu 4: Trong hoạt động tác nghiệp bán hàng của các cửa hàng trực tuyến, BotCake cung cấp tính năng gửi tin nhắn hàng loạt để hỗ trợ việc chăm sóc khách hàng và tối ưu hóa tỷ lệ chuyển đổi. Em hãy xác định các nội dung mô tả dưới đây là đúng hay sai:",
-    statements: [
-      {
-        text: "Tính năng gửi tin nhắn hàng loạt của BotCake cho phép người bán đăng tải nội dung bài viết, hình ảnh sản phẩm tự động lên Fanpage của họ.",
-        answer: false
-      },
-      {
-        text: "Tính năng gửi tin nhắn hàng loạt cho phép cửa hàng online gửi hàng ngàn tin nhắn miễn phí đến khách hàng cũ, tự động phân loại và cá nhân hóa nội dung tin nhắn cho từng nhóm khách hàng, từ đó tăng tỷ lệ tương tác.",
-        answer: true
-      },
-      {
-        text: "Tính năng gửi tin nhắn hàng loạt chỉ giới hạn ở việc gửi thông báo khuyến mãi cho nhóm khách hàng thân thiết đã từng mua hàng trước đó.",
-        answer: false
-      },
-      {
-        text: "Tính năng gửi tin nhắn hàng loạt là một công cụ hỗ trợ quản lý đơn hàng và kiểm soát hàng tồn kho của cửa hàng trực tuyến.",
-        answer: false
-      }
-    ]
-  },
-
-  {
-    id: "B8_C5",
-    lesson: 8,
-    type: "truefalse",
-    question: "Câu 5: Trong quản trị tác nghiệp TMĐT, việc lựa chọn phương thức tương tác với khách hàng ảnh hưởng trực tiếp đến hiệu quả bán hàng và trải nghiệm người dùng. Dựa trên sự so sánh giữa tính năng \"Kịch bản chăm sóc khách hàng\" và \"Gửi tin nhắn hàng loạt\" của BotCake, em hãy xác định nhận định nào đúng, nhận định nào sai:",
-    statements: [
-      {
-        text: "Cả hai tính năng đều có thể được sử dụng thay thế cho nhau mà không có sự khác biệt về hiệu quả trong việc chăm sóc và thúc đẩy khách hàng quay lại mua hàng.",
-        answer: false
-      },
-      {
-        text: "Kịch bản chăm sóc cho phép tin nhắn được gửi theo một lộ trình thời gian cụ thể.",
-        answer: true
-      },
-      {
-        text: "Gửi tin nhắn hàng loạt là phương thức tối ưu nhất để chăm sóc khách hàng lâu dài.",
-        answer: false
-      },
-      {
-        text: "Kịch bản chăm sóc giúp tăng tỷ lệ hài lòng và khả năng chốt đơn cao hơn so với gửi tin nhắn hàng loạt.",
-        answer: true
-      }
-    ]
-  },
-
-  // =========================
-  // BÀI 8 - CÂU 6 ĐẾN CÂU 10
-  // =========================
-
-  {
-    id: "B8_C6",
-    lesson: 8,
-    type: "multiple",
-    question: "Câu 6: Một cửa hàng trực tuyến mới khai trương và đang chạy quảng cáo trên Facebook. Lượng bình luận hỏi về giá, kích thước và chất lượng sản phẩm tăng rất nhanh, nhưng shop chỉ có một nhân viên kinh doanh. Dựa trên các tính năng của BotCake, em hãy lựa chọn 2 giải pháp tối ưu để không bỏ lỡ cơ hội bán hàng cho nhóm khách hàng này? (Chọn 2)",
-    options: [
-      { id: "A", text: "Sử dụng tính năng Livechat để quản lý và xử lý tập trung tất cả bình luận/inbox từ các Fanpage về một nơi duy nhất, giúp nhân viên phản hồi nhanh chóng mà không bỏ sót." },
-      { id: "B", text: "Ngừng chạy quảng cáo để giảm tải bình luận, chờ đến khi tuyển dụng đủ nhân sự rồi mới tiếp tục." },
-      { id: "C", text: "Tuyển dụng thêm nhân viên hỗ trợ để trả lời từng bình luận mà không cần sử dụng công cụ tự động." },
-      { id: "D", text: "Sử dụng tính năng Tự động trả lời bình luận, thiết lập các câu trả lời tự động tương ứng với các từ khóa để phản hồi ngay lập tức cho các câu hỏi." }
-    ],
-    answer: ["A", "D"]
-  },
-
-  {
-    id: "B8_C7",
-    lesson: 8,
-    type: "single",
-    question: "Câu 7: Trong hoạt động quản trị tác nghiệp TMĐT, một cửa hàng mỹ phẩm trực tuyến sở hữu danh sách khách hàng đã từng mua hàng nhưng chưa quay lại. Shop muốn triển khai chiến dịch marketing lại nhằm thúc đẩy họ mua thêm, nhưng không muốn bị xem là gửi tin nhắn làm phiền. Dựa trên các tính năng của BotCake, em hãy lựa chọn giải pháp phù hợp?",
-    options: [
-      { id: "A", text: "Kích hoạt chức năng tự động thả tim cho mọi bình luận của khách hàng trên Fanpage để tạo sự chú ý." },
-      { id: "B", text: "Tạo một \"Kịch bản chăm sóc\" với lộ trình thời gian cụ thể và gán kịch bản này cho nhóm khách hàng mục tiêu thông qua hệ thống thẻ khách hàng." },
-      { id: "C", text: "Sử dụng tính năng Gửi tin nhắn hàng loạt để gửi cùng lúc thông tin khuyến mãi đến tất cả khách hàng cũ." },
-      { id: "D", text: "Sử dụng Livechat để chat trực tiếp với từng khách hàng cũ nhằm thúc đẩy mua hàng." }
-    ],
-    answer: "B"
-  },
-
-  {
-    id: "B8_C8",
-    lesson: 8,
-    type: "multiple",
-    question: "Câu 8: Trong hoạt động quản trị tác nghiệp TMĐT (mục 8.2), những nhận định nào dưới đây là đúng về những thay đổi và lợi ích mà các công nghệ này mang lại cho doanh nghiệp? (Chọn 3)",
-    options: [
-      { id: "A", text: "Công nghệ IoT và dữ liệu thời gian thực giúp doanh nghiệp dự báo nhu cầu, tối ưu hóa chuỗi cung ứng và tăng khả năng thích ứng linh hoạt trước các biến động của thị trường TMĐT." },
-      { id: "B", text: "Phân tích dữ liệu khách hàng kết hợp với các nền tảng CRM và AI cho phép doanh nghiệp cá nhân hóa trải nghiệm mua sắm, đồng thời nuôi dưỡng văn hóa đổi mới sáng tạo từ cấp cơ sở thông qua việc khuyến khích nhân viên thử nghiệm và đề xuất sáng kiến." },
-      { id: "C", text: "Việc ứng dụng công nghệ mới chỉ thực sự mang lại hiệu quả và lợi thế cạnh tranh cho các tập đoàn đa quốc gia có ngân sách khổng lồ, còn các doanh nghiệp vừa và nhỏ (SME) trong TMĐT thì không đủ nguồn lực để tiếp cận các công nghệ này." },
-      { id: "D", text: "Các công cụ như tin nhắn tức thời, hội nghị trực tuyến và chia sẻ thư mục giúp tăng cường hiệu quả cộng tác nhóm, trong khi AI và robot tự động hóa các nhiệm vụ lặp lại giúp giải phóng nhân lực tập trung vào công việc chiến lược." },
-      { id: "E", text: "Các công nghệ mới chủ yếu được thiết kế để thay thế hoàn toàn con người trong mọi khâu vận hành, do đó doanh nghiệp không cần phải đầu tư vào văn hóa doanh nghiệp hay đào tạo nhân sự mà chỉ cần tập trung vào phần cứng công nghệ." }
-    ],
-    answer: ["A", "B", "D"]
-  },
-
-  {
-    id: "B8_C9",
-    lesson: 8,
-    type: "truefalse",
-    question: "Câu 9: Trong hoạt động quản trị tác nghiệp của doanh nghiệp, các nhóm làm việc từ xa cần sử dụng các công cụ cộng tác nghiệp số (như tin nhắn, hội nghị trực tuyến và lưu trữ đám mây). Em hãy xác định các nội dung mô tả sau đây, nội dung nào đúng, nội dung nào sai:",
-    statements: [
-      {
-        text: "Mặc dù hỗ trợ trao đổi thông tin, nhưng các công cụ cộng tác này có thể thay thế hoàn toàn vai trò của các nhà quản lý cấp cao trong việc đưa ra các quyết định chiến lược của doanh nghiệp.",
-        answer: false
-      },
-      {
-        text: "Các công cụ này được thiết kế chủ yếu để tạo ra các nội dung giải trí hoặc sản phẩm dịch vụ mới cho khách hàng nhằm nâng cao trải nghiệm người dùng.",
-        answer: false
-      },
-      {
-        text: "Các công cụ này giúp tăng cường giao tiếp và hợp tác liên tục, trơn tru giữa các nhóm và bộ phận, từ đó giúp hoàn thành dự án và quy trình hiệu quả hơn nhờ phối hợp tốt hơn.",
-        answer: true
-      }
-    ]
-  },
-
-  {
-    id: "B8_C10",
-    lesson: 8,
-    type: "truefalse",
-    question: "Câu 10: Trong hoạt động quản trị tác nghiệp thương mại điện tử, việc ứng dụng trí tuệ nhân tạo đang tạo ra những thay đổi lớn. Dựa trên các số liệu khảo sát của Forbes được trình bày trong bài giảng, em hãy xác định nhận định nào đúng, nhận định nào sai:",
-    statements: [
-      {
-        text: "Trong lĩnh vực quản trị chuỗi cung ứng và vận chuyển hàng hóa, tỷ lệ ứng dụng AI đạt mức cao nhất 70%, vượt trội so với tất cả các lĩnh vực tác nghiệp khác nhờ khả năng dự báo nhu cầu chính xác.",
-        answer: false
-      },
-      {
-        text: "AI được ứng dụng trong lĩnh vực an ninh mạng và quản trị gian lận giao dịch trực tuyến với tỷ lệ 51%, nhằm phát hiện và ngăn chặn các mối đe dọa an ninh mạng cũng như gian lận trong các giao dịch thanh toán.",
-        answer: true
-      },
-      {
-        text: "Trợ lý ảo được ứng dụng AI để hỗ trợ nhân viên trong các tác vụ nội bộ như đặt lịch hẹn, lập kế hoạch và quản lý dự án, giúp tối ưu hóa năng suất làm việc trong tổ chức chiếm tới 47%.",
-        answer: true
-      },
-      {
-        text: "Trong lĩnh vực tác nghiệp chăm sóc khách hàng, có tới 56% doanh nghiệp ứng dụng AI để tự động hóa các tác vụ như trả lời câu hỏi, giải quyết khiếu nại và hỗ trợ kỹ thuật, giúp giảm tải nhân lực và nâng cao hiệu quả.",
-        answer: true
-      }
-    ]
-  },
-
-  // =========================
-  // BÀI 8 - CÂU 11 ĐẾN CÂU 15
-  // =========================
-
-  {
-    id: "B8_C11",
-    lesson: 8,
-    type: "truefalse",
-    question: "Câu 11: Trong hoạt động quản trị tác nghiệp, các doanh nghiệp TMĐT có cơ hội lớn để ứng dụng trí tuệ nhân tạo, học máy và phân tích dữ liệu lớn để tìm ra những cơ hội mới trong kinh doanh. Em hãy xác định những nhận định sau là đúng hay sai:",
-    statements: [
-      {
-        text: "Học máy giúp doanh nghiệp nhận ra các mối tương quan và mô hình ẩn chưa thành hình thông qua việc xử lý các tập dữ liệu phức tạp, khối lượng lớn.",
-        answer: true
-      },
-      {
-        text: "Các thuật toán học máy và mô hình dự báo có thể thay thế hoàn toàn đội ngũ nhân viên kinh doanh, marketing và chăm sóc khách hàng, giúp doanh nghiệp cắt giảm 100% chi phí nhân sự vận hành.",
-        answer: false
-      },
-      {
-        text: "Mục đích duy nhất của việc ứng dụng học máy và phân tích dữ liệu lớn là để giảm chi phí sản xuất.",
-        answer: false
-      }
-    ]
-  },
-
-  {
-    id: "B8_C12",
-    lesson: 8,
-    type: "matching",
-    question: "Câu 12: Trong hoạt động tác nghiệp thương mại điện tử, việc lựa chọn phương thức gửi tin nhắn đến khách hàng ảnh hưởng trực tiếp đến hiệu quả chăm sóc và tỷ lệ chuyển đổi. BotCake cung cấp nhiều tính năng với mục đích khác nhau. Em hãy ghép nối mỗi tính năng với đặc điểm tương ứng:",
-    pairs: [
-      {
-        left: "Tự động trả lời bình luận",
-        right: "Tự động phản hồi nhanh các bình luận theo từ khóa, hỗ trợ chốt đơn nhanh cho các chiến dịch quảng cáo lớn."
-      },
-      {
-        left: "Livechat",
-        right: "Quản lý tập trung mọi bình luận từ các fanpage tại một nơi, giúp phản hồi nhanh hơn."
-      },
-      {
-        left: "Gửi tin nhắn hàng loạt",
-        right: "Cho phép gửi hàng ngàn tin nhắn miễn phí, tự động phân loại nhóm khách hàng và tăng tương tác."
-      },
-      {
-        left: "Kịch bản chăm sóc khách hàng",
-        right: "Giúp cá nhân hóa lộ trình tin nhắn, từ đó tăng tỷ lệ hài lòng."
-      }
-    ]
-  },
-
-  {
-    id: "B8_C13",
-    lesson: 8,
-    type: "single",
-    question: "Câu 13: Trong bối cảnh vận hành doanh nghiệp TMĐT, Chatbot và trợ lý ảo AI đang được ưu tiên triển khai rộng rãi để tối ưu hóa quy trình chăm sóc khách hàng (với 56% doanh nghiệp ứng dụng theo khảo sát của Forbes). Đặc điểm nổi bật nào giúp công nghệ này mang lại như vậy?",
-    options: [
-      { id: "A", text: "Tự động tích hợp và đồng bộ dữ liệu với hệ thống tác nghiệp quản lý đơn hàng, kho hàng nhằm rút ngắn thời gian xử lý đơn và tối ưu hóa toàn bộ quy trình hậu cần vận chuyển." },
-      { id: "B", text: "Khả năng dự báo chính xác xu hướng tiêu dùng và nhu cầu thị trường dựa trên dữ liệu hành vi khách hàng, giúp mở rộng quy mô kinh doanh và tăng trưởng doanh thu bền vững." },
-      { id: "C", text: "Tự động hóa quy trình hỗ trợ và tư vấn khách hàng 24/7, giúp doanh nghiệp tiết kiệm chi phí nhân lực vận hành, giảm tải công việc thủ công và phản hồi nhanh chóng mọi lúc." },
-      { id: "D", text: "Khả năng bảo mật thông tin khách hàng và ngăn chặn hiệu quả các hành vi gian lận giao dịch trực tuyến, đảm bảo an toàn dữ liệu và tài chính cho doanh nghiệp." }
-    ],
-    answer: "C"
-  },
-
-  {
-    id: "B8_C14",
-    lesson: 8,
-    type: "single",
-    question: "Câu 14: Một cửa hàng trực tuyến đang trong giai đoạn ra mắt sản phẩm mới và chạy quảng cáo mạnh mẽ trên mạng xã hội. Lượng bình luận, inbox hỏi thông tin sản phẩm và giá cả tăng đột biến, trong khi cửa hàng chỉ có 1 nhân viên kinh doanh. Em hãy cho biết đâu là giải pháp tác nghiệp phù hợp để khắc phục vấn đề này?",
-    options: [
-      { id: "A", text: "Tuyển dụng thêm nhân viên để hỗ trợ trả lời." },
-      { id: "B", text: "Ngừng chạy quảng cáo để giảm tải công việc cho nhân viên." },
-      { id: "C", text: "Sử dụng BotCake và cấu hình tính năng Tự động trả lời bình luận và kết hợp Livechat để quản lý tập trung mọi hội thoại." },
-      { id: "D", text: "Chuyển hướng khách hàng sang liên hệ qua email để xử lý." }
-    ],
-    answer: "C"
-  },
-
-  {
-    id: "B8_C15",
-    lesson: 8,
-    type: "multiple",
-    question: "Câu 15: Một startup TMĐT mới thành lập đang đối mặt với bài toán quản lý tương tác khách hàng ở nhiều kênh cùng lúc (Messenger, Zalo, Instagram) với nguồn nhân lực và ngân sách hạn chế. Theo em, những giải pháp nào dưới đây là phù hợp cho startup này? (Chọn 2)",
-    options: [
-      { id: "A", text: "Tự xây dựng một phần mềm quản lý nội bộ từ đầu để chủ động kiểm soát toàn bộ dữ liệu khách hàng và quy trình chăm sóc." },
-      { id: "B", text: "Yêu cầu đội ngũ nhân viên tăng cường các hoạt động tương tác trên các kênh đã định." },
-      { id: "C", text: "Sử dụng hệ thống Chatbot tự động (như BotCake) để tự động hóa tương tác, quản lý tập trung các luồng tin nhắn từ nhiều nền tảng khác nhau tại một nơi duy nhất." },
-      { id: "D", text: "Tận dụng nền tảng điện toán đám mây và các công cụ tự động hóa sẵn có để vận hành hiệu quả, tiết kiệm chi phí hạ tầng ban đầu và giảm tải nhân sự vận hành." }
-    ],
-    answer: ["C", "D"]
-  },
-
-  // =========================
-  // BÀI 8 - CÂU 16 ĐẾN CÂU 17
-  // =========================
-
-  {
-    id: "B8_C16",
-    lesson: 8,
-    type: "single",
-    question: "Câu 16: Một shop kinh doanh mỹ phẩm trực tuyến có danh sách khách hàng đã từng mua hàng nhưng chưa quay lại. Shop muốn triển khai chiến dịch marketing lại nhằm thúc đẩy họ mua thêm, nhưng không muốn bị xem là gửi tin nhắn làm phiền. Tính năng nào của BotCake đáp ứng chính xác yêu cầu tác nghiệp này?",
-    options: [
-      { id: "A", text: "Tạo một kịch bản chăm sóc với lộ trình thời gian cụ thể và gán kịch bản này cho nhóm khách hàng mục tiêu thông qua hệ thống thẻ khách hàng." },
-      { id: "B", text: "Sử dụng Livechat để chat trực tiếp với từng khách hàng cũ nhằm thúc đẩy mua hàng." },
-      { id: "C", text: "Kích hoạt chức năng tự động thả tim cho mọi bình luận của khách hàng trên Fanpage." },
-      { id: "D", text: "Gửi tin nhắn hàng loạt cùng lúc đến tất cả khách hàng cũ." }
-    ],
-    answer: "A"
-  },
-
-  {
-    id: "B8_C17",
-    lesson: 8,
-    type: "matching",
-    question: "Câu 17: Trong hoạt động tác nghiệp kinh doanh trực tuyến, hệ sinh thái BotCake và Pancake cho phép doanh nghiệp liên kết quy trình chăm sóc khách hàng (trên BotCake) với quy trình quản lý đơn hàng và kho hàng (trên Pancake). Em hãy ghép nối mỗi cặp nền tảng/tính năng với mục đích hoặc ứng dụng tương ứng:",
-    pairs: [
-      {
-        left: "Tích hợp BotCake – Pancake (Đồng bộ tag theo thời gian thực)",
-        right: "Đồng bộ dữ liệu thẻ khách hàng theo thời gian thực để gán kịch bản chăm sóc chính xác."
-      },
-      {
-        left: "Tích hợp BotCake – Pancake (Tạo đơn hàng tự động từ hội thoại)",
-        right: "Cho phép nhân viên tạo đơn hàng và quản lý kho từ chính luồng chat, rút ngắn thời gian chốt đơn."
-      },
-      {
-        left: "Tích hợp BotCake – Pancake (Quản lý hội thoại và gắn thẻ khách hàng)",
-        right: "Giúp nhân viên theo dõi tag khách hàng đồng bộ trên cả 2 nền tảng, phục vụ chiến dịch nhắm mục tiêu."
-      },
-      {
-        left: "BotCake hỗ trợ đa nền tảng",
-        right: "Cho phép doanh nghiệp mở rộng tiếp cận khách hàng qua nhiều kênh, không bị giới hạn bởi một nền tảng duy nhất."
-      }
-    ]
-  }
-
-);
-
-
+</body>
+</html>
